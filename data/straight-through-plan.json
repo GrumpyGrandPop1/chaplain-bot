@@ -1,0 +1,2561 @@
+{
+ "name": "Straight through one-year plan (Genesis to Revelation)",
+ "source_note": "Generated 2026-12-16 by build_straight.py from the stored KJV chapter list: 1,189 whole chapters in canonical Protestant order, 365 days, balanced by verses per day (dynamic programming).",
+ "days": [
+  {
+   "day": 1,
+   "refs": "Genesis 1-3",
+   "chapters": 3,
+   "verses": 80,
+   "words": 2124
+  },
+  {
+   "day": 2,
+   "refs": "Genesis 4-6",
+   "chapters": 3,
+   "verses": 80,
+   "words": 1715
+  },
+  {
+   "day": 3,
+   "refs": "Genesis 7-9",
+   "chapters": 3,
+   "verses": 75,
+   "words": 1828
+  },
+  {
+   "day": 4,
+   "refs": "Genesis 10-12",
+   "chapters": 3,
+   "verses": 84,
+   "words": 1637
+  },
+  {
+   "day": 5,
+   "refs": "Genesis 13-16",
+   "chapters": 4,
+   "verses": 79,
+   "words": 1946
+  },
+  {
+   "day": 6,
+   "refs": "Genesis 17-19",
+   "chapters": 3,
+   "verses": 98,
+   "words": 2654
+  },
+  {
+   "day": 7,
+   "refs": "Genesis 20-22",
+   "chapters": 3,
+   "verses": 76,
+   "words": 1901
+  },
+  {
+   "day": 8,
+   "refs": "Genesis 23-24",
+   "chapters": 2,
+   "verses": 87,
+   "words": 2355
+  },
+  {
+   "day": 9,
+   "refs": "Genesis 25-26",
+   "chapters": 2,
+   "verses": 69,
+   "words": 1595
+  },
+  {
+   "day": 10,
+   "refs": "Genesis 27-28",
+   "chapters": 2,
+   "verses": 68,
+   "words": 1883
+  },
+  {
+   "day": 11,
+   "refs": "Genesis 29-30",
+   "chapters": 2,
+   "verses": 78,
+   "words": 1852
+  },
+  {
+   "day": 12,
+   "refs": "Genesis 31-32",
+   "chapters": 2,
+   "verses": 87,
+   "words": 2211
+  },
+  {
+   "day": 13,
+   "refs": "Genesis 33-35",
+   "chapters": 3,
+   "verses": 80,
+   "words": 1962
+  },
+  {
+   "day": 14,
+   "refs": "Genesis 36-37",
+   "chapters": 2,
+   "verses": 79,
+   "words": 1787
+  },
+  {
+   "day": 15,
+   "refs": "Genesis 38-40",
+   "chapters": 3,
+   "verses": 76,
+   "words": 2065
+  },
+  {
+   "day": 16,
+   "refs": "Genesis 41-42",
+   "chapters": 2,
+   "verses": 95,
+   "words": 2381
+  },
+  {
+   "day": 17,
+   "refs": "Genesis 43-45",
+   "chapters": 3,
+   "verses": 96,
+   "words": 2543
+  },
+  {
+   "day": 18,
+   "refs": "Genesis 46-48",
+   "chapters": 3,
+   "verses": 87,
+   "words": 2370
+  },
+  {
+   "day": 19,
+   "refs": "Genesis 49-50; Exodus 1",
+   "chapters": 3,
+   "verses": 81,
+   "words": 1910
+  },
+  {
+   "day": 20,
+   "refs": "Exodus 2-4",
+   "chapters": 3,
+   "verses": 78,
+   "words": 2339
+  },
+  {
+   "day": 21,
+   "refs": "Exodus 5-7",
+   "chapters": 3,
+   "verses": 78,
+   "words": 2039
+  },
+  {
+   "day": 22,
+   "refs": "Exodus 8-9",
+   "chapters": 2,
+   "verses": 67,
+   "words": 1918
+  },
+  {
+   "day": 23,
+   "refs": "Exodus 10-12",
+   "chapters": 3,
+   "verses": 90,
+   "words": 2716
+  },
+  {
+   "day": 24,
+   "refs": "Exodus 13-15",
+   "chapters": 3,
+   "verses": 80,
+   "words": 2319
+  },
+  {
+   "day": 25,
+   "refs": "Exodus 16-18",
+   "chapters": 3,
+   "verses": 79,
+   "words": 2287
+  },
+  {
+   "day": 26,
+   "refs": "Exodus 19-21",
+   "chapters": 3,
+   "verses": 87,
+   "words": 2156
+  },
+  {
+   "day": 27,
+   "refs": "Exodus 22-24",
+   "chapters": 3,
+   "verses": 82,
+   "words": 2109
+  },
+  {
+   "day": 28,
+   "refs": "Exodus 25-27",
+   "chapters": 3,
+   "verses": 98,
+   "words": 2421
+  },
+  {
+   "day": 29,
+   "refs": "Exodus 28-29",
+   "chapters": 2,
+   "verses": 89,
+   "words": 2576
+  },
+  {
+   "day": 30,
+   "refs": "Exodus 30-32",
+   "chapters": 3,
+   "verses": 91,
+   "words": 2501
+  },
+  {
+   "day": 31,
+   "refs": "Exodus 33-35",
+   "chapters": 3,
+   "verses": 93,
+   "words": 2534
+  },
+  {
+   "day": 32,
+   "refs": "Exodus 36-37",
+   "chapters": 2,
+   "verses": 67,
+   "words": 1630
+  },
+  {
+   "day": 33,
+   "refs": "Exodus 38-39",
+   "chapters": 2,
+   "verses": 74,
+   "words": 1862
+  },
+  {
+   "day": 34,
+   "refs": "Exodus 40; Leviticus 1-3",
+   "chapters": 4,
+   "verses": 88,
+   "words": 2343
+  },
+  {
+   "day": 35,
+   "refs": "Leviticus 4-6",
+   "chapters": 3,
+   "verses": 84,
+   "words": 2772
+  },
+  {
+   "day": 36,
+   "refs": "Leviticus 7-8",
+   "chapters": 2,
+   "verses": 74,
+   "words": 2044
+  },
+  {
+   "day": 37,
+   "refs": "Leviticus 9-11",
+   "chapters": 3,
+   "verses": 91,
+   "words": 2367
+  },
+  {
+   "day": 38,
+   "refs": "Leviticus 12-13",
+   "chapters": 2,
+   "verses": 67,
+   "words": 2119
+  },
+  {
+   "day": 39,
+   "refs": "Leviticus 14-15",
+   "chapters": 2,
+   "verses": 90,
+   "words": 2632
+  },
+  {
+   "day": 40,
+   "refs": "Leviticus 16-18",
+   "chapters": 3,
+   "verses": 80,
+   "words": 2377
+  },
+  {
+   "day": 41,
+   "refs": "Leviticus 19-21",
+   "chapters": 3,
+   "verses": 88,
+   "words": 2321
+  },
+  {
+   "day": 42,
+   "refs": "Leviticus 22-24",
+   "chapters": 3,
+   "verses": 100,
+   "words": 2652
+  },
+  {
+   "day": 43,
+   "refs": "Leviticus 25-26",
+   "chapters": 2,
+   "verses": 101,
+   "words": 2779
+  },
+  {
+   "day": 44,
+   "refs": "Leviticus 27; Numbers 1",
+   "chapters": 2,
+   "verses": 88,
+   "words": 2289
+  },
+  {
+   "day": 45,
+   "refs": "Numbers 2-3",
+   "chapters": 2,
+   "verses": 85,
+   "words": 2119
+  },
+  {
+   "day": 46,
+   "refs": "Numbers 4-6",
+   "chapters": 3,
+   "verses": 107,
+   "words": 3056
+  },
+  {
+   "day": 47,
+   "refs": "Numbers 7",
+   "chapters": 1,
+   "verses": 89,
+   "words": 1939
+  },
+  {
+   "day": 48,
+   "refs": "Numbers 8-10",
+   "chapters": 3,
+   "verses": 85,
+   "words": 2300
+  },
+  {
+   "day": 49,
+   "refs": "Numbers 11-13",
+   "chapters": 3,
+   "verses": 84,
+   "words": 2181
+  },
+  {
+   "day": 50,
+   "refs": "Numbers 14-15",
+   "chapters": 2,
+   "verses": 86,
+   "words": 2249
+  },
+  {
+   "day": 51,
+   "refs": "Numbers 16-18",
+   "chapters": 3,
+   "verses": 95,
+   "words": 2788
+  },
+  {
+   "day": 52,
+   "refs": "Numbers 19-21",
+   "chapters": 3,
+   "verses": 86,
+   "words": 2406
+  },
+  {
+   "day": 53,
+   "refs": "Numbers 22-24",
+   "chapters": 3,
+   "verses": 96,
+   "words": 2603
+  },
+  {
+   "day": 54,
+   "refs": "Numbers 25-26",
+   "chapters": 2,
+   "verses": 83,
+   "words": 1891
+  },
+  {
+   "day": 55,
+   "refs": "Numbers 27-29",
+   "chapters": 3,
+   "verses": 94,
+   "words": 2343
+  },
+  {
+   "day": 56,
+   "refs": "Numbers 30-31",
+   "chapters": 2,
+   "verses": 70,
+   "words": 1711
+  },
+  {
+   "day": 57,
+   "refs": "Numbers 32-33",
+   "chapters": 2,
+   "verses": 98,
+   "words": 1937
+  },
+  {
+   "day": 58,
+   "refs": "Numbers 34-36",
+   "chapters": 3,
+   "verses": 76,
+   "words": 2040
+  },
+  {
+   "day": 59,
+   "refs": "Deuteronomy 1-2",
+   "chapters": 2,
+   "verses": 83,
+   "words": 2283
+  },
+  {
+   "day": 60,
+   "refs": "Deuteronomy 3-4",
+   "chapters": 2,
+   "verses": 78,
+   "words": 2318
+  },
+  {
+   "day": 61,
+   "refs": "Deuteronomy 5-7",
+   "chapters": 3,
+   "verses": 84,
+   "words": 2407
+  },
+  {
+   "day": 62,
+   "refs": "Deuteronomy 8-11",
+   "chapters": 4,
+   "verses": 103,
+   "words": 3083
+  },
+  {
+   "day": 63,
+   "refs": "Deuteronomy 12-14",
+   "chapters": 3,
+   "verses": 79,
+   "words": 2390
+  },
+  {
+   "day": 64,
+   "refs": "Deuteronomy 15-18",
+   "chapters": 4,
+   "verses": 87,
+   "words": 2735
+  },
+  {
+   "day": 65,
+   "refs": "Deuteronomy 19-22",
+   "chapters": 4,
+   "verses": 94,
+   "words": 2879
+  },
+  {
+   "day": 66,
+   "refs": "Deuteronomy 23-26",
+   "chapters": 4,
+   "verses": 85,
+   "words": 2595
+  },
+  {
+   "day": 67,
+   "refs": "Deuteronomy 27-28",
+   "chapters": 2,
+   "verses": 94,
+   "words": 2674
+  },
+  {
+   "day": 68,
+   "refs": "Deuteronomy 29-31",
+   "chapters": 3,
+   "verses": 79,
+   "words": 2557
+  },
+  {
+   "day": 69,
+   "refs": "Deuteronomy 32-34",
+   "chapters": 3,
+   "verses": 93,
+   "words": 2431
+  },
+  {
+   "day": 70,
+   "refs": "Joshua 1-5",
+   "chapters": 5,
+   "verses": 98,
+   "words": 3164
+  },
+  {
+   "day": 71,
+   "refs": "Joshua 6-8",
+   "chapters": 3,
+   "verses": 88,
+   "words": 3052
+  },
+  {
+   "day": 72,
+   "refs": "Joshua 9-11",
+   "chapters": 3,
+   "verses": 93,
+   "words": 2910
+  },
+  {
+   "day": 73,
+   "refs": "Joshua 12-14",
+   "chapters": 3,
+   "verses": 72,
+   "words": 1796
+  },
+  {
+   "day": 74,
+   "refs": "Joshua 15-17",
+   "chapters": 3,
+   "verses": 91,
+   "words": 1945
+  },
+  {
+   "day": 75,
+   "refs": "Joshua 18-20",
+   "chapters": 3,
+   "verses": 88,
+   "words": 2022
+  },
+  {
+   "day": 76,
+   "refs": "Joshua 21-22",
+   "chapters": 2,
+   "verses": 79,
+   "words": 2347
+  },
+  {
+   "day": 77,
+   "refs": "Joshua 23-24; Judges 1",
+   "chapters": 3,
+   "verses": 85,
+   "words": 2580
+  },
+  {
+   "day": 78,
+   "refs": "Judges 2-4",
+   "chapters": 3,
+   "verses": 78,
+   "words": 2295
+  },
+  {
+   "day": 79,
+   "refs": "Judges 5-7",
+   "chapters": 3,
+   "verses": 96,
+   "words": 3002
+  },
+  {
+   "day": 80,
+   "refs": "Judges 8-9",
+   "chapters": 2,
+   "verses": 92,
+   "words": 2654
+  },
+  {
+   "day": 81,
+   "refs": "Judges 10-12",
+   "chapters": 3,
+   "verses": 73,
+   "words": 2107
+  },
+  {
+   "day": 82,
+   "refs": "Judges 13-16",
+   "chapters": 4,
+   "verses": 96,
+   "words": 3229
+  },
+  {
+   "day": 83,
+   "refs": "Judges 17-19",
+   "chapters": 3,
+   "verses": 74,
+   "words": 2522
+  },
+  {
+   "day": 84,
+   "refs": "Judges 20-21; Ruth 1",
+   "chapters": 3,
+   "verses": 95,
+   "words": 2844
+  },
+  {
+   "day": 85,
+   "refs": "Ruth 2-4; 1 Samuel 1",
+   "chapters": 4,
+   "verses": 91,
+   "words": 2707
+  },
+  {
+   "day": 86,
+   "refs": "1 Samuel 2-5",
+   "chapters": 4,
+   "verses": 91,
+   "words": 2825
+  },
+  {
+   "day": 87,
+   "refs": "1 Samuel 6-9",
+   "chapters": 4,
+   "verses": 87,
+   "words": 2793
+  },
+  {
+   "day": 88,
+   "refs": "1 Samuel 10-13",
+   "chapters": 4,
+   "verses": 90,
+   "words": 2834
+  },
+  {
+   "day": 89,
+   "refs": "1 Samuel 14-15",
+   "chapters": 2,
+   "verses": 87,
+   "words": 2587
+  },
+  {
+   "day": 90,
+   "refs": "1 Samuel 16-17",
+   "chapters": 2,
+   "verses": 81,
+   "words": 2399
+  },
+  {
+   "day": 91,
+   "refs": "1 Samuel 18-20",
+   "chapters": 3,
+   "verses": 96,
+   "words": 2830
+  },
+  {
+   "day": 92,
+   "refs": "1 Samuel 21-24",
+   "chapters": 4,
+   "verses": 89,
+   "words": 2752
+  },
+  {
+   "day": 93,
+   "refs": "1 Samuel 25-27",
+   "chapters": 3,
+   "verses": 81,
+   "words": 2686
+  },
+  {
+   "day": 94,
+   "refs": "1 Samuel 28-31",
+   "chapters": 4,
+   "verses": 80,
+   "words": 2560
+  },
+  {
+   "day": 95,
+   "refs": "2 Samuel 1-3",
+   "chapters": 3,
+   "verses": 98,
+   "words": 2766
+  },
+  {
+   "day": 96,
+   "refs": "2 Samuel 4-7",
+   "chapters": 4,
+   "verses": 89,
+   "words": 2629
+  },
+  {
+   "day": 97,
+   "refs": "2 Samuel 8-11",
+   "chapters": 4,
+   "verses": 77,
+   "words": 2277
+  },
+  {
+   "day": 98,
+   "refs": "2 Samuel 12-14",
+   "chapters": 3,
+   "verses": 103,
+   "words": 3258
+  },
+  {
+   "day": 99,
+   "refs": "2 Samuel 15-17",
+   "chapters": 3,
+   "verses": 89,
+   "words": 2791
+  },
+  {
+   "day": 100,
+   "refs": "2 Samuel 18-19",
+   "chapters": 2,
+   "verses": 76,
+   "words": 2569
+  },
+  {
+   "day": 101,
+   "refs": "2 Samuel 20-22",
+   "chapters": 3,
+   "verses": 99,
+   "words": 2577
+  },
+  {
+   "day": 102,
+   "refs": "2 Samuel 23-24",
+   "chapters": 2,
+   "verses": 64,
+   "words": 1733
+  },
+  {
+   "day": 103,
+   "refs": "1 Kings 1-2",
+   "chapters": 2,
+   "verses": 99,
+   "words": 3010
+  },
+  {
+   "day": 104,
+   "refs": "1 Kings 3-5",
+   "chapters": 3,
+   "verses": 80,
+   "words": 2083
+  },
+  {
+   "day": 105,
+   "refs": "1 Kings 6-7",
+   "chapters": 2,
+   "verses": 89,
+   "words": 2500
+  },
+  {
+   "day": 106,
+   "refs": "1 Kings 8-9",
+   "chapters": 2,
+   "verses": 94,
+   "words": 2965
+  },
+  {
+   "day": 107,
+   "refs": "1 Kings 10-11",
+   "chapters": 2,
+   "verses": 72,
+   "words": 2092
+  },
+  {
+   "day": 108,
+   "refs": "1 Kings 12-14",
+   "chapters": 3,
+   "verses": 98,
+   "words": 3163
+  },
+  {
+   "day": 109,
+   "refs": "1 Kings 15-16",
+   "chapters": 2,
+   "verses": 68,
+   "words": 1986
+  },
+  {
+   "day": 110,
+   "refs": "1 Kings 17-19",
+   "chapters": 3,
+   "verses": 91,
+   "words": 2809
+  },
+  {
+   "day": 111,
+   "refs": "1 Kings 20-21",
+   "chapters": 2,
+   "verses": 72,
+   "words": 2388
+  },
+  {
+   "day": 112,
+   "refs": "1 Kings 22; 2 Kings 1-2",
+   "chapters": 3,
+   "verses": 96,
+   "words": 3034
+  },
+  {
+   "day": 113,
+   "refs": "2 Kings 3-5",
+   "chapters": 3,
+   "verses": 98,
+   "words": 3192
+  },
+  {
+   "day": 114,
+   "refs": "2 Kings 6-8",
+   "chapters": 3,
+   "verses": 82,
+   "words": 2796
+  },
+  {
+   "day": 115,
+   "refs": "2 Kings 9-10",
+   "chapters": 2,
+   "verses": 73,
+   "words": 2408
+  },
+  {
+   "day": 116,
+   "refs": "2 Kings 11-13",
+   "chapters": 3,
+   "verses": 67,
+   "words": 2201
+  },
+  {
+   "day": 117,
+   "refs": "2 Kings 14-16",
+   "chapters": 3,
+   "verses": 87,
+   "words": 2629
+  },
+  {
+   "day": 118,
+   "refs": "2 Kings 17-18",
+   "chapters": 2,
+   "verses": 78,
+   "words": 2465
+  },
+  {
+   "day": 119,
+   "refs": "2 Kings 19-21",
+   "chapters": 3,
+   "verses": 84,
+   "words": 2554
+  },
+  {
+   "day": 120,
+   "refs": "2 Kings 22-24",
+   "chapters": 3,
+   "verses": 77,
+   "words": 2773
+  },
+  {
+   "day": 121,
+   "refs": "2 Kings 25; 1 Chronicles 1",
+   "chapters": 2,
+   "verses": 84,
+   "words": 1665
+  },
+  {
+   "day": 122,
+   "refs": "1 Chronicles 2-3",
+   "chapters": 2,
+   "verses": 79,
+   "words": 1193
+  },
+  {
+   "day": 123,
+   "refs": "1 Chronicles 4-5",
+   "chapters": 2,
+   "verses": 69,
+   "words": 1516
+  },
+  {
+   "day": 124,
+   "refs": "1 Chronicles 6",
+   "chapters": 1,
+   "verses": 81,
+   "words": 1341
+  },
+  {
+   "day": 125,
+   "refs": "1 Chronicles 7-8",
+   "chapters": 2,
+   "verses": 80,
+   "words": 1322
+  },
+  {
+   "day": 126,
+   "refs": "1 Chronicles 9-11",
+   "chapters": 3,
+   "verses": 105,
+   "words": 2268
+  },
+  {
+   "day": 127,
+   "refs": "1 Chronicles 12-15",
+   "chapters": 4,
+   "verses": 100,
+   "words": 2444
+  },
+  {
+   "day": 128,
+   "refs": "1 Chronicles 16-18",
+   "chapters": 3,
+   "verses": 87,
+   "words": 2028
+  },
+  {
+   "day": 129,
+   "refs": "1 Chronicles 19-22",
+   "chapters": 4,
+   "verses": 76,
+   "words": 2438
+  },
+  {
+   "day": 130,
+   "refs": "1 Chronicles 23-25",
+   "chapters": 3,
+   "verses": 94,
+   "words": 1765
+  },
+  {
+   "day": 131,
+   "refs": "1 Chronicles 26-28",
+   "chapters": 3,
+   "verses": 87,
+   "words": 2379
+  },
+  {
+   "day": 132,
+   "refs": "1 Chronicles 29; 2 Chronicles 1-3",
+   "chapters": 4,
+   "verses": 82,
+   "words": 2644
+  },
+  {
+   "day": 133,
+   "refs": "2 Chronicles 4-6",
+   "chapters": 3,
+   "verses": 78,
+   "words": 2494
+  },
+  {
+   "day": 134,
+   "refs": "2 Chronicles 7-10",
+   "chapters": 4,
+   "verses": 90,
+   "words": 2726
+  },
+  {
+   "day": 135,
+   "refs": "2 Chronicles 11-15",
+   "chapters": 5,
+   "verses": 95,
+   "words": 2575
+  },
+  {
+   "day": 136,
+   "refs": "2 Chronicles 16-19",
+   "chapters": 4,
+   "verses": 78,
+   "words": 2340
+  },
+  {
+   "day": 137,
+   "refs": "2 Chronicles 20-23",
+   "chapters": 4,
+   "verses": 90,
+   "words": 3003
+  },
+  {
+   "day": 138,
+   "refs": "2 Chronicles 24-27",
+   "chapters": 4,
+   "verses": 87,
+   "words": 2868
+  },
+  {
+   "day": 139,
+   "refs": "2 Chronicles 28-30",
+   "chapters": 3,
+   "verses": 90,
+   "words": 2922
+  },
+  {
+   "day": 140,
+   "refs": "2 Chronicles 31-33",
+   "chapters": 3,
+   "verses": 79,
+   "words": 2621
+  },
+  {
+   "day": 141,
+   "refs": "2 Chronicles 34-36",
+   "chapters": 3,
+   "verses": 83,
+   "words": 2864
+  },
+  {
+   "day": 142,
+   "refs": "Ezra 1-2",
+   "chapters": 2,
+   "verses": 81,
+   "words": 1369
+  },
+  {
+   "day": 143,
+   "refs": "Ezra 3-6",
+   "chapters": 4,
+   "verses": 76,
+   "words": 2677
+  },
+  {
+   "day": 144,
+   "refs": "Ezra 7-9",
+   "chapters": 3,
+   "verses": 79,
+   "words": 2470
+  },
+  {
+   "day": 145,
+   "refs": "Ezra 10; Nehemiah 1-2",
+   "chapters": 3,
+   "verses": 75,
+   "words": 2032
+  },
+  {
+   "day": 146,
+   "refs": "Nehemiah 3-6",
+   "chapters": 4,
+   "verses": 93,
+   "words": 2850
+  },
+  {
+   "day": 147,
+   "refs": "Nehemiah 7-8",
+   "chapters": 2,
+   "verses": 91,
+   "words": 1862
+  },
+  {
+   "day": 148,
+   "refs": "Nehemiah 9-10",
+   "chapters": 2,
+   "verses": 77,
+   "words": 1980
+  },
+  {
+   "day": 149,
+   "refs": "Nehemiah 11-12",
+   "chapters": 2,
+   "verses": 83,
+   "words": 1718
+  },
+  {
+   "day": 150,
+   "refs": "Nehemiah 13; Esther 1-2",
+   "chapters": 3,
+   "verses": 76,
+   "words": 2484
+  },
+  {
+   "day": 151,
+   "refs": "Esther 3-8",
+   "chapters": 6,
+   "verses": 87,
+   "words": 3034
+  },
+  {
+   "day": 152,
+   "refs": "Esther 9-10; Job 1-3",
+   "chapters": 5,
+   "verses": 96,
+   "words": 2539
+  },
+  {
+   "day": 153,
+   "refs": "Job 4-6",
+   "chapters": 3,
+   "verses": 78,
+   "words": 1264
+  },
+  {
+   "day": 154,
+   "refs": "Job 7-9",
+   "chapters": 3,
+   "verses": 78,
+   "words": 1278
+  },
+  {
+   "day": 155,
+   "refs": "Job 10-12",
+   "chapters": 3,
+   "verses": 67,
+   "words": 1138
+  },
+  {
+   "day": 156,
+   "refs": "Job 13-15",
+   "chapters": 3,
+   "verses": 85,
+   "words": 1372
+  },
+  {
+   "day": 157,
+   "refs": "Job 16-19",
+   "chapters": 4,
+   "verses": 88,
+   "words": 1454
+  },
+  {
+   "day": 158,
+   "refs": "Job 20-22",
+   "chapters": 3,
+   "verses": 93,
+   "words": 1525
+  },
+  {
+   "day": 159,
+   "refs": "Job 23-27",
+   "chapters": 5,
+   "verses": 85,
+   "words": 1430
+  },
+  {
+   "day": 160,
+   "refs": "Job 28-30",
+   "chapters": 3,
+   "verses": 84,
+   "words": 1373
+  },
+  {
+   "day": 161,
+   "refs": "Job 31-33",
+   "chapters": 3,
+   "verses": 95,
+   "words": 1591
+  },
+  {
+   "day": 162,
+   "refs": "Job 34-36",
+   "chapters": 3,
+   "verses": 86,
+   "words": 1364
+  },
+  {
+   "day": 163,
+   "refs": "Job 37-39",
+   "chapters": 3,
+   "verses": 95,
+   "words": 1538
+  },
+  {
+   "day": 164,
+   "refs": "Job 40-42; Psalm 1",
+   "chapters": 4,
+   "verses": 81,
+   "words": 1439
+  },
+  {
+   "day": 165,
+   "refs": "Psalm 2-8",
+   "chapters": 7,
+   "verses": 76,
+   "words": 1407
+  },
+  {
+   "day": 166,
+   "refs": "Psalm 9-16",
+   "chapters": 8,
+   "verses": 82,
+   "words": 1553
+  },
+  {
+   "day": 167,
+   "refs": "Psalm 17-20",
+   "chapters": 4,
+   "verses": 88,
+   "words": 1645
+  },
+  {
+   "day": 168,
+   "refs": "Psalm 21-25",
+   "chapters": 5,
+   "verses": 82,
+   "words": 1464
+  },
+  {
+   "day": 169,
+   "refs": "Psalm 26-31",
+   "chapters": 6,
+   "verses": 82,
+   "words": 1632
+  },
+  {
+   "day": 170,
+   "refs": "Psalm 32-35",
+   "chapters": 4,
+   "verses": 83,
+   "words": 1502
+  },
+  {
+   "day": 171,
+   "refs": "Psalm 36-39",
+   "chapters": 4,
+   "verses": 87,
+   "words": 1556
+  },
+  {
+   "day": 172,
+   "refs": "Psalm 40-45",
+   "chapters": 6,
+   "verses": 89,
+   "words": 1828
+  },
+  {
+   "day": 173,
+   "refs": "Psalm 46-50",
+   "chapters": 5,
+   "verses": 77,
+   "words": 1313
+  },
+  {
+   "day": 174,
+   "refs": "Psalm 51-56",
+   "chapters": 6,
+   "verses": 77,
+   "words": 1409
+  },
+  {
+   "day": 175,
+   "refs": "Psalm 57-63",
+   "chapters": 7,
+   "verses": 82,
+   "words": 1553
+  },
+  {
+   "day": 176,
+   "refs": "Psalm 64-68",
+   "chapters": 5,
+   "verses": 85,
+   "words": 1587
+  },
+  {
+   "day": 177,
+   "refs": "Psalm 69-72",
+   "chapters": 4,
+   "verses": 85,
+   "words": 1612
+  },
+  {
+   "day": 178,
+   "refs": "Psalm 73-77",
+   "chapters": 5,
+   "verses": 93,
+   "words": 1548
+  },
+  {
+   "day": 179,
+   "refs": "Psalm 78-79",
+   "chapters": 2,
+   "verses": 85,
+   "words": 1502
+  },
+  {
+   "day": 180,
+   "refs": "Psalm 80-85",
+   "chapters": 6,
+   "verses": 86,
+   "words": 1444
+  },
+  {
+   "day": 181,
+   "refs": "Psalm 86-89",
+   "chapters": 4,
+   "verses": 94,
+   "words": 1600
+  },
+  {
+   "day": 182,
+   "refs": "Psalm 90-95",
+   "chapters": 6,
+   "verses": 87,
+   "words": 1513
+  },
+  {
+   "day": 183,
+   "refs": "Psalm 96-102",
+   "chapters": 7,
+   "verses": 84,
+   "words": 1456
+  },
+  {
+   "day": 184,
+   "refs": "Psalm 103-105",
+   "chapters": 3,
+   "verses": 102,
+   "words": 1572
+  },
+  {
+   "day": 185,
+   "refs": "Psalm 106-107",
+   "chapters": 2,
+   "verses": 91,
+   "words": 1447
+  },
+  {
+   "day": 186,
+   "refs": "Psalm 108-113",
+   "chapters": 6,
+   "verses": 80,
+   "words": 1373
+  },
+  {
+   "day": 187,
+   "refs": "Psalm 114-118",
+   "chapters": 5,
+   "verses": 76,
+   "words": 1165
+  },
+  {
+   "day": 188,
+   "refs": "Psalm 119",
+   "chapters": 1,
+   "verses": 176,
+   "words": 2423
+  },
+  {
+   "day": 189,
+   "refs": "Psalm 120-131",
+   "chapters": 12,
+   "verses": 77,
+   "words": 1245
+  },
+  {
+   "day": 190,
+   "refs": "Psalm 132-138",
+   "chapters": 7,
+   "verses": 88,
+   "words": 1408
+  },
+  {
+   "day": 191,
+   "refs": "Psalm 139-144",
+   "chapters": 6,
+   "verses": 81,
+   "words": 1557
+  },
+  {
+   "day": 192,
+   "refs": "Psalm 145-150",
+   "chapters": 6,
+   "verses": 80,
+   "words": 1238
+  },
+  {
+   "day": 193,
+   "refs": "Proverbs 1-3",
+   "chapters": 3,
+   "verses": 90,
+   "words": 1369
+  },
+  {
+   "day": 194,
+   "refs": "Proverbs 4-6",
+   "chapters": 3,
+   "verses": 85,
+   "words": 1318
+  },
+  {
+   "day": 195,
+   "refs": "Proverbs 7-9",
+   "chapters": 3,
+   "verses": 81,
+   "words": 1261
+  },
+  {
+   "day": 196,
+   "refs": "Proverbs 10-12",
+   "chapters": 3,
+   "verses": 91,
+   "words": 1527
+  },
+  {
+   "day": 197,
+   "refs": "Proverbs 13-15",
+   "chapters": 3,
+   "verses": 93,
+   "words": 1516
+  },
+  {
+   "day": 198,
+   "refs": "Proverbs 16-18",
+   "chapters": 3,
+   "verses": 85,
+   "words": 1400
+  },
+  {
+   "day": 199,
+   "refs": "Proverbs 19-21",
+   "chapters": 3,
+   "verses": 90,
+   "words": 1505
+  },
+  {
+   "day": 200,
+   "refs": "Proverbs 22-23",
+   "chapters": 2,
+   "verses": 64,
+   "words": 1061
+  },
+  {
+   "day": 201,
+   "refs": "Proverbs 24-26",
+   "chapters": 3,
+   "verses": 90,
+   "words": 1561
+  },
+  {
+   "day": 202,
+   "refs": "Proverbs 27-29",
+   "chapters": 3,
+   "verses": 82,
+   "words": 1413
+  },
+  {
+   "day": 203,
+   "refs": "Proverbs 30-31; Ecclesiastes 1",
+   "chapters": 3,
+   "verses": 82,
+   "words": 1487
+  },
+  {
+   "day": 204,
+   "refs": "Ecclesiastes 2-5",
+   "chapters": 4,
+   "verses": 84,
+   "words": 2164
+  },
+  {
+   "day": 205,
+   "refs": "Ecclesiastes 6-9",
+   "chapters": 4,
+   "verses": 76,
+   "words": 1988
+  },
+  {
+   "day": 206,
+   "refs": "Ecclesiastes 10-12; Song of Solomon 1-2",
+   "chapters": 5,
+   "verses": 78,
+   "words": 1724
+  },
+  {
+   "day": 207,
+   "refs": "Song of Solomon 3-8",
+   "chapters": 6,
+   "verses": 83,
+   "words": 1981
+  },
+  {
+   "day": 208,
+   "refs": "Isaiah 1-4",
+   "chapters": 4,
+   "verses": 85,
+   "words": 2121
+  },
+  {
+   "day": 209,
+   "refs": "Isaiah 5-8",
+   "chapters": 4,
+   "verses": 90,
+   "words": 2480
+  },
+  {
+   "day": 210,
+   "refs": "Isaiah 9-12",
+   "chapters": 4,
+   "verses": 77,
+   "words": 2180
+  },
+  {
+   "day": 211,
+   "refs": "Isaiah 13-17",
+   "chapters": 5,
+   "verses": 91,
+   "words": 2541
+  },
+  {
+   "day": 212,
+   "refs": "Isaiah 18-22",
+   "chapters": 5,
+   "verses": 80,
+   "words": 2247
+  },
+  {
+   "day": 213,
+   "refs": "Isaiah 23-27",
+   "chapters": 5,
+   "verses": 87,
+   "words": 2397
+  },
+  {
+   "day": 214,
+   "refs": "Isaiah 28-30",
+   "chapters": 3,
+   "verses": 86,
+   "words": 2615
+  },
+  {
+   "day": 215,
+   "refs": "Isaiah 31-35",
+   "chapters": 5,
+   "verses": 80,
+   "words": 2142
+  },
+  {
+   "day": 216,
+   "refs": "Isaiah 36-39",
+   "chapters": 4,
+   "verses": 90,
+   "words": 2681
+  },
+  {
+   "day": 217,
+   "refs": "Isaiah 40-42",
+   "chapters": 3,
+   "verses": 85,
+   "words": 2276
+  },
+  {
+   "day": 218,
+   "refs": "Isaiah 43-45",
+   "chapters": 3,
+   "verses": 81,
+   "words": 2371
+  },
+  {
+   "day": 219,
+   "refs": "Isaiah 46-50",
+   "chapters": 5,
+   "verses": 87,
+   "words": 2672
+  },
+  {
+   "day": 220,
+   "refs": "Isaiah 51-55",
+   "chapters": 5,
+   "verses": 80,
+   "words": 2455
+  },
+  {
+   "day": 221,
+   "refs": "Isaiah 56-60",
+   "chapters": 5,
+   "verses": 90,
+   "words": 2706
+  },
+  {
+   "day": 222,
+   "refs": "Isaiah 61-65",
+   "chapters": 5,
+   "verses": 79,
+   "words": 2341
+  },
+  {
+   "day": 223,
+   "refs": "Isaiah 66; Jeremiah 1-2",
+   "chapters": 3,
+   "verses": 80,
+   "words": 2358
+  },
+  {
+   "day": 224,
+   "refs": "Jeremiah 3-5",
+   "chapters": 3,
+   "verses": 87,
+   "words": 2537
+  },
+  {
+   "day": 225,
+   "refs": "Jeremiah 6-8",
+   "chapters": 3,
+   "verses": 86,
+   "words": 2503
+  },
+  {
+   "day": 226,
+   "refs": "Jeremiah 9-12",
+   "chapters": 4,
+   "verses": 91,
+   "words": 2739
+  },
+  {
+   "day": 227,
+   "refs": "Jeremiah 13-16",
+   "chapters": 4,
+   "verses": 91,
+   "words": 2828
+  },
+  {
+   "day": 228,
+   "refs": "Jeremiah 17-20",
+   "chapters": 4,
+   "verses": 83,
+   "words": 2623
+  },
+  {
+   "day": 229,
+   "refs": "Jeremiah 21-24",
+   "chapters": 4,
+   "verses": 94,
+   "words": 2882
+  },
+  {
+   "day": 230,
+   "refs": "Jeremiah 25-27",
+   "chapters": 3,
+   "verses": 84,
+   "words": 2700
+  },
+  {
+   "day": 231,
+   "refs": "Jeremiah 28-30",
+   "chapters": 3,
+   "verses": 73,
+   "words": 2262
+  },
+  {
+   "day": 232,
+   "refs": "Jeremiah 31-32",
+   "chapters": 2,
+   "verses": 84,
+   "words": 2726
+  },
+  {
+   "day": 233,
+   "refs": "Jeremiah 33-36",
+   "chapters": 4,
+   "verses": 99,
+   "words": 3433
+  },
+  {
+   "day": 234,
+   "refs": "Jeremiah 37-40",
+   "chapters": 4,
+   "verses": 83,
+   "words": 2821
+  },
+  {
+   "day": 235,
+   "refs": "Jeremiah 41-44",
+   "chapters": 4,
+   "verses": 83,
+   "words": 3126
+  },
+  {
+   "day": 236,
+   "refs": "Jeremiah 45-48",
+   "chapters": 4,
+   "verses": 87,
+   "words": 2360
+  },
+  {
+   "day": 237,
+   "refs": "Jeremiah 49-50",
+   "chapters": 2,
+   "verses": 85,
+   "words": 2640
+  },
+  {
+   "day": 238,
+   "refs": "Jeremiah 51",
+   "chapters": 1,
+   "verses": 64,
+   "words": 1853
+  },
+  {
+   "day": 239,
+   "refs": "Jeremiah 52; Lamentations 1-2",
+   "chapters": 3,
+   "verses": 78,
+   "words": 2715
+  },
+  {
+   "day": 240,
+   "refs": "Lamentations 3-4",
+   "chapters": 2,
+   "verses": 88,
+   "words": 1474
+  },
+  {
+   "day": 241,
+   "refs": "Lamentations 5; Ezekiel 1-3",
+   "chapters": 4,
+   "verses": 87,
+   "words": 2248
+  },
+  {
+   "day": 242,
+   "refs": "Ezekiel 4-7",
+   "chapters": 4,
+   "verses": 75,
+   "words": 2385
+  },
+  {
+   "day": 243,
+   "refs": "Ezekiel 8-11",
+   "chapters": 4,
+   "verses": 76,
+   "words": 2435
+  },
+  {
+   "day": 244,
+   "refs": "Ezekiel 12-15",
+   "chapters": 4,
+   "verses": 82,
+   "words": 2488
+  },
+  {
+   "day": 245,
+   "refs": "Ezekiel 16-17",
+   "chapters": 2,
+   "verses": 87,
+   "words": 2593
+  },
+  {
+   "day": 246,
+   "refs": "Ezekiel 18-20",
+   "chapters": 3,
+   "verses": 95,
+   "words": 2876
+  },
+  {
+   "day": 247,
+   "refs": "Ezekiel 21-22",
+   "chapters": 2,
+   "verses": 63,
+   "words": 1785
+  },
+  {
+   "day": 248,
+   "refs": "Ezekiel 23-25",
+   "chapters": 3,
+   "verses": 93,
+   "words": 2603
+  },
+  {
+   "day": 249,
+   "refs": "Ezekiel 26-28",
+   "chapters": 3,
+   "verses": 83,
+   "words": 2443
+  },
+  {
+   "day": 250,
+   "refs": "Ezekiel 29-32",
+   "chapters": 4,
+   "verses": 97,
+   "words": 3231
+  },
+  {
+   "day": 251,
+   "refs": "Ezekiel 33-35",
+   "chapters": 3,
+   "verses": 79,
+   "words": 2431
+  },
+  {
+   "day": 252,
+   "refs": "Ezekiel 36-38",
+   "chapters": 3,
+   "verses": 89,
+   "words": 2826
+  },
+  {
+   "day": 253,
+   "refs": "Ezekiel 39-40",
+   "chapters": 2,
+   "verses": 78,
+   "words": 2458
+  },
+  {
+   "day": 254,
+   "refs": "Ezekiel 41-43",
+   "chapters": 3,
+   "verses": 73,
+   "words": 2277
+  },
+  {
+   "day": 255,
+   "refs": "Ezekiel 44-46",
+   "chapters": 3,
+   "verses": 80,
+   "words": 2793
+  },
+  {
+   "day": 256,
+   "refs": "Ezekiel 47-48; Daniel 1",
+   "chapters": 3,
+   "verses": 79,
+   "words": 2414
+  },
+  {
+   "day": 257,
+   "refs": "Daniel 2-3",
+   "chapters": 2,
+   "verses": 79,
+   "words": 2492
+  },
+  {
+   "day": 258,
+   "refs": "Daniel 4-6",
+   "chapters": 3,
+   "verses": 96,
+   "words": 3190
+  },
+  {
+   "day": 259,
+   "refs": "Daniel 7-9",
+   "chapters": 3,
+   "verses": 82,
+   "words": 2744
+  },
+  {
+   "day": 260,
+   "refs": "Daniel 10-12",
+   "chapters": 3,
+   "verses": 79,
+   "words": 2587
+  },
+  {
+   "day": 261,
+   "refs": "Hosea 1-6",
+   "chapters": 6,
+   "verses": 84,
+   "words": 2276
+  },
+  {
+   "day": 262,
+   "refs": "Hosea 7-12",
+   "chapters": 6,
+   "verses": 88,
+   "words": 2240
+  },
+  {
+   "day": 263,
+   "refs": "Hosea 13-14; Joel 1-2",
+   "chapters": 4,
+   "verses": 77,
+   "words": 2124
+  },
+  {
+   "day": 264,
+   "refs": "Joel 3; Amos 1-4",
+   "chapters": 5,
+   "verses": 80,
+   "words": 2292
+  },
+  {
+   "day": 265,
+   "refs": "Amos 5-9",
+   "chapters": 5,
+   "verses": 87,
+   "words": 2491
+  },
+  {
+   "day": 266,
+   "refs": "Obadiah; Jonah 1-4; Micah 1",
+   "chapters": 6,
+   "verses": 85,
+   "words": 2441
+  },
+  {
+   "day": 267,
+   "refs": "Micah 2-7",
+   "chapters": 6,
+   "verses": 89,
+   "words": 2700
+  },
+  {
+   "day": 268,
+   "refs": "Nahum 1-3; Habakkuk 1-2",
+   "chapters": 5,
+   "verses": 84,
+   "words": 2270
+  },
+  {
+   "day": 269,
+   "refs": "Habakkuk 3; Zephaniah 1-3; Haggai 1",
+   "chapters": 5,
+   "verses": 87,
+   "words": 2556
+  },
+  {
+   "day": 270,
+   "refs": "Haggai 2; Zechariah 1-4",
+   "chapters": 5,
+   "verses": 81,
+   "words": 2279
+  },
+  {
+   "day": 271,
+   "refs": "Zechariah 5-9",
+   "chapters": 5,
+   "verses": 80,
+   "words": 2380
+  },
+  {
+   "day": 272,
+   "refs": "Zechariah 10-14; Malachi 1",
+   "chapters": 6,
+   "verses": 87,
+   "words": 2950
+  },
+  {
+   "day": 273,
+   "refs": "Malachi 2-4; Matthew 1-2",
+   "chapters": 5,
+   "verses": 89,
+   "words": 2386
+  },
+  {
+   "day": 274,
+   "refs": "Matthew 3-5",
+   "chapters": 3,
+   "verses": 90,
+   "words": 2025
+  },
+  {
+   "day": 275,
+   "refs": "Matthew 6-8",
+   "chapters": 3,
+   "verses": 97,
+   "words": 2193
+  },
+  {
+   "day": 276,
+   "refs": "Matthew 9-10",
+   "chapters": 2,
+   "verses": 80,
+   "words": 1756
+  },
+  {
+   "day": 277,
+   "refs": "Matthew 11-12",
+   "chapters": 2,
+   "verses": 80,
+   "words": 1836
+  },
+  {
+   "day": 278,
+   "refs": "Matthew 13-14",
+   "chapters": 2,
+   "verses": 94,
+   "words": 2088
+  },
+  {
+   "day": 279,
+   "refs": "Matthew 15-16",
+   "chapters": 2,
+   "verses": 67,
+   "words": 1473
+  },
+  {
+   "day": 280,
+   "refs": "Matthew 17-19",
+   "chapters": 3,
+   "verses": 92,
+   "words": 2208
+  },
+  {
+   "day": 281,
+   "refs": "Matthew 20-21",
+   "chapters": 2,
+   "verses": 80,
+   "words": 1905
+  },
+  {
+   "day": 282,
+   "refs": "Matthew 22-23",
+   "chapters": 2,
+   "verses": 85,
+   "words": 1661
+  },
+  {
+   "day": 283,
+   "refs": "Matthew 24-25",
+   "chapters": 2,
+   "verses": 97,
+   "words": 2042
+  },
+  {
+   "day": 284,
+   "refs": "Matthew 26",
+   "chapters": 1,
+   "verses": 75,
+   "words": 1625
+  },
+  {
+   "day": 285,
+   "refs": "Matthew 27-28",
+   "chapters": 2,
+   "verses": 86,
+   "words": 1780
+  },
+  {
+   "day": 286,
+   "refs": "Mark 1-3",
+   "chapters": 3,
+   "verses": 108,
+   "words": 2317
+  },
+  {
+   "day": 287,
+   "refs": "Mark 4-5",
+   "chapters": 2,
+   "verses": 84,
+   "words": 1875
+  },
+  {
+   "day": 288,
+   "refs": "Mark 6-7",
+   "chapters": 2,
+   "verses": 93,
+   "words": 2129
+  },
+  {
+   "day": 289,
+   "refs": "Mark 8-9",
+   "chapters": 2,
+   "verses": 88,
+   "words": 2006
+  },
+  {
+   "day": 290,
+   "refs": "Mark 10-11",
+   "chapters": 2,
+   "verses": 85,
+   "words": 1996
+  },
+  {
+   "day": 291,
+   "refs": "Mark 12-13",
+   "chapters": 2,
+   "verses": 81,
+   "words": 1886
+  },
+  {
+   "day": 292,
+   "refs": "Mark 14",
+   "chapters": 1,
+   "verses": 72,
+   "words": 1595
+  },
+  {
+   "day": 293,
+   "refs": "Mark 15-16",
+   "chapters": 2,
+   "verses": 67,
+   "words": 1362
+  },
+  {
+   "day": 294,
+   "refs": "Luke 1",
+   "chapters": 1,
+   "verses": 80,
+   "words": 1583
+  },
+  {
+   "day": 295,
+   "refs": "Luke 2-3",
+   "chapters": 2,
+   "verses": 90,
+   "words": 2111
+  },
+  {
+   "day": 296,
+   "refs": "Luke 4-5",
+   "chapters": 2,
+   "verses": 83,
+   "words": 1970
+  },
+  {
+   "day": 297,
+   "refs": "Luke 6-7",
+   "chapters": 2,
+   "verses": 99,
+   "words": 2438
+  },
+  {
+   "day": 298,
+   "refs": "Luke 8-9",
+   "chapters": 2,
+   "verses": 118,
+   "words": 2888
+  },
+  {
+   "day": 299,
+   "refs": "Luke 10-11",
+   "chapters": 2,
+   "verses": 96,
+   "words": 2323
+  },
+  {
+   "day": 300,
+   "refs": "Luke 12-13",
+   "chapters": 2,
+   "verses": 94,
+   "words": 2271
+  },
+  {
+   "day": 301,
+   "refs": "Luke 14-15",
+   "chapters": 2,
+   "verses": 67,
+   "words": 1537
+  },
+  {
+   "day": 302,
+   "refs": "Luke 16-17",
+   "chapters": 2,
+   "verses": 68,
+   "words": 1561
+  },
+  {
+   "day": 303,
+   "refs": "Luke 18-19",
+   "chapters": 2,
+   "verses": 91,
+   "words": 1915
+  },
+  {
+   "day": 304,
+   "refs": "Luke 20-21",
+   "chapters": 2,
+   "verses": 85,
+   "words": 1774
+  },
+  {
+   "day": 305,
+   "refs": "Luke 22",
+   "chapters": 1,
+   "verses": 71,
+   "words": 1396
+  },
+  {
+   "day": 306,
+   "refs": "Luke 23-24",
+   "chapters": 2,
+   "verses": 109,
+   "words": 2172
+  },
+  {
+   "day": 307,
+   "refs": "John 1-3",
+   "chapters": 3,
+   "verses": 112,
+   "words": 2277
+  },
+  {
+   "day": 308,
+   "refs": "John 4-5",
+   "chapters": 2,
+   "verses": 101,
+   "words": 2095
+  },
+  {
+   "day": 309,
+   "refs": "John 6",
+   "chapters": 1,
+   "verses": 71,
+   "words": 1506
+  },
+  {
+   "day": 310,
+   "refs": "John 7-8",
+   "chapters": 2,
+   "verses": 112,
+   "words": 2309
+  },
+  {
+   "day": 311,
+   "refs": "John 9-10",
+   "chapters": 2,
+   "verses": 83,
+   "words": 1696
+  },
+  {
+   "day": 312,
+   "refs": "John 11-12",
+   "chapters": 2,
+   "verses": 107,
+   "words": 2217
+  },
+  {
+   "day": 313,
+   "refs": "John 13-14",
+   "chapters": 2,
+   "verses": 69,
+   "words": 1557
+  },
+  {
+   "day": 314,
+   "refs": "John 15-17",
+   "chapters": 3,
+   "verses": 86,
+   "words": 2038
+  },
+  {
+   "day": 315,
+   "refs": "John 18-19",
+   "chapters": 2,
+   "verses": 82,
+   "words": 1957
+  },
+  {
+   "day": 316,
+   "refs": "John 20-21; Acts 1",
+   "chapters": 3,
+   "verses": 82,
+   "words": 2103
+  },
+  {
+   "day": 317,
+   "refs": "Acts 2-3",
+   "chapters": 2,
+   "verses": 73,
+   "words": 1655
+  },
+  {
+   "day": 318,
+   "refs": "Acts 4-5",
+   "chapters": 2,
+   "verses": 79,
+   "words": 1894
+  },
+  {
+   "day": 319,
+   "refs": "Acts 6-7",
+   "chapters": 2,
+   "verses": 75,
+   "words": 1785
+  },
+  {
+   "day": 320,
+   "refs": "Acts 8-9",
+   "chapters": 2,
+   "verses": 83,
+   "words": 1929
+  },
+  {
+   "day": 321,
+   "refs": "Acts 10-11",
+   "chapters": 2,
+   "verses": 78,
+   "words": 1775
+  },
+  {
+   "day": 322,
+   "refs": "Acts 12-13",
+   "chapters": 2,
+   "verses": 77,
+   "words": 1934
+  },
+  {
+   "day": 323,
+   "refs": "Acts 14-15",
+   "chapters": 2,
+   "verses": 69,
+   "words": 1552
+  },
+  {
+   "day": 324,
+   "refs": "Acts 16-18",
+   "chapters": 3,
+   "verses": 102,
+   "words": 2462
+  },
+  {
+   "day": 325,
+   "refs": "Acts 19-20",
+   "chapters": 2,
+   "verses": 79,
+   "words": 1857
+  },
+  {
+   "day": 326,
+   "refs": "Acts 21-22",
+   "chapters": 2,
+   "verses": 70,
+   "words": 1840
+  },
+  {
+   "day": 327,
+   "refs": "Acts 23-25",
+   "chapters": 3,
+   "verses": 89,
+   "words": 2272
+  },
+  {
+   "day": 328,
+   "refs": "Acts 26-27",
+   "chapters": 2,
+   "verses": 76,
+   "words": 1814
+  },
+  {
+   "day": 329,
+   "refs": "Acts 28; Romans 1-2",
+   "chapters": 3,
+   "verses": 92,
+   "words": 2136
+  },
+  {
+   "day": 330,
+   "refs": "Romans 3-6",
+   "chapters": 4,
+   "verses": 100,
+   "words": 2072
+  },
+  {
+   "day": 331,
+   "refs": "Romans 7-9",
+   "chapters": 3,
+   "verses": 97,
+   "words": 2227
+  },
+  {
+   "day": 332,
+   "refs": "Romans 10-13",
+   "chapters": 4,
+   "verses": 92,
+   "words": 2037
+  },
+  {
+   "day": 333,
+   "refs": "Romans 14-16",
+   "chapters": 3,
+   "verses": 83,
+   "words": 1768
+  },
+  {
+   "day": 334,
+   "refs": "1 Corinthians 1-4",
+   "chapters": 4,
+   "verses": 91,
+   "words": 1990
+  },
+  {
+   "day": 335,
+   "refs": "1 Corinthians 5-8",
+   "chapters": 4,
+   "verses": 86,
+   "words": 2054
+  },
+  {
+   "day": 336,
+   "refs": "1 Corinthians 9-11",
+   "chapters": 3,
+   "verses": 94,
+   "words": 2056
+  },
+  {
+   "day": 337,
+   "refs": "1 Corinthians 12-14",
+   "chapters": 3,
+   "verses": 84,
+   "words": 1750
+  },
+  {
+   "day": 338,
+   "refs": "1 Corinthians 15-16",
+   "chapters": 2,
+   "verses": 82,
+   "words": 1612
+  },
+  {
+   "day": 339,
+   "refs": "2 Corinthians 1-5",
+   "chapters": 5,
+   "verses": 98,
+   "words": 2274
+  },
+  {
+   "day": 340,
+   "refs": "2 Corinthians 6-10",
+   "chapters": 5,
+   "verses": 91,
+   "words": 2169
+  },
+  {
+   "day": 341,
+   "refs": "2 Corinthians 11-13; Galatians 1",
+   "chapters": 4,
+   "verses": 92,
+   "words": 2075
+  },
+  {
+   "day": 342,
+   "refs": "Galatians 2-4",
+   "chapters": 3,
+   "verses": 81,
+   "words": 1831
+  },
+  {
+   "day": 343,
+   "refs": "Galatians 5-6; Ephesians 1-2",
+   "chapters": 4,
+   "verses": 89,
+   "words": 1761
+  },
+  {
+   "day": 344,
+   "refs": "Ephesians 3-5",
+   "chapters": 3,
+   "verses": 86,
+   "words": 1591
+  },
+  {
+   "day": 345,
+   "refs": "Ephesians 6; Philippians 1-2",
+   "chapters": 3,
+   "verses": 84,
+   "words": 1703
+  },
+  {
+   "day": 346,
+   "refs": "Philippians 3-4; Colossians 1-2",
+   "chapters": 4,
+   "verses": 96,
+   "words": 2109
+  },
+  {
+   "day": 347,
+   "refs": "Colossians 3-4; 1 Thessalonians 1-3",
+   "chapters": 5,
+   "verses": 86,
+   "words": 1849
+  },
+  {
+   "day": 348,
+   "refs": "1 Thessalonians 4-5; 2 Thessalonians 1-3",
+   "chapters": 5,
+   "verses": 93,
+   "words": 1832
+  },
+  {
+   "day": 349,
+   "refs": "1 Timothy 1-5",
+   "chapters": 5,
+   "verses": 92,
+   "words": 1785
+  },
+  {
+   "day": 350,
+   "refs": "1 Timothy 6; 2 Timothy 1-3",
+   "chapters": 4,
+   "verses": 82,
+   "words": 1706
+  },
+  {
+   "day": 351,
+   "refs": "2 Timothy 4; Titus 1-3; Philemon",
+   "chapters": 5,
+   "verses": 93,
+   "words": 1751
+  },
+  {
+   "day": 352,
+   "refs": "Hebrews 1-5",
+   "chapters": 5,
+   "verses": 81,
+   "words": 1897
+  },
+  {
+   "day": 353,
+   "refs": "Hebrews 6-9",
+   "chapters": 4,
+   "verses": 89,
+   "words": 2099
+  },
+  {
+   "day": 354,
+   "refs": "Hebrews 10-11",
+   "chapters": 2,
+   "verses": 79,
+   "words": 1706
+  },
+  {
+   "day": 355,
+   "refs": "Hebrews 12-13; James 1",
+   "chapters": 3,
+   "verses": 81,
+   "words": 1741
+  },
+  {
+   "day": 356,
+   "refs": "James 2-5",
+   "chapters": 4,
+   "verses": 81,
+   "words": 1760
+  },
+  {
+   "day": 357,
+   "refs": "1 Peter 1-4",
+   "chapters": 4,
+   "verses": 91,
+   "words": 2176
+  },
+  {
+   "day": 358,
+   "refs": "1 Peter 5; 2 Peter 1-3",
+   "chapters": 4,
+   "verses": 75,
+   "words": 1853
+  },
+  {
+   "day": 359,
+   "refs": "1 John 1-4",
+   "chapters": 4,
+   "verses": 84,
+   "words": 1997
+  },
+  {
+   "day": 360,
+   "refs": "1 John 5; 2 John; 3 John; Jude",
+   "chapters": 4,
+   "verses": 73,
+   "words": 1720
+  },
+  {
+   "day": 361,
+   "refs": "Revelation 1-4",
+   "chapters": 4,
+   "verses": 82,
+   "words": 2400
+  },
+  {
+   "day": 362,
+   "refs": "Revelation 5-9",
+   "chapters": 5,
+   "verses": 82,
+   "words": 2455
+  },
+  {
+   "day": 363,
+   "refs": "Revelation 10-14",
+   "chapters": 5,
+   "verses": 85,
+   "words": 2619
+  },
+  {
+   "day": 364,
+   "refs": "Revelation 15-18",
+   "chapters": 4,
+   "verses": 71,
+   "words": 2088
+  },
+  {
+   "day": 365,
+   "refs": "Revelation 19-22",
+   "chapters": 4,
+   "verses": 84,
+   "words": 2433
+  }
+ ]
+}

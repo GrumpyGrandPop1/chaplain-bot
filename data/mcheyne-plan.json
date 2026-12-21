@@ -1,0 +1,4752 @@
+{
+ "name": "M'Cheyne one-year plan (Robert Murray M'Cheyne, 1842)",
+ "source_url": "https://www.netministries.org/resources/resource-mcheyne-reading-plan",
+ "source_note": "M'Cheyne Bible reading calendar (1842, public domain), 365 days, four readings a day: two family readings and two private readings. Day 1 = January 1 ... day 365 = December 31. Taken from github.com/khornberg/readingplans mcheyne.json and checked against the NetMinistries calendar (all 365 days identical apart from book-name spelling). Built 2026-12-16 by build_plans.py.",
+ "days": [
+  {
+   "day": 1,
+   "date": "January 1",
+   "family": [
+    "Genesis 1",
+    "Matthew 1"
+   ],
+   "private": [
+    "Ezra 1",
+    "Acts 1"
+   ],
+   "refs": "Genesis 1; Matthew 1; Ezra 1; Acts 1"
+  },
+  {
+   "day": 2,
+   "date": "January 2",
+   "family": [
+    "Genesis 2",
+    "Matthew 2"
+   ],
+   "private": [
+    "Ezra 2",
+    "Acts 2"
+   ],
+   "refs": "Genesis 2; Matthew 2; Ezra 2; Acts 2"
+  },
+  {
+   "day": 3,
+   "date": "January 3",
+   "family": [
+    "Genesis 3",
+    "Matthew 3"
+   ],
+   "private": [
+    "Ezra 3",
+    "Acts 3"
+   ],
+   "refs": "Genesis 3; Matthew 3; Ezra 3; Acts 3"
+  },
+  {
+   "day": 4,
+   "date": "January 4",
+   "family": [
+    "Genesis 4",
+    "Matthew 4"
+   ],
+   "private": [
+    "Ezra 4",
+    "Acts 4"
+   ],
+   "refs": "Genesis 4; Matthew 4; Ezra 4; Acts 4"
+  },
+  {
+   "day": 5,
+   "date": "January 5",
+   "family": [
+    "Genesis 5",
+    "Matthew 5"
+   ],
+   "private": [
+    "Ezra 5",
+    "Acts 5"
+   ],
+   "refs": "Genesis 5; Matthew 5; Ezra 5; Acts 5"
+  },
+  {
+   "day": 6,
+   "date": "January 6",
+   "family": [
+    "Genesis 6",
+    "Matthew 6"
+   ],
+   "private": [
+    "Ezra 6",
+    "Acts 6"
+   ],
+   "refs": "Genesis 6; Matthew 6; Ezra 6; Acts 6"
+  },
+  {
+   "day": 7,
+   "date": "January 7",
+   "family": [
+    "Genesis 7",
+    "Matthew 7"
+   ],
+   "private": [
+    "Ezra 7",
+    "Acts 7"
+   ],
+   "refs": "Genesis 7; Matthew 7; Ezra 7; Acts 7"
+  },
+  {
+   "day": 8,
+   "date": "January 8",
+   "family": [
+    "Genesis 8",
+    "Matthew 8"
+   ],
+   "private": [
+    "Ezra 8",
+    "Acts 8"
+   ],
+   "refs": "Genesis 8; Matthew 8; Ezra 8; Acts 8"
+  },
+  {
+   "day": 9,
+   "date": "January 9",
+   "family": [
+    "Genesis 9-10",
+    "Matthew 9"
+   ],
+   "private": [
+    "Ezra 9",
+    "Acts 9"
+   ],
+   "refs": "Genesis 9-10; Matthew 9; Ezra 9; Acts 9"
+  },
+  {
+   "day": 10,
+   "date": "January 10",
+   "family": [
+    "Genesis 11",
+    "Matthew 10"
+   ],
+   "private": [
+    "Ezra 10",
+    "Acts 10"
+   ],
+   "refs": "Genesis 11; Matthew 10; Ezra 10; Acts 10"
+  },
+  {
+   "day": 11,
+   "date": "January 11",
+   "family": [
+    "Genesis 12",
+    "Matthew 11"
+   ],
+   "private": [
+    "Nehemiah 1",
+    "Acts 11"
+   ],
+   "refs": "Genesis 12; Matthew 11; Nehemiah 1; Acts 11"
+  },
+  {
+   "day": 12,
+   "date": "January 12",
+   "family": [
+    "Genesis 13",
+    "Matthew 12"
+   ],
+   "private": [
+    "Nehemiah 2",
+    "Acts 12"
+   ],
+   "refs": "Genesis 13; Matthew 12; Nehemiah 2; Acts 12"
+  },
+  {
+   "day": 13,
+   "date": "January 13",
+   "family": [
+    "Genesis 14",
+    "Matthew 13"
+   ],
+   "private": [
+    "Nehemiah 3",
+    "Acts 13"
+   ],
+   "refs": "Genesis 14; Matthew 13; Nehemiah 3; Acts 13"
+  },
+  {
+   "day": 14,
+   "date": "January 14",
+   "family": [
+    "Genesis 15",
+    "Matthew 14"
+   ],
+   "private": [
+    "Nehemiah 4",
+    "Acts 14"
+   ],
+   "refs": "Genesis 15; Matthew 14; Nehemiah 4; Acts 14"
+  },
+  {
+   "day": 15,
+   "date": "January 15",
+   "family": [
+    "Genesis 16",
+    "Matthew 15"
+   ],
+   "private": [
+    "Nehemiah 5",
+    "Acts 15"
+   ],
+   "refs": "Genesis 16; Matthew 15; Nehemiah 5; Acts 15"
+  },
+  {
+   "day": 16,
+   "date": "January 16",
+   "family": [
+    "Genesis 17",
+    "Matthew 16"
+   ],
+   "private": [
+    "Nehemiah 6",
+    "Acts 16"
+   ],
+   "refs": "Genesis 17; Matthew 16; Nehemiah 6; Acts 16"
+  },
+  {
+   "day": 17,
+   "date": "January 17",
+   "family": [
+    "Genesis 18",
+    "Matthew 17"
+   ],
+   "private": [
+    "Nehemiah 7",
+    "Acts 17"
+   ],
+   "refs": "Genesis 18; Matthew 17; Nehemiah 7; Acts 17"
+  },
+  {
+   "day": 18,
+   "date": "January 18",
+   "family": [
+    "Genesis 19",
+    "Matthew 18"
+   ],
+   "private": [
+    "Nehemiah 8",
+    "Acts 18"
+   ],
+   "refs": "Genesis 19; Matthew 18; Nehemiah 8; Acts 18"
+  },
+  {
+   "day": 19,
+   "date": "January 19",
+   "family": [
+    "Genesis 20",
+    "Matthew 19"
+   ],
+   "private": [
+    "Nehemiah 9",
+    "Acts 19"
+   ],
+   "refs": "Genesis 20; Matthew 19; Nehemiah 9; Acts 19"
+  },
+  {
+   "day": 20,
+   "date": "January 20",
+   "family": [
+    "Genesis 21",
+    "Matthew 20"
+   ],
+   "private": [
+    "Nehemiah 10",
+    "Acts 20"
+   ],
+   "refs": "Genesis 21; Matthew 20; Nehemiah 10; Acts 20"
+  },
+  {
+   "day": 21,
+   "date": "January 21",
+   "family": [
+    "Genesis 22",
+    "Matthew 21"
+   ],
+   "private": [
+    "Nehemiah 11",
+    "Acts 21"
+   ],
+   "refs": "Genesis 22; Matthew 21; Nehemiah 11; Acts 21"
+  },
+  {
+   "day": 22,
+   "date": "January 22",
+   "family": [
+    "Genesis 23",
+    "Matthew 22"
+   ],
+   "private": [
+    "Nehemiah 12",
+    "Acts 22"
+   ],
+   "refs": "Genesis 23; Matthew 22; Nehemiah 12; Acts 22"
+  },
+  {
+   "day": 23,
+   "date": "January 23",
+   "family": [
+    "Genesis 24",
+    "Matthew 23"
+   ],
+   "private": [
+    "Nehemiah 13",
+    "Acts 23"
+   ],
+   "refs": "Genesis 24; Matthew 23; Nehemiah 13; Acts 23"
+  },
+  {
+   "day": 24,
+   "date": "January 24",
+   "family": [
+    "Genesis 25",
+    "Matthew 24"
+   ],
+   "private": [
+    "Esther 1",
+    "Acts 24"
+   ],
+   "refs": "Genesis 25; Matthew 24; Esther 1; Acts 24"
+  },
+  {
+   "day": 25,
+   "date": "January 25",
+   "family": [
+    "Genesis 26",
+    "Matthew 25"
+   ],
+   "private": [
+    "Esther 2",
+    "Acts 25"
+   ],
+   "refs": "Genesis 26; Matthew 25; Esther 2; Acts 25"
+  },
+  {
+   "day": 26,
+   "date": "January 26",
+   "family": [
+    "Genesis 27",
+    "Matthew 26"
+   ],
+   "private": [
+    "Esther 3",
+    "Acts 26"
+   ],
+   "refs": "Genesis 27; Matthew 26; Esther 3; Acts 26"
+  },
+  {
+   "day": 27,
+   "date": "January 27",
+   "family": [
+    "Genesis 28",
+    "Matthew 27"
+   ],
+   "private": [
+    "Esther 4",
+    "Acts 27"
+   ],
+   "refs": "Genesis 28; Matthew 27; Esther 4; Acts 27"
+  },
+  {
+   "day": 28,
+   "date": "January 28",
+   "family": [
+    "Genesis 29",
+    "Matthew 28"
+   ],
+   "private": [
+    "Esther 5",
+    "Acts 28"
+   ],
+   "refs": "Genesis 29; Matthew 28; Esther 5; Acts 28"
+  },
+  {
+   "day": 29,
+   "date": "January 29",
+   "family": [
+    "Genesis 30",
+    "Mark 1"
+   ],
+   "private": [
+    "Esther 6",
+    "Romans 1"
+   ],
+   "refs": "Genesis 30; Mark 1; Esther 6; Romans 1"
+  },
+  {
+   "day": 30,
+   "date": "January 30",
+   "family": [
+    "Genesis 31",
+    "Mark 2"
+   ],
+   "private": [
+    "Esther 7",
+    "Romans 2"
+   ],
+   "refs": "Genesis 31; Mark 2; Esther 7; Romans 2"
+  },
+  {
+   "day": 31,
+   "date": "January 31",
+   "family": [
+    "Genesis 32",
+    "Mark 3"
+   ],
+   "private": [
+    "Esther 8",
+    "Romans 3"
+   ],
+   "refs": "Genesis 32; Mark 3; Esther 8; Romans 3"
+  },
+  {
+   "day": 32,
+   "date": "February 1",
+   "family": [
+    "Genesis 33",
+    "Mark 4"
+   ],
+   "private": [
+    "Esther 9-10",
+    "Romans 4"
+   ],
+   "refs": "Genesis 33; Mark 4; Esther 9-10; Romans 4"
+  },
+  {
+   "day": 33,
+   "date": "February 2",
+   "family": [
+    "Genesis 34",
+    "Mark 5"
+   ],
+   "private": [
+    "Job 1",
+    "Romans 5"
+   ],
+   "refs": "Genesis 34; Mark 5; Job 1; Romans 5"
+  },
+  {
+   "day": 34,
+   "date": "February 3",
+   "family": [
+    "Genesis 35-36",
+    "Mark 6"
+   ],
+   "private": [
+    "Job 2",
+    "Romans 6"
+   ],
+   "refs": "Genesis 35-36; Mark 6; Job 2; Romans 6"
+  },
+  {
+   "day": 35,
+   "date": "February 4",
+   "family": [
+    "Genesis 37",
+    "Mark 7"
+   ],
+   "private": [
+    "Job 3",
+    "Romans 7"
+   ],
+   "refs": "Genesis 37; Mark 7; Job 3; Romans 7"
+  },
+  {
+   "day": 36,
+   "date": "February 5",
+   "family": [
+    "Genesis 38",
+    "Mark 8"
+   ],
+   "private": [
+    "Job 4",
+    "Romans 8"
+   ],
+   "refs": "Genesis 38; Mark 8; Job 4; Romans 8"
+  },
+  {
+   "day": 37,
+   "date": "February 6",
+   "family": [
+    "Genesis 39",
+    "Mark 9"
+   ],
+   "private": [
+    "Job 5",
+    "Romans 9"
+   ],
+   "refs": "Genesis 39; Mark 9; Job 5; Romans 9"
+  },
+  {
+   "day": 38,
+   "date": "February 7",
+   "family": [
+    "Genesis 40",
+    "Mark 10"
+   ],
+   "private": [
+    "Job 6",
+    "Romans 10"
+   ],
+   "refs": "Genesis 40; Mark 10; Job 6; Romans 10"
+  },
+  {
+   "day": 39,
+   "date": "February 8",
+   "family": [
+    "Genesis 41",
+    "Mark 11"
+   ],
+   "private": [
+    "Job 7",
+    "Romans 11"
+   ],
+   "refs": "Genesis 41; Mark 11; Job 7; Romans 11"
+  },
+  {
+   "day": 40,
+   "date": "February 9",
+   "family": [
+    "Genesis 42",
+    "Mark 12"
+   ],
+   "private": [
+    "Job 8",
+    "Romans 12"
+   ],
+   "refs": "Genesis 42; Mark 12; Job 8; Romans 12"
+  },
+  {
+   "day": 41,
+   "date": "February 10",
+   "family": [
+    "Genesis 43",
+    "Mark 13"
+   ],
+   "private": [
+    "Job 9",
+    "Romans 13"
+   ],
+   "refs": "Genesis 43; Mark 13; Job 9; Romans 13"
+  },
+  {
+   "day": 42,
+   "date": "February 11",
+   "family": [
+    "Genesis 44",
+    "Mark 14"
+   ],
+   "private": [
+    "Job 10",
+    "Romans 14"
+   ],
+   "refs": "Genesis 44; Mark 14; Job 10; Romans 14"
+  },
+  {
+   "day": 43,
+   "date": "February 12",
+   "family": [
+    "Genesis 45",
+    "Mark 15"
+   ],
+   "private": [
+    "Job 11",
+    "Romans 15"
+   ],
+   "refs": "Genesis 45; Mark 15; Job 11; Romans 15"
+  },
+  {
+   "day": 44,
+   "date": "February 13",
+   "family": [
+    "Genesis 46",
+    "Mark 16"
+   ],
+   "private": [
+    "Job 12",
+    "Romans 16"
+   ],
+   "refs": "Genesis 46; Mark 16; Job 12; Romans 16"
+  },
+  {
+   "day": 45,
+   "date": "February 14",
+   "family": [
+    "Genesis 47",
+    "Luke 1:1-38"
+   ],
+   "private": [
+    "Job 13",
+    "1 Corinthians 1"
+   ],
+   "refs": "Genesis 47; Luke 1:1-38; Job 13; 1 Corinthians 1"
+  },
+  {
+   "day": 46,
+   "date": "February 15",
+   "family": [
+    "Genesis 48",
+    "Luke 1:39-80"
+   ],
+   "private": [
+    "Job 14",
+    "1 Corinthians 2"
+   ],
+   "refs": "Genesis 48; Luke 1:39-80; Job 14; 1 Corinthians 2"
+  },
+  {
+   "day": 47,
+   "date": "February 16",
+   "family": [
+    "Genesis 49",
+    "Luke 2"
+   ],
+   "private": [
+    "Job 15",
+    "1 Corinthians 3"
+   ],
+   "refs": "Genesis 49; Luke 2; Job 15; 1 Corinthians 3"
+  },
+  {
+   "day": 48,
+   "date": "February 17",
+   "family": [
+    "Genesis 50",
+    "Luke 3"
+   ],
+   "private": [
+    "Job 16-17",
+    "1 Corinthians 4"
+   ],
+   "refs": "Genesis 50; Luke 3; Job 16-17; 1 Corinthians 4"
+  },
+  {
+   "day": 49,
+   "date": "February 18",
+   "family": [
+    "Exodus 1",
+    "Luke 4"
+   ],
+   "private": [
+    "Job 18",
+    "1 Corinthians 5"
+   ],
+   "refs": "Exodus 1; Luke 4; Job 18; 1 Corinthians 5"
+  },
+  {
+   "day": 50,
+   "date": "February 19",
+   "family": [
+    "Exodus 2",
+    "Luke 5"
+   ],
+   "private": [
+    "Job 19",
+    "1 Corinthians 6"
+   ],
+   "refs": "Exodus 2; Luke 5; Job 19; 1 Corinthians 6"
+  },
+  {
+   "day": 51,
+   "date": "February 20",
+   "family": [
+    "Exodus 3",
+    "Luke 6"
+   ],
+   "private": [
+    "Job 20",
+    "1 Corinthians 7"
+   ],
+   "refs": "Exodus 3; Luke 6; Job 20; 1 Corinthians 7"
+  },
+  {
+   "day": 52,
+   "date": "February 21",
+   "family": [
+    "Exodus 4",
+    "Luke 7"
+   ],
+   "private": [
+    "Job 21",
+    "1 Corinthians 8"
+   ],
+   "refs": "Exodus 4; Luke 7; Job 21; 1 Corinthians 8"
+  },
+  {
+   "day": 53,
+   "date": "February 22",
+   "family": [
+    "Exodus 5",
+    "Luke 8"
+   ],
+   "private": [
+    "Job 22",
+    "1 Corinthians 9"
+   ],
+   "refs": "Exodus 5; Luke 8; Job 22; 1 Corinthians 9"
+  },
+  {
+   "day": 54,
+   "date": "February 23",
+   "family": [
+    "Exodus 6",
+    "Luke 9"
+   ],
+   "private": [
+    "Job 23",
+    "1 Corinthians 10"
+   ],
+   "refs": "Exodus 6; Luke 9; Job 23; 1 Corinthians 10"
+  },
+  {
+   "day": 55,
+   "date": "February 24",
+   "family": [
+    "Exodus 7",
+    "Luke 10"
+   ],
+   "private": [
+    "Job 24",
+    "1 Corinthians 11"
+   ],
+   "refs": "Exodus 7; Luke 10; Job 24; 1 Corinthians 11"
+  },
+  {
+   "day": 56,
+   "date": "February 25",
+   "family": [
+    "Exodus 8",
+    "Luke 11"
+   ],
+   "private": [
+    "Job 25-26",
+    "1 Corinthians 12"
+   ],
+   "refs": "Exodus 8; Luke 11; Job 25-26; 1 Corinthians 12"
+  },
+  {
+   "day": 57,
+   "date": "February 26",
+   "family": [
+    "Exodus 9",
+    "Luke 12"
+   ],
+   "private": [
+    "Job 27",
+    "1 Corinthians 13"
+   ],
+   "refs": "Exodus 9; Luke 12; Job 27; 1 Corinthians 13"
+  },
+  {
+   "day": 58,
+   "date": "February 27",
+   "family": [
+    "Exodus 10",
+    "Luke 13"
+   ],
+   "private": [
+    "Job 28",
+    "1 Corinthians 14"
+   ],
+   "refs": "Exodus 10; Luke 13; Job 28; 1 Corinthians 14"
+  },
+  {
+   "day": 59,
+   "date": "February 28",
+   "family": [
+    "Exodus 11",
+    "Luke 14"
+   ],
+   "private": [
+    "Job 29",
+    "1 Corinthians 15"
+   ],
+   "refs": "Exodus 11; Luke 14; Job 29; 1 Corinthians 15"
+  },
+  {
+   "day": 60,
+   "date": "March 1",
+   "family": [
+    "Exodus 12",
+    "Luke 15"
+   ],
+   "private": [
+    "Job 30",
+    "1 Corinthians 16"
+   ],
+   "refs": "Exodus 12; Luke 15; Job 30; 1 Corinthians 16"
+  },
+  {
+   "day": 61,
+   "date": "March 2",
+   "family": [
+    "Exodus 13",
+    "Luke 16"
+   ],
+   "private": [
+    "Job 31",
+    "2 Corinthians 1"
+   ],
+   "refs": "Exodus 13; Luke 16; Job 31; 2 Corinthians 1"
+  },
+  {
+   "day": 62,
+   "date": "March 3",
+   "family": [
+    "Exodus 14",
+    "Luke 17"
+   ],
+   "private": [
+    "Job 32",
+    "2 Corinthians 2"
+   ],
+   "refs": "Exodus 14; Luke 17; Job 32; 2 Corinthians 2"
+  },
+  {
+   "day": 63,
+   "date": "March 4",
+   "family": [
+    "Exodus 15",
+    "Luke 18"
+   ],
+   "private": [
+    "Job 33",
+    "2 Corinthians 3"
+   ],
+   "refs": "Exodus 15; Luke 18; Job 33; 2 Corinthians 3"
+  },
+  {
+   "day": 64,
+   "date": "March 5",
+   "family": [
+    "Exodus 16",
+    "Luke 19"
+   ],
+   "private": [
+    "Job 34",
+    "2 Corinthians 4"
+   ],
+   "refs": "Exodus 16; Luke 19; Job 34; 2 Corinthians 4"
+  },
+  {
+   "day": 65,
+   "date": "March 6",
+   "family": [
+    "Exodus 17",
+    "Luke 20"
+   ],
+   "private": [
+    "Job 35",
+    "2 Corinthians 5"
+   ],
+   "refs": "Exodus 17; Luke 20; Job 35; 2 Corinthians 5"
+  },
+  {
+   "day": 66,
+   "date": "March 7",
+   "family": [
+    "Exodus 18",
+    "Luke 21"
+   ],
+   "private": [
+    "Job 36",
+    "2 Corinthians 6"
+   ],
+   "refs": "Exodus 18; Luke 21; Job 36; 2 Corinthians 6"
+  },
+  {
+   "day": 67,
+   "date": "March 8",
+   "family": [
+    "Exodus 19",
+    "Luke 22"
+   ],
+   "private": [
+    "Job 37",
+    "2 Corinthians 7"
+   ],
+   "refs": "Exodus 19; Luke 22; Job 37; 2 Corinthians 7"
+  },
+  {
+   "day": 68,
+   "date": "March 9",
+   "family": [
+    "Exodus 20",
+    "Luke 23"
+   ],
+   "private": [
+    "Job 38",
+    "2 Corinthians 8"
+   ],
+   "refs": "Exodus 20; Luke 23; Job 38; 2 Corinthians 8"
+  },
+  {
+   "day": 69,
+   "date": "March 10",
+   "family": [
+    "Exodus 21",
+    "Luke 24"
+   ],
+   "private": [
+    "Job 39",
+    "2 Corinthians 9"
+   ],
+   "refs": "Exodus 21; Luke 24; Job 39; 2 Corinthians 9"
+  },
+  {
+   "day": 70,
+   "date": "March 11",
+   "family": [
+    "Exodus 22",
+    "John 1"
+   ],
+   "private": [
+    "Job 40",
+    "2 Corinthians 10"
+   ],
+   "refs": "Exodus 22; John 1; Job 40; 2 Corinthians 10"
+  },
+  {
+   "day": 71,
+   "date": "March 12",
+   "family": [
+    "Exodus 23",
+    "John 2"
+   ],
+   "private": [
+    "Job 41",
+    "2 Corinthians 11"
+   ],
+   "refs": "Exodus 23; John 2; Job 41; 2 Corinthians 11"
+  },
+  {
+   "day": 72,
+   "date": "March 13",
+   "family": [
+    "Exodus 24",
+    "John 3"
+   ],
+   "private": [
+    "Job 42",
+    "2 Corinthians 12"
+   ],
+   "refs": "Exodus 24; John 3; Job 42; 2 Corinthians 12"
+  },
+  {
+   "day": 73,
+   "date": "March 14",
+   "family": [
+    "Exodus 25",
+    "John 4"
+   ],
+   "private": [
+    "Proverbs 1",
+    "2 Corinthians 13"
+   ],
+   "refs": "Exodus 25; John 4; Proverbs 1; 2 Corinthians 13"
+  },
+  {
+   "day": 74,
+   "date": "March 15",
+   "family": [
+    "Exodus 26",
+    "John 5"
+   ],
+   "private": [
+    "Proverbs 2",
+    "Galatians 1"
+   ],
+   "refs": "Exodus 26; John 5; Proverbs 2; Galatians 1"
+  },
+  {
+   "day": 75,
+   "date": "March 16",
+   "family": [
+    "Exodus 27",
+    "John 6"
+   ],
+   "private": [
+    "Proverbs 3",
+    "Galatians 2"
+   ],
+   "refs": "Exodus 27; John 6; Proverbs 3; Galatians 2"
+  },
+  {
+   "day": 76,
+   "date": "March 17",
+   "family": [
+    "Exodus 28",
+    "John 7"
+   ],
+   "private": [
+    "Proverbs 4",
+    "Galatians 3"
+   ],
+   "refs": "Exodus 28; John 7; Proverbs 4; Galatians 3"
+  },
+  {
+   "day": 77,
+   "date": "March 18",
+   "family": [
+    "Exodus 29",
+    "John 8"
+   ],
+   "private": [
+    "Proverbs 5",
+    "Galatians 4"
+   ],
+   "refs": "Exodus 29; John 8; Proverbs 5; Galatians 4"
+  },
+  {
+   "day": 78,
+   "date": "March 19",
+   "family": [
+    "Exodus 30",
+    "John 9"
+   ],
+   "private": [
+    "Proverbs 6",
+    "Galatians 5"
+   ],
+   "refs": "Exodus 30; John 9; Proverbs 6; Galatians 5"
+  },
+  {
+   "day": 79,
+   "date": "March 20",
+   "family": [
+    "Exodus 31",
+    "John 10"
+   ],
+   "private": [
+    "Proverbs 7",
+    "Galatians 6"
+   ],
+   "refs": "Exodus 31; John 10; Proverbs 7; Galatians 6"
+  },
+  {
+   "day": 80,
+   "date": "March 21",
+   "family": [
+    "Exodus 32",
+    "John 11"
+   ],
+   "private": [
+    "Proverbs 8",
+    "Ephesians 1"
+   ],
+   "refs": "Exodus 32; John 11; Proverbs 8; Ephesians 1"
+  },
+  {
+   "day": 81,
+   "date": "March 22",
+   "family": [
+    "Exodus 33",
+    "John 12"
+   ],
+   "private": [
+    "Proverbs 9",
+    "Ephesians 2"
+   ],
+   "refs": "Exodus 33; John 12; Proverbs 9; Ephesians 2"
+  },
+  {
+   "day": 82,
+   "date": "March 23",
+   "family": [
+    "Exodus 34",
+    "John 13"
+   ],
+   "private": [
+    "Proverbs 10",
+    "Ephesians 3"
+   ],
+   "refs": "Exodus 34; John 13; Proverbs 10; Ephesians 3"
+  },
+  {
+   "day": 83,
+   "date": "March 24",
+   "family": [
+    "Exodus 35",
+    "John 14"
+   ],
+   "private": [
+    "Proverbs 11",
+    "Ephesians 4"
+   ],
+   "refs": "Exodus 35; John 14; Proverbs 11; Ephesians 4"
+  },
+  {
+   "day": 84,
+   "date": "March 25",
+   "family": [
+    "Exodus 36",
+    "John 15"
+   ],
+   "private": [
+    "Proverbs 12",
+    "Ephesians 5"
+   ],
+   "refs": "Exodus 36; John 15; Proverbs 12; Ephesians 5"
+  },
+  {
+   "day": 85,
+   "date": "March 26",
+   "family": [
+    "Exodus 37",
+    "John 16"
+   ],
+   "private": [
+    "Proverbs 13",
+    "Ephesians 6"
+   ],
+   "refs": "Exodus 37; John 16; Proverbs 13; Ephesians 6"
+  },
+  {
+   "day": 86,
+   "date": "March 27",
+   "family": [
+    "Exodus 38",
+    "John 17"
+   ],
+   "private": [
+    "Proverbs 14",
+    "Philippians 1"
+   ],
+   "refs": "Exodus 38; John 17; Proverbs 14; Philippians 1"
+  },
+  {
+   "day": 87,
+   "date": "March 28",
+   "family": [
+    "Exodus 39",
+    "John 18"
+   ],
+   "private": [
+    "Proverbs 15",
+    "Philippians 2"
+   ],
+   "refs": "Exodus 39; John 18; Proverbs 15; Philippians 2"
+  },
+  {
+   "day": 88,
+   "date": "March 29",
+   "family": [
+    "Exodus 40",
+    "John 19"
+   ],
+   "private": [
+    "Proverbs 16",
+    "Philippians 3"
+   ],
+   "refs": "Exodus 40; John 19; Proverbs 16; Philippians 3"
+  },
+  {
+   "day": 89,
+   "date": "March 30",
+   "family": [
+    "Leviticus 1",
+    "John 20"
+   ],
+   "private": [
+    "Proverbs 17",
+    "Philippians 4"
+   ],
+   "refs": "Leviticus 1; John 20; Proverbs 17; Philippians 4"
+  },
+  {
+   "day": 90,
+   "date": "March 31",
+   "family": [
+    "Leviticus 2-3",
+    "John 21"
+   ],
+   "private": [
+    "Proverbs 18",
+    "Colossians 1"
+   ],
+   "refs": "Leviticus 2-3; John 21; Proverbs 18; Colossians 1"
+  },
+  {
+   "day": 91,
+   "date": "April 1",
+   "family": [
+    "Leviticus 4",
+    "Psalms 1-2"
+   ],
+   "private": [
+    "Proverbs 19",
+    "Colossians 2"
+   ],
+   "refs": "Leviticus 4; Psalms 1-2; Proverbs 19; Colossians 2"
+  },
+  {
+   "day": 92,
+   "date": "April 2",
+   "family": [
+    "Leviticus 5",
+    "Psalms 3-4"
+   ],
+   "private": [
+    "Proverbs 20",
+    "Colossians 3"
+   ],
+   "refs": "Leviticus 5; Psalms 3-4; Proverbs 20; Colossians 3"
+  },
+  {
+   "day": 93,
+   "date": "April 3",
+   "family": [
+    "Leviticus 6",
+    "Psalms 5-6"
+   ],
+   "private": [
+    "Proverbs 21",
+    "Colossians 4"
+   ],
+   "refs": "Leviticus 6; Psalms 5-6; Proverbs 21; Colossians 4"
+  },
+  {
+   "day": 94,
+   "date": "April 4",
+   "family": [
+    "Leviticus 7",
+    "Psalms 7-8"
+   ],
+   "private": [
+    "Proverbs 22",
+    "1 Thessalonians 1"
+   ],
+   "refs": "Leviticus 7; Psalms 7-8; Proverbs 22; 1 Thessalonians 1"
+  },
+  {
+   "day": 95,
+   "date": "April 5",
+   "family": [
+    "Leviticus 8",
+    "Psalms 9"
+   ],
+   "private": [
+    "Proverbs 23",
+    "1 Thessalonians 2"
+   ],
+   "refs": "Leviticus 8; Psalms 9; Proverbs 23; 1 Thessalonians 2"
+  },
+  {
+   "day": 96,
+   "date": "April 6",
+   "family": [
+    "Leviticus 9",
+    "Psalms 10"
+   ],
+   "private": [
+    "Proverbs 24",
+    "1 Thessalonians 3"
+   ],
+   "refs": "Leviticus 9; Psalms 10; Proverbs 24; 1 Thessalonians 3"
+  },
+  {
+   "day": 97,
+   "date": "April 7",
+   "family": [
+    "Leviticus 10",
+    "Psalms 11-12"
+   ],
+   "private": [
+    "Proverbs 25",
+    "1 Thessalonians 4"
+   ],
+   "refs": "Leviticus 10; Psalms 11-12; Proverbs 25; 1 Thessalonians 4"
+  },
+  {
+   "day": 98,
+   "date": "April 8",
+   "family": [
+    "Leviticus 11-12",
+    "Psalms 13-14"
+   ],
+   "private": [
+    "Proverbs 26",
+    "1 Thessalonians 5"
+   ],
+   "refs": "Leviticus 11-12; Psalms 13-14; Proverbs 26; 1 Thessalonians 5"
+  },
+  {
+   "day": 99,
+   "date": "April 9",
+   "family": [
+    "Leviticus 13",
+    "Psalms 15-16"
+   ],
+   "private": [
+    "Proverbs 27",
+    "2 Thessalonians 1"
+   ],
+   "refs": "Leviticus 13; Psalms 15-16; Proverbs 27; 2 Thessalonians 1"
+  },
+  {
+   "day": 100,
+   "date": "April 10",
+   "family": [
+    "Leviticus 14",
+    "Psalms 17"
+   ],
+   "private": [
+    "Proverbs 28",
+    "2 Thessalonians 2"
+   ],
+   "refs": "Leviticus 14; Psalms 17; Proverbs 28; 2 Thessalonians 2"
+  },
+  {
+   "day": 101,
+   "date": "April 11",
+   "family": [
+    "Leviticus 15",
+    "Psalms 18"
+   ],
+   "private": [
+    "Proverbs 29",
+    "2 Thessalonians 3"
+   ],
+   "refs": "Leviticus 15; Psalms 18; Proverbs 29; 2 Thessalonians 3"
+  },
+  {
+   "day": 102,
+   "date": "April 12",
+   "family": [
+    "Leviticus 16",
+    "Psalms 19"
+   ],
+   "private": [
+    "Proverbs 30",
+    "1 Timothy 1"
+   ],
+   "refs": "Leviticus 16; Psalms 19; Proverbs 30; 1 Timothy 1"
+  },
+  {
+   "day": 103,
+   "date": "April 13",
+   "family": [
+    "Leviticus 17",
+    "Psalms 20-21"
+   ],
+   "private": [
+    "Proverbs 31",
+    "1 Timothy 2"
+   ],
+   "refs": "Leviticus 17; Psalms 20-21; Proverbs 31; 1 Timothy 2"
+  },
+  {
+   "day": 104,
+   "date": "April 14",
+   "family": [
+    "Leviticus 18",
+    "Psalms 22"
+   ],
+   "private": [
+    "Ecclesiastes 1",
+    "1 Timothy 3"
+   ],
+   "refs": "Leviticus 18; Psalms 22; Ecclesiastes 1; 1 Timothy 3"
+  },
+  {
+   "day": 105,
+   "date": "April 15",
+   "family": [
+    "Leviticus 19",
+    "Psalms 23-24"
+   ],
+   "private": [
+    "Ecclesiastes 2",
+    "1 Timothy 4"
+   ],
+   "refs": "Leviticus 19; Psalms 23-24; Ecclesiastes 2; 1 Timothy 4"
+  },
+  {
+   "day": 106,
+   "date": "April 16",
+   "family": [
+    "Leviticus 20",
+    "Psalms 25"
+   ],
+   "private": [
+    "Ecclesiastes 3",
+    "1 Timothy 5"
+   ],
+   "refs": "Leviticus 20; Psalms 25; Ecclesiastes 3; 1 Timothy 5"
+  },
+  {
+   "day": 107,
+   "date": "April 17",
+   "family": [
+    "Leviticus 21",
+    "Psalms 26-27"
+   ],
+   "private": [
+    "Ecclesiastes 4",
+    "1 Timothy 6"
+   ],
+   "refs": "Leviticus 21; Psalms 26-27; Ecclesiastes 4; 1 Timothy 6"
+  },
+  {
+   "day": 108,
+   "date": "April 18",
+   "family": [
+    "Leviticus 22",
+    "Psalms 28-29"
+   ],
+   "private": [
+    "Ecclesiastes 5",
+    "2 Timothy 1"
+   ],
+   "refs": "Leviticus 22; Psalms 28-29; Ecclesiastes 5; 2 Timothy 1"
+  },
+  {
+   "day": 109,
+   "date": "April 19",
+   "family": [
+    "Leviticus 23",
+    "Psalms 30"
+   ],
+   "private": [
+    "Ecclesiastes 6",
+    "2 Timothy 2"
+   ],
+   "refs": "Leviticus 23; Psalms 30; Ecclesiastes 6; 2 Timothy 2"
+  },
+  {
+   "day": 110,
+   "date": "April 20",
+   "family": [
+    "Leviticus 24",
+    "Psalms 31"
+   ],
+   "private": [
+    "Ecclesiastes 7",
+    "2 Timothy 3"
+   ],
+   "refs": "Leviticus 24; Psalms 31; Ecclesiastes 7; 2 Timothy 3"
+  },
+  {
+   "day": 111,
+   "date": "April 21",
+   "family": [
+    "Leviticus 25",
+    "Psalms 32"
+   ],
+   "private": [
+    "Ecclesiastes 8",
+    "2 Timothy 4"
+   ],
+   "refs": "Leviticus 25; Psalms 32; Ecclesiastes 8; 2 Timothy 4"
+  },
+  {
+   "day": 112,
+   "date": "April 22",
+   "family": [
+    "Leviticus 26",
+    "Psalms 33"
+   ],
+   "private": [
+    "Ecclesiastes 9",
+    "Titus 1"
+   ],
+   "refs": "Leviticus 26; Psalms 33; Ecclesiastes 9; Titus 1"
+  },
+  {
+   "day": 113,
+   "date": "April 23",
+   "family": [
+    "Leviticus 27",
+    "Psalms 34"
+   ],
+   "private": [
+    "Ecclesiastes 10",
+    "Titus 2"
+   ],
+   "refs": "Leviticus 27; Psalms 34; Ecclesiastes 10; Titus 2"
+  },
+  {
+   "day": 114,
+   "date": "April 24",
+   "family": [
+    "Numbers 1",
+    "Psalms 35"
+   ],
+   "private": [
+    "Ecclesiastes 11",
+    "Titus 3"
+   ],
+   "refs": "Numbers 1; Psalms 35; Ecclesiastes 11; Titus 3"
+  },
+  {
+   "day": 115,
+   "date": "April 25",
+   "family": [
+    "Numbers 2",
+    "Psalms 36"
+   ],
+   "private": [
+    "Ecclesiastes 12",
+    "Philemon"
+   ],
+   "refs": "Numbers 2; Psalms 36; Ecclesiastes 12; Philemon"
+  },
+  {
+   "day": 116,
+   "date": "April 26",
+   "family": [
+    "Numbers 3",
+    "Psalms 37"
+   ],
+   "private": [
+    "Song of Solomon 1",
+    "Hebrews 1"
+   ],
+   "refs": "Numbers 3; Psalms 37; Song of Solomon 1; Hebrews 1"
+  },
+  {
+   "day": 117,
+   "date": "April 27",
+   "family": [
+    "Numbers 4",
+    "Psalms 38"
+   ],
+   "private": [
+    "Song of Solomon 2",
+    "Hebrews 2"
+   ],
+   "refs": "Numbers 4; Psalms 38; Song of Solomon 2; Hebrews 2"
+  },
+  {
+   "day": 118,
+   "date": "April 28",
+   "family": [
+    "Numbers 5",
+    "Psalms 39"
+   ],
+   "private": [
+    "Song of Solomon 3",
+    "Hebrews 3"
+   ],
+   "refs": "Numbers 5; Psalms 39; Song of Solomon 3; Hebrews 3"
+  },
+  {
+   "day": 119,
+   "date": "April 29",
+   "family": [
+    "Numbers 6",
+    "Psalms 40-41"
+   ],
+   "private": [
+    "Song of Solomon 4",
+    "Hebrews 4"
+   ],
+   "refs": "Numbers 6; Psalms 40-41; Song of Solomon 4; Hebrews 4"
+  },
+  {
+   "day": 120,
+   "date": "April 30",
+   "family": [
+    "Numbers 7",
+    "Psalms 42-43"
+   ],
+   "private": [
+    "Song of Solomon 5",
+    "Hebrews 5"
+   ],
+   "refs": "Numbers 7; Psalms 42-43; Song of Solomon 5; Hebrews 5"
+  },
+  {
+   "day": 121,
+   "date": "May 1",
+   "family": [
+    "Numbers 8",
+    "Psalms 44"
+   ],
+   "private": [
+    "Song of Solomon 6",
+    "Hebrews 6"
+   ],
+   "refs": "Numbers 8; Psalms 44; Song of Solomon 6; Hebrews 6"
+  },
+  {
+   "day": 122,
+   "date": "May 2",
+   "family": [
+    "Numbers 9",
+    "Psalms 45"
+   ],
+   "private": [
+    "Song of Solomon 7",
+    "Hebrews 7"
+   ],
+   "refs": "Numbers 9; Psalms 45; Song of Solomon 7; Hebrews 7"
+  },
+  {
+   "day": 123,
+   "date": "May 3",
+   "family": [
+    "Numbers 10",
+    "Psalms 46-47"
+   ],
+   "private": [
+    "Song of Solomon 8",
+    "Hebrews 8"
+   ],
+   "refs": "Numbers 10; Psalms 46-47; Song of Solomon 8; Hebrews 8"
+  },
+  {
+   "day": 124,
+   "date": "May 4",
+   "family": [
+    "Numbers 11",
+    "Psalms 48"
+   ],
+   "private": [
+    "Isaiah 1",
+    "Hebrews 9"
+   ],
+   "refs": "Numbers 11; Psalms 48; Isaiah 1; Hebrews 9"
+  },
+  {
+   "day": 125,
+   "date": "May 5",
+   "family": [
+    "Numbers 12-13",
+    "Psalms 49"
+   ],
+   "private": [
+    "Isaiah 2",
+    "Hebrews 10"
+   ],
+   "refs": "Numbers 12-13; Psalms 49; Isaiah 2; Hebrews 10"
+  },
+  {
+   "day": 126,
+   "date": "May 6",
+   "family": [
+    "Numbers 14",
+    "Psalms 50"
+   ],
+   "private": [
+    "Isaiah 3-4",
+    "Hebrews 11"
+   ],
+   "refs": "Numbers 14; Psalms 50; Isaiah 3-4; Hebrews 11"
+  },
+  {
+   "day": 127,
+   "date": "May 7",
+   "family": [
+    "Numbers 15",
+    "Psalms 51"
+   ],
+   "private": [
+    "Isaiah 5",
+    "Hebrews 12"
+   ],
+   "refs": "Numbers 15; Psalms 51; Isaiah 5; Hebrews 12"
+  },
+  {
+   "day": 128,
+   "date": "May 8",
+   "family": [
+    "Numbers 16",
+    "Psalms 52-54"
+   ],
+   "private": [
+    "Isaiah 6",
+    "Hebrews 13"
+   ],
+   "refs": "Numbers 16; Psalms 52-54; Isaiah 6; Hebrews 13"
+  },
+  {
+   "day": 129,
+   "date": "May 9",
+   "family": [
+    "Numbers 17-18",
+    "Psalms 55"
+   ],
+   "private": [
+    "Isaiah 7",
+    "James 1"
+   ],
+   "refs": "Numbers 17-18; Psalms 55; Isaiah 7; James 1"
+  },
+  {
+   "day": 130,
+   "date": "May 10",
+   "family": [
+    "Numbers 19",
+    "Psalms 56-57"
+   ],
+   "private": [
+    "Isaiah 8",
+    "James 2"
+   ],
+   "refs": "Numbers 19; Psalms 56-57; Isaiah 8; James 2"
+  },
+  {
+   "day": 131,
+   "date": "May 11",
+   "family": [
+    "Numbers 20",
+    "Psalms 58-59"
+   ],
+   "private": [
+    "Isaiah 9",
+    "James 3"
+   ],
+   "refs": "Numbers 20; Psalms 58-59; Isaiah 9; James 3"
+  },
+  {
+   "day": 132,
+   "date": "May 12",
+   "family": [
+    "Numbers 21",
+    "Psalms 60-61"
+   ],
+   "private": [
+    "Isaiah 10",
+    "James 4"
+   ],
+   "refs": "Numbers 21; Psalms 60-61; Isaiah 10; James 4"
+  },
+  {
+   "day": 133,
+   "date": "May 13",
+   "family": [
+    "Numbers 22",
+    "Psalms 62-63"
+   ],
+   "private": [
+    "Isaiah 11-12",
+    "James 5"
+   ],
+   "refs": "Numbers 22; Psalms 62-63; Isaiah 11-12; James 5"
+  },
+  {
+   "day": 134,
+   "date": "May 14",
+   "family": [
+    "Numbers 23",
+    "Psalms 64-65"
+   ],
+   "private": [
+    "Isaiah 13",
+    "1 Peter 1"
+   ],
+   "refs": "Numbers 23; Psalms 64-65; Isaiah 13; 1 Peter 1"
+  },
+  {
+   "day": 135,
+   "date": "May 15",
+   "family": [
+    "Numbers 24",
+    "Psalms 66-67"
+   ],
+   "private": [
+    "Isaiah 14",
+    "1 Peter 2"
+   ],
+   "refs": "Numbers 24; Psalms 66-67; Isaiah 14; 1 Peter 2"
+  },
+  {
+   "day": 136,
+   "date": "May 16",
+   "family": [
+    "Numbers 25",
+    "Psalms 68"
+   ],
+   "private": [
+    "Isaiah 15",
+    "1 Peter 3"
+   ],
+   "refs": "Numbers 25; Psalms 68; Isaiah 15; 1 Peter 3"
+  },
+  {
+   "day": 137,
+   "date": "May 17",
+   "family": [
+    "Numbers 26",
+    "Psalms 69"
+   ],
+   "private": [
+    "Isaiah 16",
+    "1 Peter 4"
+   ],
+   "refs": "Numbers 26; Psalms 69; Isaiah 16; 1 Peter 4"
+  },
+  {
+   "day": 138,
+   "date": "May 18",
+   "family": [
+    "Numbers 27",
+    "Psalms 70-71"
+   ],
+   "private": [
+    "Isaiah 17-18",
+    "1 Peter 5"
+   ],
+   "refs": "Numbers 27; Psalms 70-71; Isaiah 17-18; 1 Peter 5"
+  },
+  {
+   "day": 139,
+   "date": "May 19",
+   "family": [
+    "Numbers 28",
+    "Psalms 72"
+   ],
+   "private": [
+    "Isaiah 19-20",
+    "2 Peter 1"
+   ],
+   "refs": "Numbers 28; Psalms 72; Isaiah 19-20; 2 Peter 1"
+  },
+  {
+   "day": 140,
+   "date": "May 20",
+   "family": [
+    "Numbers 29",
+    "Psalms 73"
+   ],
+   "private": [
+    "Isaiah 21",
+    "2 Peter 2"
+   ],
+   "refs": "Numbers 29; Psalms 73; Isaiah 21; 2 Peter 2"
+  },
+  {
+   "day": 141,
+   "date": "May 21",
+   "family": [
+    "Numbers 30",
+    "Psalms 74"
+   ],
+   "private": [
+    "Isaiah 22",
+    "2 Peter 3"
+   ],
+   "refs": "Numbers 30; Psalms 74; Isaiah 22; 2 Peter 3"
+  },
+  {
+   "day": 142,
+   "date": "May 22",
+   "family": [
+    "Numbers 31",
+    "Psalms 75-76"
+   ],
+   "private": [
+    "Isaiah 23",
+    "1 John 1"
+   ],
+   "refs": "Numbers 31; Psalms 75-76; Isaiah 23; 1 John 1"
+  },
+  {
+   "day": 143,
+   "date": "May 23",
+   "family": [
+    "Numbers 32",
+    "Psalms 77"
+   ],
+   "private": [
+    "Isaiah 24",
+    "1 John 2"
+   ],
+   "refs": "Numbers 32; Psalms 77; Isaiah 24; 1 John 2"
+  },
+  {
+   "day": 144,
+   "date": "May 24",
+   "family": [
+    "Numbers 33",
+    "Psalms 78:1-39"
+   ],
+   "private": [
+    "Isaiah 25",
+    "1 John 3"
+   ],
+   "refs": "Numbers 33; Psalms 78:1-39; Isaiah 25; 1 John 3"
+  },
+  {
+   "day": 145,
+   "date": "May 25",
+   "family": [
+    "Numbers 34",
+    "Psalms 78:40-72"
+   ],
+   "private": [
+    "Isaiah 26",
+    "1 John 4"
+   ],
+   "refs": "Numbers 34; Psalms 78:40-72; Isaiah 26; 1 John 4"
+  },
+  {
+   "day": 146,
+   "date": "May 26",
+   "family": [
+    "Numbers 35",
+    "Psalms 79"
+   ],
+   "private": [
+    "Isaiah 27",
+    "1 John 5"
+   ],
+   "refs": "Numbers 35; Psalms 79; Isaiah 27; 1 John 5"
+  },
+  {
+   "day": 147,
+   "date": "May 27",
+   "family": [
+    "Numbers 36",
+    "Psalms 80"
+   ],
+   "private": [
+    "Isaiah 28",
+    "2 John"
+   ],
+   "refs": "Numbers 36; Psalms 80; Isaiah 28; 2 John"
+  },
+  {
+   "day": 148,
+   "date": "May 28",
+   "family": [
+    "Deuteronomy 1",
+    "Psalms 81-82"
+   ],
+   "private": [
+    "Isaiah 29",
+    "3 John"
+   ],
+   "refs": "Deuteronomy 1; Psalms 81-82; Isaiah 29; 3 John"
+  },
+  {
+   "day": 149,
+   "date": "May 29",
+   "family": [
+    "Deuteronomy 2",
+    "Psalms 83-84"
+   ],
+   "private": [
+    "Isaiah 30",
+    "Jude"
+   ],
+   "refs": "Deuteronomy 2; Psalms 83-84; Isaiah 30; Jude"
+  },
+  {
+   "day": 150,
+   "date": "May 30",
+   "family": [
+    "Deuteronomy 3",
+    "Psalms 85"
+   ],
+   "private": [
+    "Isaiah 31",
+    "Revelation 1"
+   ],
+   "refs": "Deuteronomy 3; Psalms 85; Isaiah 31; Revelation 1"
+  },
+  {
+   "day": 151,
+   "date": "May 31",
+   "family": [
+    "Deuteronomy 4",
+    "Psalms 86-87"
+   ],
+   "private": [
+    "Isaiah 32",
+    "Revelation 2"
+   ],
+   "refs": "Deuteronomy 4; Psalms 86-87; Isaiah 32; Revelation 2"
+  },
+  {
+   "day": 152,
+   "date": "June 1",
+   "family": [
+    "Deuteronomy 5",
+    "Psalms 88"
+   ],
+   "private": [
+    "Isaiah 33",
+    "Revelation 3"
+   ],
+   "refs": "Deuteronomy 5; Psalms 88; Isaiah 33; Revelation 3"
+  },
+  {
+   "day": 153,
+   "date": "June 2",
+   "family": [
+    "Deuteronomy 6",
+    "Psalms 89"
+   ],
+   "private": [
+    "Isaiah 34",
+    "Revelation 4"
+   ],
+   "refs": "Deuteronomy 6; Psalms 89; Isaiah 34; Revelation 4"
+  },
+  {
+   "day": 154,
+   "date": "June 3",
+   "family": [
+    "Deuteronomy 7",
+    "Psalms 90"
+   ],
+   "private": [
+    "Isaiah 35",
+    "Revelation 5"
+   ],
+   "refs": "Deuteronomy 7; Psalms 90; Isaiah 35; Revelation 5"
+  },
+  {
+   "day": 155,
+   "date": "June 4",
+   "family": [
+    "Deuteronomy 8",
+    "Psalms 91"
+   ],
+   "private": [
+    "Isaiah 36",
+    "Revelation 6"
+   ],
+   "refs": "Deuteronomy 8; Psalms 91; Isaiah 36; Revelation 6"
+  },
+  {
+   "day": 156,
+   "date": "June 5",
+   "family": [
+    "Deuteronomy 9",
+    "Psalms 92-93"
+   ],
+   "private": [
+    "Isaiah 37",
+    "Revelation 7"
+   ],
+   "refs": "Deuteronomy 9; Psalms 92-93; Isaiah 37; Revelation 7"
+  },
+  {
+   "day": 157,
+   "date": "June 6",
+   "family": [
+    "Deuteronomy 10",
+    "Psalms 94"
+   ],
+   "private": [
+    "Isaiah 38",
+    "Revelation 8"
+   ],
+   "refs": "Deuteronomy 10; Psalms 94; Isaiah 38; Revelation 8"
+  },
+  {
+   "day": 158,
+   "date": "June 7",
+   "family": [
+    "Deuteronomy 11",
+    "Psalms 95-96"
+   ],
+   "private": [
+    "Isaiah 39",
+    "Revelation 9"
+   ],
+   "refs": "Deuteronomy 11; Psalms 95-96; Isaiah 39; Revelation 9"
+  },
+  {
+   "day": 159,
+   "date": "June 8",
+   "family": [
+    "Deuteronomy 12",
+    "Psalms 97-98"
+   ],
+   "private": [
+    "Isaiah 40",
+    "Revelation 10"
+   ],
+   "refs": "Deuteronomy 12; Psalms 97-98; Isaiah 40; Revelation 10"
+  },
+  {
+   "day": 160,
+   "date": "June 9",
+   "family": [
+    "Deuteronomy 13-14",
+    "Psalms 99-101"
+   ],
+   "private": [
+    "Isaiah 41",
+    "Revelation 11"
+   ],
+   "refs": "Deuteronomy 13-14; Psalms 99-101; Isaiah 41; Revelation 11"
+  },
+  {
+   "day": 161,
+   "date": "June 10",
+   "family": [
+    "Deuteronomy 15",
+    "Psalms 102"
+   ],
+   "private": [
+    "Isaiah 42",
+    "Revelation 12"
+   ],
+   "refs": "Deuteronomy 15; Psalms 102; Isaiah 42; Revelation 12"
+  },
+  {
+   "day": 162,
+   "date": "June 11",
+   "family": [
+    "Deuteronomy 16",
+    "Psalms 103"
+   ],
+   "private": [
+    "Isaiah 43",
+    "Revelation 13"
+   ],
+   "refs": "Deuteronomy 16; Psalms 103; Isaiah 43; Revelation 13"
+  },
+  {
+   "day": 163,
+   "date": "June 12",
+   "family": [
+    "Deuteronomy 17",
+    "Psalms 104"
+   ],
+   "private": [
+    "Isaiah 44",
+    "Revelation 14"
+   ],
+   "refs": "Deuteronomy 17; Psalms 104; Isaiah 44; Revelation 14"
+  },
+  {
+   "day": 164,
+   "date": "June 13",
+   "family": [
+    "Deuteronomy 18",
+    "Psalms 105"
+   ],
+   "private": [
+    "Isaiah 45",
+    "Revelation 15"
+   ],
+   "refs": "Deuteronomy 18; Psalms 105; Isaiah 45; Revelation 15"
+  },
+  {
+   "day": 165,
+   "date": "June 14",
+   "family": [
+    "Deuteronomy 19",
+    "Psalms 106"
+   ],
+   "private": [
+    "Isaiah 46",
+    "Revelation 16"
+   ],
+   "refs": "Deuteronomy 19; Psalms 106; Isaiah 46; Revelation 16"
+  },
+  {
+   "day": 166,
+   "date": "June 15",
+   "family": [
+    "Deuteronomy 20",
+    "Psalms 107"
+   ],
+   "private": [
+    "Isaiah 47",
+    "Revelation 17"
+   ],
+   "refs": "Deuteronomy 20; Psalms 107; Isaiah 47; Revelation 17"
+  },
+  {
+   "day": 167,
+   "date": "June 16",
+   "family": [
+    "Deuteronomy 21",
+    "Psalms 108-109"
+   ],
+   "private": [
+    "Isaiah 48",
+    "Revelation 18"
+   ],
+   "refs": "Deuteronomy 21; Psalms 108-109; Isaiah 48; Revelation 18"
+  },
+  {
+   "day": 168,
+   "date": "June 17",
+   "family": [
+    "Deuteronomy 22",
+    "Psalms 110-111"
+   ],
+   "private": [
+    "Isaiah 49",
+    "Revelation 19"
+   ],
+   "refs": "Deuteronomy 22; Psalms 110-111; Isaiah 49; Revelation 19"
+  },
+  {
+   "day": 169,
+   "date": "June 18",
+   "family": [
+    "Deuteronomy 23",
+    "Psalms 112-113"
+   ],
+   "private": [
+    "Isaiah 50",
+    "Revelation 20"
+   ],
+   "refs": "Deuteronomy 23; Psalms 112-113; Isaiah 50; Revelation 20"
+  },
+  {
+   "day": 170,
+   "date": "June 19",
+   "family": [
+    "Deuteronomy 24",
+    "Psalms 114-115"
+   ],
+   "private": [
+    "Isaiah 51",
+    "Revelation 21"
+   ],
+   "refs": "Deuteronomy 24; Psalms 114-115; Isaiah 51; Revelation 21"
+  },
+  {
+   "day": 171,
+   "date": "June 20",
+   "family": [
+    "Deuteronomy 25",
+    "Psalms 116"
+   ],
+   "private": [
+    "Isaiah 52",
+    "Revelation 22"
+   ],
+   "refs": "Deuteronomy 25; Psalms 116; Isaiah 52; Revelation 22"
+  },
+  {
+   "day": 172,
+   "date": "June 21",
+   "family": [
+    "Deuteronomy 26",
+    "Psalms 117-118"
+   ],
+   "private": [
+    "Isaiah 53",
+    "Matthew 1"
+   ],
+   "refs": "Deuteronomy 26; Psalms 117-118; Isaiah 53; Matthew 1"
+  },
+  {
+   "day": 173,
+   "date": "June 22",
+   "family": [
+    "Deuteronomy 27",
+    "Psalms 119:1-24"
+   ],
+   "private": [
+    "Isaiah 54",
+    "Matthew 2"
+   ],
+   "refs": "Deuteronomy 27; Psalms 119:1-24; Isaiah 54; Matthew 2"
+  },
+  {
+   "day": 174,
+   "date": "June 23",
+   "family": [
+    "Deuteronomy 28",
+    "Psalms 119:25-48"
+   ],
+   "private": [
+    "Isaiah 55",
+    "Matthew 3"
+   ],
+   "refs": "Deuteronomy 28; Psalms 119:25-48; Isaiah 55; Matthew 3"
+  },
+  {
+   "day": 175,
+   "date": "June 24",
+   "family": [
+    "Deuteronomy 29",
+    "Psalms 119:49-72"
+   ],
+   "private": [
+    "Isaiah 56",
+    "Matthew 4"
+   ],
+   "refs": "Deuteronomy 29; Psalms 119:49-72; Isaiah 56; Matthew 4"
+  },
+  {
+   "day": 176,
+   "date": "June 25",
+   "family": [
+    "Deuteronomy 30",
+    "Psalms 119:73-96"
+   ],
+   "private": [
+    "Isaiah 57",
+    "Matthew 5"
+   ],
+   "refs": "Deuteronomy 30; Psalms 119:73-96; Isaiah 57; Matthew 5"
+  },
+  {
+   "day": 177,
+   "date": "June 26",
+   "family": [
+    "Deuteronomy 31",
+    "Psalms 119:97-120"
+   ],
+   "private": [
+    "Isaiah 58",
+    "Matthew 6"
+   ],
+   "refs": "Deuteronomy 31; Psalms 119:97-120; Isaiah 58; Matthew 6"
+  },
+  {
+   "day": 178,
+   "date": "June 27",
+   "family": [
+    "Deuteronomy 32",
+    "Psalms 119:121-144"
+   ],
+   "private": [
+    "Isaiah 59",
+    "Matthew 7"
+   ],
+   "refs": "Deuteronomy 32; Psalms 119:121-144; Isaiah 59; Matthew 7"
+  },
+  {
+   "day": 179,
+   "date": "June 28",
+   "family": [
+    "Deuteronomy 33-34",
+    "Psalms 119:145-176"
+   ],
+   "private": [
+    "Isaiah 60",
+    "Matthew 8"
+   ],
+   "refs": "Deuteronomy 33-34; Psalms 119:145-176; Isaiah 60; Matthew 8"
+  },
+  {
+   "day": 180,
+   "date": "June 29",
+   "family": [
+    "Joshua 1",
+    "Psalms 120-122"
+   ],
+   "private": [
+    "Isaiah 61",
+    "Matthew 9"
+   ],
+   "refs": "Joshua 1; Psalms 120-122; Isaiah 61; Matthew 9"
+  },
+  {
+   "day": 181,
+   "date": "June 30",
+   "family": [
+    "Joshua 2",
+    "Psalms 123-125"
+   ],
+   "private": [
+    "Isaiah 62",
+    "Matthew 10"
+   ],
+   "refs": "Joshua 2; Psalms 123-125; Isaiah 62; Matthew 10"
+  },
+  {
+   "day": 182,
+   "date": "July 1",
+   "family": [
+    "Joshua 3",
+    "Psalms 126-128"
+   ],
+   "private": [
+    "Isaiah 63",
+    "Matthew 11"
+   ],
+   "refs": "Joshua 3; Psalms 126-128; Isaiah 63; Matthew 11"
+  },
+  {
+   "day": 183,
+   "date": "July 2",
+   "family": [
+    "Joshua 4",
+    "Psalms 129-131"
+   ],
+   "private": [
+    "Isaiah 64",
+    "Matthew 12"
+   ],
+   "refs": "Joshua 4; Psalms 129-131; Isaiah 64; Matthew 12"
+  },
+  {
+   "day": 184,
+   "date": "July 3",
+   "family": [
+    "Joshua 5",
+    "Psalms 132-134"
+   ],
+   "private": [
+    "Isaiah 65",
+    "Matthew 13"
+   ],
+   "refs": "Joshua 5; Psalms 132-134; Isaiah 65; Matthew 13"
+  },
+  {
+   "day": 185,
+   "date": "July 4",
+   "family": [
+    "Joshua 6",
+    "Psalms 135-136"
+   ],
+   "private": [
+    "Isaiah 66",
+    "Matthew 14"
+   ],
+   "refs": "Joshua 6; Psalms 135-136; Isaiah 66; Matthew 14"
+  },
+  {
+   "day": 186,
+   "date": "July 5",
+   "family": [
+    "Joshua 7",
+    "Psalms 137-138"
+   ],
+   "private": [
+    "Jeremiah 1",
+    "Matthew 15"
+   ],
+   "refs": "Joshua 7; Psalms 137-138; Jeremiah 1; Matthew 15"
+  },
+  {
+   "day": 187,
+   "date": "July 6",
+   "family": [
+    "Joshua 8",
+    "Psalms 139"
+   ],
+   "private": [
+    "Jeremiah 2",
+    "Matthew 16"
+   ],
+   "refs": "Joshua 8; Psalms 139; Jeremiah 2; Matthew 16"
+  },
+  {
+   "day": 188,
+   "date": "July 7",
+   "family": [
+    "Joshua 9",
+    "Psalms 140-141"
+   ],
+   "private": [
+    "Jeremiah 3",
+    "Matthew 17"
+   ],
+   "refs": "Joshua 9; Psalms 140-141; Jeremiah 3; Matthew 17"
+  },
+  {
+   "day": 189,
+   "date": "July 8",
+   "family": [
+    "Joshua 10",
+    "Psalms 142-143"
+   ],
+   "private": [
+    "Jeremiah 4",
+    "Matthew 18"
+   ],
+   "refs": "Joshua 10; Psalms 142-143; Jeremiah 4; Matthew 18"
+  },
+  {
+   "day": 190,
+   "date": "July 9",
+   "family": [
+    "Joshua 11",
+    "Psalms 144"
+   ],
+   "private": [
+    "Jeremiah 5",
+    "Matthew 19"
+   ],
+   "refs": "Joshua 11; Psalms 144; Jeremiah 5; Matthew 19"
+  },
+  {
+   "day": 191,
+   "date": "July 10",
+   "family": [
+    "Joshua 12-13",
+    "Psalms 145"
+   ],
+   "private": [
+    "Jeremiah 6",
+    "Matthew 20"
+   ],
+   "refs": "Joshua 12-13; Psalms 145; Jeremiah 6; Matthew 20"
+  },
+  {
+   "day": 192,
+   "date": "July 11",
+   "family": [
+    "Joshua 14-15",
+    "Psalms 146-147"
+   ],
+   "private": [
+    "Jeremiah 7",
+    "Matthew 21"
+   ],
+   "refs": "Joshua 14-15; Psalms 146-147; Jeremiah 7; Matthew 21"
+  },
+  {
+   "day": 193,
+   "date": "July 12",
+   "family": [
+    "Joshua 16-17",
+    "Psalms 148"
+   ],
+   "private": [
+    "Jeremiah 8",
+    "Matthew 22"
+   ],
+   "refs": "Joshua 16-17; Psalms 148; Jeremiah 8; Matthew 22"
+  },
+  {
+   "day": 194,
+   "date": "July 13",
+   "family": [
+    "Joshua 18-19",
+    "Psalms 149-150"
+   ],
+   "private": [
+    "Jeremiah 9",
+    "Matthew 23"
+   ],
+   "refs": "Joshua 18-19; Psalms 149-150; Jeremiah 9; Matthew 23"
+  },
+  {
+   "day": 195,
+   "date": "July 14",
+   "family": [
+    "Joshua 20-21",
+    "Acts 1"
+   ],
+   "private": [
+    "Jeremiah 10",
+    "Matthew 24"
+   ],
+   "refs": "Joshua 20-21; Acts 1; Jeremiah 10; Matthew 24"
+  },
+  {
+   "day": 196,
+   "date": "July 15",
+   "family": [
+    "Joshua 22",
+    "Acts 2"
+   ],
+   "private": [
+    "Jeremiah 11",
+    "Matthew 25"
+   ],
+   "refs": "Joshua 22; Acts 2; Jeremiah 11; Matthew 25"
+  },
+  {
+   "day": 197,
+   "date": "July 16",
+   "family": [
+    "Joshua 23",
+    "Acts 3"
+   ],
+   "private": [
+    "Jeremiah 12",
+    "Matthew 26"
+   ],
+   "refs": "Joshua 23; Acts 3; Jeremiah 12; Matthew 26"
+  },
+  {
+   "day": 198,
+   "date": "July 17",
+   "family": [
+    "Joshua 24",
+    "Acts 4"
+   ],
+   "private": [
+    "Jeremiah 13",
+    "Matthew 27"
+   ],
+   "refs": "Joshua 24; Acts 4; Jeremiah 13; Matthew 27"
+  },
+  {
+   "day": 199,
+   "date": "July 18",
+   "family": [
+    "Judges 1",
+    "Acts 5"
+   ],
+   "private": [
+    "Jeremiah 14",
+    "Matthew 28"
+   ],
+   "refs": "Judges 1; Acts 5; Jeremiah 14; Matthew 28"
+  },
+  {
+   "day": 200,
+   "date": "July 19",
+   "family": [
+    "Judges 2",
+    "Acts 6"
+   ],
+   "private": [
+    "Jeremiah 15",
+    "Mark 1"
+   ],
+   "refs": "Judges 2; Acts 6; Jeremiah 15; Mark 1"
+  },
+  {
+   "day": 201,
+   "date": "July 20",
+   "family": [
+    "Judges 3",
+    "Acts 7"
+   ],
+   "private": [
+    "Jeremiah 16",
+    "Mark 2"
+   ],
+   "refs": "Judges 3; Acts 7; Jeremiah 16; Mark 2"
+  },
+  {
+   "day": 202,
+   "date": "July 21",
+   "family": [
+    "Judges 4",
+    "Acts 8"
+   ],
+   "private": [
+    "Jeremiah 17",
+    "Mark 3"
+   ],
+   "refs": "Judges 4; Acts 8; Jeremiah 17; Mark 3"
+  },
+  {
+   "day": 203,
+   "date": "July 22",
+   "family": [
+    "Judges 5",
+    "Acts 9"
+   ],
+   "private": [
+    "Jeremiah 18",
+    "Mark 4"
+   ],
+   "refs": "Judges 5; Acts 9; Jeremiah 18; Mark 4"
+  },
+  {
+   "day": 204,
+   "date": "July 23",
+   "family": [
+    "Judges 6",
+    "Acts 10"
+   ],
+   "private": [
+    "Jeremiah 19",
+    "Mark 5"
+   ],
+   "refs": "Judges 6; Acts 10; Jeremiah 19; Mark 5"
+  },
+  {
+   "day": 205,
+   "date": "July 24",
+   "family": [
+    "Judges 7",
+    "Acts 11"
+   ],
+   "private": [
+    "Jeremiah 20",
+    "Mark 6"
+   ],
+   "refs": "Judges 7; Acts 11; Jeremiah 20; Mark 6"
+  },
+  {
+   "day": 206,
+   "date": "July 25",
+   "family": [
+    "Judges 8",
+    "Acts 12"
+   ],
+   "private": [
+    "Jeremiah 21",
+    "Mark 7"
+   ],
+   "refs": "Judges 8; Acts 12; Jeremiah 21; Mark 7"
+  },
+  {
+   "day": 207,
+   "date": "July 26",
+   "family": [
+    "Judges 9",
+    "Acts 13"
+   ],
+   "private": [
+    "Jeremiah 22",
+    "Mark 8"
+   ],
+   "refs": "Judges 9; Acts 13; Jeremiah 22; Mark 8"
+  },
+  {
+   "day": 208,
+   "date": "July 27",
+   "family": [
+    "Judges 10",
+    "Acts 14"
+   ],
+   "private": [
+    "Jeremiah 23",
+    "Mark 9"
+   ],
+   "refs": "Judges 10; Acts 14; Jeremiah 23; Mark 9"
+  },
+  {
+   "day": 209,
+   "date": "July 28",
+   "family": [
+    "Judges 11",
+    "Acts 15"
+   ],
+   "private": [
+    "Jeremiah 24",
+    "Mark 10"
+   ],
+   "refs": "Judges 11; Acts 15; Jeremiah 24; Mark 10"
+  },
+  {
+   "day": 210,
+   "date": "July 29",
+   "family": [
+    "Judges 12",
+    "Acts 16"
+   ],
+   "private": [
+    "Jeremiah 25",
+    "Mark 11"
+   ],
+   "refs": "Judges 12; Acts 16; Jeremiah 25; Mark 11"
+  },
+  {
+   "day": 211,
+   "date": "July 30",
+   "family": [
+    "Judges 13",
+    "Acts 17"
+   ],
+   "private": [
+    "Jeremiah 26",
+    "Mark 12"
+   ],
+   "refs": "Judges 13; Acts 17; Jeremiah 26; Mark 12"
+  },
+  {
+   "day": 212,
+   "date": "July 31",
+   "family": [
+    "Judges 14",
+    "Acts 18"
+   ],
+   "private": [
+    "Jeremiah 27",
+    "Mark 13"
+   ],
+   "refs": "Judges 14; Acts 18; Jeremiah 27; Mark 13"
+  },
+  {
+   "day": 213,
+   "date": "August 1",
+   "family": [
+    "Judges 15",
+    "Acts 19"
+   ],
+   "private": [
+    "Jeremiah 28",
+    "Mark 14"
+   ],
+   "refs": "Judges 15; Acts 19; Jeremiah 28; Mark 14"
+  },
+  {
+   "day": 214,
+   "date": "August 2",
+   "family": [
+    "Judges 16",
+    "Acts 20"
+   ],
+   "private": [
+    "Jeremiah 29",
+    "Mark 15"
+   ],
+   "refs": "Judges 16; Acts 20; Jeremiah 29; Mark 15"
+  },
+  {
+   "day": 215,
+   "date": "August 3",
+   "family": [
+    "Judges 17",
+    "Acts 21"
+   ],
+   "private": [
+    "Jeremiah 30-31",
+    "Mark 16"
+   ],
+   "refs": "Judges 17; Acts 21; Jeremiah 30-31; Mark 16"
+  },
+  {
+   "day": 216,
+   "date": "August 4",
+   "family": [
+    "Judges 18",
+    "Acts 22"
+   ],
+   "private": [
+    "Jeremiah 32",
+    "Luke 1"
+   ],
+   "refs": "Judges 18; Acts 22; Jeremiah 32; Luke 1"
+  },
+  {
+   "day": 217,
+   "date": "August 5",
+   "family": [
+    "Judges 19",
+    "Acts 23"
+   ],
+   "private": [
+    "Jeremiah 33",
+    "Luke 2"
+   ],
+   "refs": "Judges 19; Acts 23; Jeremiah 33; Luke 2"
+  },
+  {
+   "day": 218,
+   "date": "August 6",
+   "family": [
+    "Judges 20",
+    "Acts 24"
+   ],
+   "private": [
+    "Jeremiah 34",
+    "Luke 3"
+   ],
+   "refs": "Judges 20; Acts 24; Jeremiah 34; Luke 3"
+  },
+  {
+   "day": 219,
+   "date": "August 7",
+   "family": [
+    "Judges 21",
+    "Acts 25"
+   ],
+   "private": [
+    "Jeremiah 35",
+    "Luke 4"
+   ],
+   "refs": "Judges 21; Acts 25; Jeremiah 35; Luke 4"
+  },
+  {
+   "day": 220,
+   "date": "August 8",
+   "family": [
+    "Ruth 1",
+    "Acts 26"
+   ],
+   "private": [
+    "Jeremiah 36",
+    "Luke 5"
+   ],
+   "refs": "Ruth 1; Acts 26; Jeremiah 36; Luke 5"
+  },
+  {
+   "day": 221,
+   "date": "August 9",
+   "family": [
+    "Ruth 2",
+    "Acts 27"
+   ],
+   "private": [
+    "Jeremiah 37",
+    "Luke 6"
+   ],
+   "refs": "Ruth 2; Acts 27; Jeremiah 37; Luke 6"
+  },
+  {
+   "day": 222,
+   "date": "August 10",
+   "family": [
+    "Ruth 3-4",
+    "Acts 28"
+   ],
+   "private": [
+    "Jeremiah 38",
+    "Luke 7"
+   ],
+   "refs": "Ruth 3-4; Acts 28; Jeremiah 38; Luke 7"
+  },
+  {
+   "day": 223,
+   "date": "August 11",
+   "family": [
+    "1 Samuel 1",
+    "Romans 1"
+   ],
+   "private": [
+    "Jeremiah 39",
+    "Luke 8"
+   ],
+   "refs": "1 Samuel 1; Romans 1; Jeremiah 39; Luke 8"
+  },
+  {
+   "day": 224,
+   "date": "August 12",
+   "family": [
+    "1 Samuel 2",
+    "Romans 2"
+   ],
+   "private": [
+    "Jeremiah 40",
+    "Luke 9"
+   ],
+   "refs": "1 Samuel 2; Romans 2; Jeremiah 40; Luke 9"
+  },
+  {
+   "day": 225,
+   "date": "August 13",
+   "family": [
+    "1 Samuel 3",
+    "Romans 3"
+   ],
+   "private": [
+    "Jeremiah 41",
+    "Luke 10"
+   ],
+   "refs": "1 Samuel 3; Romans 3; Jeremiah 41; Luke 10"
+  },
+  {
+   "day": 226,
+   "date": "August 14",
+   "family": [
+    "1 Samuel 4",
+    "Romans 4"
+   ],
+   "private": [
+    "Jeremiah 42",
+    "Luke 11"
+   ],
+   "refs": "1 Samuel 4; Romans 4; Jeremiah 42; Luke 11"
+  },
+  {
+   "day": 227,
+   "date": "August 15",
+   "family": [
+    "1 Samuel 5-6",
+    "Romans 5"
+   ],
+   "private": [
+    "Jeremiah 43",
+    "Luke 12"
+   ],
+   "refs": "1 Samuel 5-6; Romans 5; Jeremiah 43; Luke 12"
+  },
+  {
+   "day": 228,
+   "date": "August 16",
+   "family": [
+    "1 Samuel 7-8",
+    "Romans 6"
+   ],
+   "private": [
+    "Jeremiah 44-45",
+    "Luke 13"
+   ],
+   "refs": "1 Samuel 7-8; Romans 6; Jeremiah 44-45; Luke 13"
+  },
+  {
+   "day": 229,
+   "date": "August 17",
+   "family": [
+    "1 Samuel 9",
+    "Romans 7"
+   ],
+   "private": [
+    "Jeremiah 46",
+    "Luke 14"
+   ],
+   "refs": "1 Samuel 9; Romans 7; Jeremiah 46; Luke 14"
+  },
+  {
+   "day": 230,
+   "date": "August 18",
+   "family": [
+    "1 Samuel 10",
+    "Romans 8"
+   ],
+   "private": [
+    "Jeremiah 47",
+    "Luke 15"
+   ],
+   "refs": "1 Samuel 10; Romans 8; Jeremiah 47; Luke 15"
+  },
+  {
+   "day": 231,
+   "date": "August 19",
+   "family": [
+    "1 Samuel 11",
+    "Romans 9"
+   ],
+   "private": [
+    "Jeremiah 48",
+    "Luke 16"
+   ],
+   "refs": "1 Samuel 11; Romans 9; Jeremiah 48; Luke 16"
+  },
+  {
+   "day": 232,
+   "date": "August 20",
+   "family": [
+    "1 Samuel 12",
+    "Romans 10"
+   ],
+   "private": [
+    "Jeremiah 49",
+    "Luke 17"
+   ],
+   "refs": "1 Samuel 12; Romans 10; Jeremiah 49; Luke 17"
+  },
+  {
+   "day": 233,
+   "date": "August 21",
+   "family": [
+    "1 Samuel 13",
+    "Romans 11"
+   ],
+   "private": [
+    "Jeremiah 50",
+    "Luke 18"
+   ],
+   "refs": "1 Samuel 13; Romans 11; Jeremiah 50; Luke 18"
+  },
+  {
+   "day": 234,
+   "date": "August 22",
+   "family": [
+    "1 Samuel 14",
+    "Romans 12"
+   ],
+   "private": [
+    "Jeremiah 51",
+    "Luke 19"
+   ],
+   "refs": "1 Samuel 14; Romans 12; Jeremiah 51; Luke 19"
+  },
+  {
+   "day": 235,
+   "date": "August 23",
+   "family": [
+    "1 Samuel 15",
+    "Romans 13"
+   ],
+   "private": [
+    "Jeremiah 52",
+    "Luke 20"
+   ],
+   "refs": "1 Samuel 15; Romans 13; Jeremiah 52; Luke 20"
+  },
+  {
+   "day": 236,
+   "date": "August 24",
+   "family": [
+    "1 Samuel 16",
+    "Romans 14"
+   ],
+   "private": [
+    "Lamentations 1",
+    "Luke 21"
+   ],
+   "refs": "1 Samuel 16; Romans 14; Lamentations 1; Luke 21"
+  },
+  {
+   "day": 237,
+   "date": "August 25",
+   "family": [
+    "1 Samuel 17",
+    "Romans 15"
+   ],
+   "private": [
+    "Lamentations 2",
+    "Luke 22"
+   ],
+   "refs": "1 Samuel 17; Romans 15; Lamentations 2; Luke 22"
+  },
+  {
+   "day": 238,
+   "date": "August 26",
+   "family": [
+    "1 Samuel 18",
+    "Romans 16"
+   ],
+   "private": [
+    "Lamentations 3",
+    "Luke 23"
+   ],
+   "refs": "1 Samuel 18; Romans 16; Lamentations 3; Luke 23"
+  },
+  {
+   "day": 239,
+   "date": "August 27",
+   "family": [
+    "1 Samuel 19",
+    "1 Corinthians 1"
+   ],
+   "private": [
+    "Lamentations 4",
+    "Luke 24"
+   ],
+   "refs": "1 Samuel 19; 1 Corinthians 1; Lamentations 4; Luke 24"
+  },
+  {
+   "day": 240,
+   "date": "August 28",
+   "family": [
+    "1 Samuel 20",
+    "1 Corinthians 2"
+   ],
+   "private": [
+    "Lamentations 5",
+    "John 1"
+   ],
+   "refs": "1 Samuel 20; 1 Corinthians 2; Lamentations 5; John 1"
+  },
+  {
+   "day": 241,
+   "date": "August 29",
+   "family": [
+    "1 Samuel 21-22",
+    "1 Corinthians 3"
+   ],
+   "private": [
+    "Ezekiel 1",
+    "John 2"
+   ],
+   "refs": "1 Samuel 21-22; 1 Corinthians 3; Ezekiel 1; John 2"
+  },
+  {
+   "day": 242,
+   "date": "August 30",
+   "family": [
+    "1 Samuel 23",
+    "1 Corinthians 4"
+   ],
+   "private": [
+    "Ezekiel 2",
+    "John 3"
+   ],
+   "refs": "1 Samuel 23; 1 Corinthians 4; Ezekiel 2; John 3"
+  },
+  {
+   "day": 243,
+   "date": "August 31",
+   "family": [
+    "1 Samuel 24",
+    "1 Corinthians 5"
+   ],
+   "private": [
+    "Ezekiel 3",
+    "John 4"
+   ],
+   "refs": "1 Samuel 24; 1 Corinthians 5; Ezekiel 3; John 4"
+  },
+  {
+   "day": 244,
+   "date": "September 1",
+   "family": [
+    "1 Samuel 25",
+    "1 Corinthians 6"
+   ],
+   "private": [
+    "Ezekiel 4",
+    "John 5"
+   ],
+   "refs": "1 Samuel 25; 1 Corinthians 6; Ezekiel 4; John 5"
+  },
+  {
+   "day": 245,
+   "date": "September 2",
+   "family": [
+    "1 Samuel 26",
+    "1 Corinthians 7"
+   ],
+   "private": [
+    "Ezekiel 5",
+    "John 6"
+   ],
+   "refs": "1 Samuel 26; 1 Corinthians 7; Ezekiel 5; John 6"
+  },
+  {
+   "day": 246,
+   "date": "September 3",
+   "family": [
+    "1 Samuel 27",
+    "1 Corinthians 8"
+   ],
+   "private": [
+    "Ezekiel 6",
+    "John 7"
+   ],
+   "refs": "1 Samuel 27; 1 Corinthians 8; Ezekiel 6; John 7"
+  },
+  {
+   "day": 247,
+   "date": "September 4",
+   "family": [
+    "1 Samuel 28",
+    "1 Corinthians 9"
+   ],
+   "private": [
+    "Ezekiel 7",
+    "John 8"
+   ],
+   "refs": "1 Samuel 28; 1 Corinthians 9; Ezekiel 7; John 8"
+  },
+  {
+   "day": 248,
+   "date": "September 5",
+   "family": [
+    "1 Samuel 29-30",
+    "1 Corinthians 10"
+   ],
+   "private": [
+    "Ezekiel 8",
+    "John 9"
+   ],
+   "refs": "1 Samuel 29-30; 1 Corinthians 10; Ezekiel 8; John 9"
+  },
+  {
+   "day": 249,
+   "date": "September 6",
+   "family": [
+    "1 Samuel 31",
+    "1 Corinthians 11"
+   ],
+   "private": [
+    "Ezekiel 9",
+    "John 10"
+   ],
+   "refs": "1 Samuel 31; 1 Corinthians 11; Ezekiel 9; John 10"
+  },
+  {
+   "day": 250,
+   "date": "September 7",
+   "family": [
+    "2 Samuel 1",
+    "1 Corinthians 12"
+   ],
+   "private": [
+    "Ezekiel 10",
+    "John 11"
+   ],
+   "refs": "2 Samuel 1; 1 Corinthians 12; Ezekiel 10; John 11"
+  },
+  {
+   "day": 251,
+   "date": "September 8",
+   "family": [
+    "2 Samuel 2",
+    "1 Corinthians 13"
+   ],
+   "private": [
+    "Ezekiel 11",
+    "John 12"
+   ],
+   "refs": "2 Samuel 2; 1 Corinthians 13; Ezekiel 11; John 12"
+  },
+  {
+   "day": 252,
+   "date": "September 9",
+   "family": [
+    "2 Samuel 3",
+    "1 Corinthians 14"
+   ],
+   "private": [
+    "Ezekiel 12",
+    "John 13"
+   ],
+   "refs": "2 Samuel 3; 1 Corinthians 14; Ezekiel 12; John 13"
+  },
+  {
+   "day": 253,
+   "date": "September 10",
+   "family": [
+    "2 Samuel 4-5",
+    "1 Corinthians 15"
+   ],
+   "private": [
+    "Ezekiel 13",
+    "John 14"
+   ],
+   "refs": "2 Samuel 4-5; 1 Corinthians 15; Ezekiel 13; John 14"
+  },
+  {
+   "day": 254,
+   "date": "September 11",
+   "family": [
+    "2 Samuel 6",
+    "1 Corinthians 16"
+   ],
+   "private": [
+    "Ezekiel 14",
+    "John 15"
+   ],
+   "refs": "2 Samuel 6; 1 Corinthians 16; Ezekiel 14; John 15"
+  },
+  {
+   "day": 255,
+   "date": "September 12",
+   "family": [
+    "2 Samuel 7",
+    "2 Corinthians 1"
+   ],
+   "private": [
+    "Ezekiel 15",
+    "John 16"
+   ],
+   "refs": "2 Samuel 7; 2 Corinthians 1; Ezekiel 15; John 16"
+  },
+  {
+   "day": 256,
+   "date": "September 13",
+   "family": [
+    "2 Samuel 8-9",
+    "2 Corinthians 2"
+   ],
+   "private": [
+    "Ezekiel 16",
+    "John 17"
+   ],
+   "refs": "2 Samuel 8-9; 2 Corinthians 2; Ezekiel 16; John 17"
+  },
+  {
+   "day": 257,
+   "date": "September 14",
+   "family": [
+    "2 Samuel 10",
+    "2 Corinthians 3"
+   ],
+   "private": [
+    "Ezekiel 17",
+    "John 18"
+   ],
+   "refs": "2 Samuel 10; 2 Corinthians 3; Ezekiel 17; John 18"
+  },
+  {
+   "day": 258,
+   "date": "September 15",
+   "family": [
+    "2 Samuel 11",
+    "2 Corinthians 4"
+   ],
+   "private": [
+    "Ezekiel 18",
+    "John 19"
+   ],
+   "refs": "2 Samuel 11; 2 Corinthians 4; Ezekiel 18; John 19"
+  },
+  {
+   "day": 259,
+   "date": "September 16",
+   "family": [
+    "2 Samuel 12",
+    "2 Corinthians 5"
+   ],
+   "private": [
+    "Ezekiel 19",
+    "John 20"
+   ],
+   "refs": "2 Samuel 12; 2 Corinthians 5; Ezekiel 19; John 20"
+  },
+  {
+   "day": 260,
+   "date": "September 17",
+   "family": [
+    "2 Samuel 13",
+    "2 Corinthians 6"
+   ],
+   "private": [
+    "Ezekiel 20",
+    "John 21"
+   ],
+   "refs": "2 Samuel 13; 2 Corinthians 6; Ezekiel 20; John 21"
+  },
+  {
+   "day": 261,
+   "date": "September 18",
+   "family": [
+    "2 Samuel 14",
+    "2 Corinthians 7"
+   ],
+   "private": [
+    "Ezekiel 21",
+    "Psalms 1-2"
+   ],
+   "refs": "2 Samuel 14; 2 Corinthians 7; Ezekiel 21; Psalms 1-2"
+  },
+  {
+   "day": 262,
+   "date": "September 19",
+   "family": [
+    "2 Samuel 15",
+    "2 Corinthians 8"
+   ],
+   "private": [
+    "Ezekiel 22",
+    "Psalms 3-4"
+   ],
+   "refs": "2 Samuel 15; 2 Corinthians 8; Ezekiel 22; Psalms 3-4"
+  },
+  {
+   "day": 263,
+   "date": "September 20",
+   "family": [
+    "2 Samuel 16",
+    "2 Corinthians 9"
+   ],
+   "private": [
+    "Ezekiel 23",
+    "Psalms 5-6"
+   ],
+   "refs": "2 Samuel 16; 2 Corinthians 9; Ezekiel 23; Psalms 5-6"
+  },
+  {
+   "day": 264,
+   "date": "September 21",
+   "family": [
+    "2 Samuel 17",
+    "2 Corinthians 10"
+   ],
+   "private": [
+    "Ezekiel 24",
+    "Psalms 7-8"
+   ],
+   "refs": "2 Samuel 17; 2 Corinthians 10; Ezekiel 24; Psalms 7-8"
+  },
+  {
+   "day": 265,
+   "date": "September 22",
+   "family": [
+    "2 Samuel 18",
+    "2 Corinthians 11"
+   ],
+   "private": [
+    "Ezekiel 25",
+    "Psalms 9"
+   ],
+   "refs": "2 Samuel 18; 2 Corinthians 11; Ezekiel 25; Psalms 9"
+  },
+  {
+   "day": 266,
+   "date": "September 23",
+   "family": [
+    "2 Samuel 19",
+    "2 Corinthians 12"
+   ],
+   "private": [
+    "Ezekiel 26",
+    "Psalms 10"
+   ],
+   "refs": "2 Samuel 19; 2 Corinthians 12; Ezekiel 26; Psalms 10"
+  },
+  {
+   "day": 267,
+   "date": "September 24",
+   "family": [
+    "2 Samuel 20",
+    "2 Corinthians 13"
+   ],
+   "private": [
+    "Ezekiel 27",
+    "Psalms 11-12"
+   ],
+   "refs": "2 Samuel 20; 2 Corinthians 13; Ezekiel 27; Psalms 11-12"
+  },
+  {
+   "day": 268,
+   "date": "September 25",
+   "family": [
+    "2 Samuel 21",
+    "Galatians 1"
+   ],
+   "private": [
+    "Ezekiel 28",
+    "Psalms 13-14"
+   ],
+   "refs": "2 Samuel 21; Galatians 1; Ezekiel 28; Psalms 13-14"
+  },
+  {
+   "day": 269,
+   "date": "September 26",
+   "family": [
+    "2 Samuel 22",
+    "Galatians 2"
+   ],
+   "private": [
+    "Ezekiel 29",
+    "Psalms 15-16"
+   ],
+   "refs": "2 Samuel 22; Galatians 2; Ezekiel 29; Psalms 15-16"
+  },
+  {
+   "day": 270,
+   "date": "September 27",
+   "family": [
+    "2 Samuel 23",
+    "Galatians 3"
+   ],
+   "private": [
+    "Ezekiel 30",
+    "Psalms 17"
+   ],
+   "refs": "2 Samuel 23; Galatians 3; Ezekiel 30; Psalms 17"
+  },
+  {
+   "day": 271,
+   "date": "September 28",
+   "family": [
+    "2 Samuel 24",
+    "Galatians 4"
+   ],
+   "private": [
+    "Ezekiel 31",
+    "Psalms 18"
+   ],
+   "refs": "2 Samuel 24; Galatians 4; Ezekiel 31; Psalms 18"
+  },
+  {
+   "day": 272,
+   "date": "September 29",
+   "family": [
+    "1 Kings 1",
+    "Galatians 5"
+   ],
+   "private": [
+    "Ezekiel 32",
+    "Psalms 19"
+   ],
+   "refs": "1 Kings 1; Galatians 5; Ezekiel 32; Psalms 19"
+  },
+  {
+   "day": 273,
+   "date": "September 30",
+   "family": [
+    "1 Kings 2",
+    "Galatians 6"
+   ],
+   "private": [
+    "Ezekiel 33",
+    "Psalms 20-21"
+   ],
+   "refs": "1 Kings 2; Galatians 6; Ezekiel 33; Psalms 20-21"
+  },
+  {
+   "day": 274,
+   "date": "October 1",
+   "family": [
+    "1 Kings 3",
+    "Ephesians 1"
+   ],
+   "private": [
+    "Ezekiel 34",
+    "Psalms 22"
+   ],
+   "refs": "1 Kings 3; Ephesians 1; Ezekiel 34; Psalms 22"
+  },
+  {
+   "day": 275,
+   "date": "October 2",
+   "family": [
+    "1 Kings 4-5",
+    "Ephesians 2"
+   ],
+   "private": [
+    "Ezekiel 35",
+    "Psalms 23-24"
+   ],
+   "refs": "1 Kings 4-5; Ephesians 2; Ezekiel 35; Psalms 23-24"
+  },
+  {
+   "day": 276,
+   "date": "October 3",
+   "family": [
+    "1 Kings 6",
+    "Ephesians 3"
+   ],
+   "private": [
+    "Ezekiel 36",
+    "Psalms 25"
+   ],
+   "refs": "1 Kings 6; Ephesians 3; Ezekiel 36; Psalms 25"
+  },
+  {
+   "day": 277,
+   "date": "October 4",
+   "family": [
+    "1 Kings 7",
+    "Ephesians 4"
+   ],
+   "private": [
+    "Ezekiel 37",
+    "Psalms 26-27"
+   ],
+   "refs": "1 Kings 7; Ephesians 4; Ezekiel 37; Psalms 26-27"
+  },
+  {
+   "day": 278,
+   "date": "October 5",
+   "family": [
+    "1 Kings 8",
+    "Ephesians 5"
+   ],
+   "private": [
+    "Ezekiel 38",
+    "Psalms 28-29"
+   ],
+   "refs": "1 Kings 8; Ephesians 5; Ezekiel 38; Psalms 28-29"
+  },
+  {
+   "day": 279,
+   "date": "October 6",
+   "family": [
+    "1 Kings 9",
+    "Ephesians 6"
+   ],
+   "private": [
+    "Ezekiel 39",
+    "Psalms 30"
+   ],
+   "refs": "1 Kings 9; Ephesians 6; Ezekiel 39; Psalms 30"
+  },
+  {
+   "day": 280,
+   "date": "October 7",
+   "family": [
+    "1 Kings 10",
+    "Philippians 1"
+   ],
+   "private": [
+    "Ezekiel 40",
+    "Psalms 31"
+   ],
+   "refs": "1 Kings 10; Philippians 1; Ezekiel 40; Psalms 31"
+  },
+  {
+   "day": 281,
+   "date": "October 8",
+   "family": [
+    "1 Kings 11",
+    "Philippians 2"
+   ],
+   "private": [
+    "Ezekiel 41",
+    "Psalms 32"
+   ],
+   "refs": "1 Kings 11; Philippians 2; Ezekiel 41; Psalms 32"
+  },
+  {
+   "day": 282,
+   "date": "October 9",
+   "family": [
+    "1 Kings 12",
+    "Philippians 3"
+   ],
+   "private": [
+    "Ezekiel 42",
+    "Psalms 33"
+   ],
+   "refs": "1 Kings 12; Philippians 3; Ezekiel 42; Psalms 33"
+  },
+  {
+   "day": 283,
+   "date": "October 10",
+   "family": [
+    "1 Kings 13",
+    "Philippians 4"
+   ],
+   "private": [
+    "Ezekiel 43",
+    "Psalms 34"
+   ],
+   "refs": "1 Kings 13; Philippians 4; Ezekiel 43; Psalms 34"
+  },
+  {
+   "day": 284,
+   "date": "October 11",
+   "family": [
+    "1 Kings 14",
+    "Colossians 1"
+   ],
+   "private": [
+    "Ezekiel 44",
+    "Psalms 35"
+   ],
+   "refs": "1 Kings 14; Colossians 1; Ezekiel 44; Psalms 35"
+  },
+  {
+   "day": 285,
+   "date": "October 12",
+   "family": [
+    "1 Kings 15",
+    "Colossians 2"
+   ],
+   "private": [
+    "Ezekiel 45",
+    "Psalms 36"
+   ],
+   "refs": "1 Kings 15; Colossians 2; Ezekiel 45; Psalms 36"
+  },
+  {
+   "day": 286,
+   "date": "October 13",
+   "family": [
+    "1 Kings 16",
+    "Colossians 3"
+   ],
+   "private": [
+    "Ezekiel 46",
+    "Psalms 37"
+   ],
+   "refs": "1 Kings 16; Colossians 3; Ezekiel 46; Psalms 37"
+  },
+  {
+   "day": 287,
+   "date": "October 14",
+   "family": [
+    "1 Kings 17",
+    "Colossians 4"
+   ],
+   "private": [
+    "Ezekiel 47",
+    "Psalms 38"
+   ],
+   "refs": "1 Kings 17; Colossians 4; Ezekiel 47; Psalms 38"
+  },
+  {
+   "day": 288,
+   "date": "October 15",
+   "family": [
+    "1 Kings 18",
+    "1 Thessalonians 1"
+   ],
+   "private": [
+    "Ezekiel 48",
+    "Psalms 39"
+   ],
+   "refs": "1 Kings 18; 1 Thessalonians 1; Ezekiel 48; Psalms 39"
+  },
+  {
+   "day": 289,
+   "date": "October 16",
+   "family": [
+    "1 Kings 19",
+    "1 Thessalonians 2"
+   ],
+   "private": [
+    "Daniel 1",
+    "Psalms 40-41"
+   ],
+   "refs": "1 Kings 19; 1 Thessalonians 2; Daniel 1; Psalms 40-41"
+  },
+  {
+   "day": 290,
+   "date": "October 17",
+   "family": [
+    "1 Kings 20",
+    "1 Thessalonians 3"
+   ],
+   "private": [
+    "Daniel 2",
+    "Psalms 42-43"
+   ],
+   "refs": "1 Kings 20; 1 Thessalonians 3; Daniel 2; Psalms 42-43"
+  },
+  {
+   "day": 291,
+   "date": "October 18",
+   "family": [
+    "1 Kings 21",
+    "1 Thessalonians 4"
+   ],
+   "private": [
+    "Daniel 3",
+    "Psalms 44"
+   ],
+   "refs": "1 Kings 21; 1 Thessalonians 4; Daniel 3; Psalms 44"
+  },
+  {
+   "day": 292,
+   "date": "October 19",
+   "family": [
+    "1 Kings 22",
+    "1 Thessalonians 5"
+   ],
+   "private": [
+    "Daniel 4",
+    "Psalms 45"
+   ],
+   "refs": "1 Kings 22; 1 Thessalonians 5; Daniel 4; Psalms 45"
+  },
+  {
+   "day": 293,
+   "date": "October 20",
+   "family": [
+    "2 Kings 1",
+    "2 Thessalonians 1"
+   ],
+   "private": [
+    "Daniel 5",
+    "Psalms 46-47"
+   ],
+   "refs": "2 Kings 1; 2 Thessalonians 1; Daniel 5; Psalms 46-47"
+  },
+  {
+   "day": 294,
+   "date": "October 21",
+   "family": [
+    "2 Kings 2",
+    "2 Thessalonians 2"
+   ],
+   "private": [
+    "Daniel 6",
+    "Psalms 48"
+   ],
+   "refs": "2 Kings 2; 2 Thessalonians 2; Daniel 6; Psalms 48"
+  },
+  {
+   "day": 295,
+   "date": "October 22",
+   "family": [
+    "2 Kings 3",
+    "2 Thessalonians 3"
+   ],
+   "private": [
+    "Daniel 7",
+    "Psalms 49"
+   ],
+   "refs": "2 Kings 3; 2 Thessalonians 3; Daniel 7; Psalms 49"
+  },
+  {
+   "day": 296,
+   "date": "October 23",
+   "family": [
+    "2 Kings 4",
+    "1 Timothy 1"
+   ],
+   "private": [
+    "Daniel 8",
+    "Psalms 50"
+   ],
+   "refs": "2 Kings 4; 1 Timothy 1; Daniel 8; Psalms 50"
+  },
+  {
+   "day": 297,
+   "date": "October 24",
+   "family": [
+    "2 Kings 5",
+    "1 Timothy 2"
+   ],
+   "private": [
+    "Daniel 9",
+    "Psalms 51"
+   ],
+   "refs": "2 Kings 5; 1 Timothy 2; Daniel 9; Psalms 51"
+  },
+  {
+   "day": 298,
+   "date": "October 25",
+   "family": [
+    "2 Kings 6",
+    "1 Timothy 3"
+   ],
+   "private": [
+    "Daniel 10",
+    "Psalms 52-54"
+   ],
+   "refs": "2 Kings 6; 1 Timothy 3; Daniel 10; Psalms 52-54"
+  },
+  {
+   "day": 299,
+   "date": "October 26",
+   "family": [
+    "2 Kings 7",
+    "1 Timothy 4"
+   ],
+   "private": [
+    "Daniel 11",
+    "Psalms 55"
+   ],
+   "refs": "2 Kings 7; 1 Timothy 4; Daniel 11; Psalms 55"
+  },
+  {
+   "day": 300,
+   "date": "October 27",
+   "family": [
+    "2 Kings 8",
+    "1 Timothy 5"
+   ],
+   "private": [
+    "Daniel 12",
+    "Psalms 56-57"
+   ],
+   "refs": "2 Kings 8; 1 Timothy 5; Daniel 12; Psalms 56-57"
+  },
+  {
+   "day": 301,
+   "date": "October 28",
+   "family": [
+    "2 Kings 9",
+    "1 Timothy 6"
+   ],
+   "private": [
+    "Hosea 1",
+    "Psalms 58-59"
+   ],
+   "refs": "2 Kings 9; 1 Timothy 6; Hosea 1; Psalms 58-59"
+  },
+  {
+   "day": 302,
+   "date": "October 29",
+   "family": [
+    "2 Kings 10-11",
+    "2 Timothy 1"
+   ],
+   "private": [
+    "Hosea 2",
+    "Psalms 60-61"
+   ],
+   "refs": "2 Kings 10-11; 2 Timothy 1; Hosea 2; Psalms 60-61"
+  },
+  {
+   "day": 303,
+   "date": "October 30",
+   "family": [
+    "2 Kings 12",
+    "2 Timothy 2"
+   ],
+   "private": [
+    "Hosea 3-4",
+    "Psalms 62-63"
+   ],
+   "refs": "2 Kings 12; 2 Timothy 2; Hosea 3-4; Psalms 62-63"
+  },
+  {
+   "day": 304,
+   "date": "October 31",
+   "family": [
+    "2 Kings 13",
+    "2 Timothy 3"
+   ],
+   "private": [
+    "Hosea 5-6",
+    "Psalms 64-65"
+   ],
+   "refs": "2 Kings 13; 2 Timothy 3; Hosea 5-6; Psalms 64-65"
+  },
+  {
+   "day": 305,
+   "date": "November 1",
+   "family": [
+    "2 Kings 14",
+    "2 Timothy 4"
+   ],
+   "private": [
+    "Hosea 7",
+    "Psalms 66-67"
+   ],
+   "refs": "2 Kings 14; 2 Timothy 4; Hosea 7; Psalms 66-67"
+  },
+  {
+   "day": 306,
+   "date": "November 2",
+   "family": [
+    "2 Kings 15",
+    "Titus 1"
+   ],
+   "private": [
+    "Hosea 8",
+    "Psalms 68"
+   ],
+   "refs": "2 Kings 15; Titus 1; Hosea 8; Psalms 68"
+  },
+  {
+   "day": 307,
+   "date": "November 3",
+   "family": [
+    "2 Kings 16",
+    "Titus 2"
+   ],
+   "private": [
+    "Hosea 9",
+    "Psalms 69"
+   ],
+   "refs": "2 Kings 16; Titus 2; Hosea 9; Psalms 69"
+  },
+  {
+   "day": 308,
+   "date": "November 4",
+   "family": [
+    "2 Kings 17",
+    "Titus 3"
+   ],
+   "private": [
+    "Hosea 10",
+    "Psalms 70-71"
+   ],
+   "refs": "2 Kings 17; Titus 3; Hosea 10; Psalms 70-71"
+  },
+  {
+   "day": 309,
+   "date": "November 5",
+   "family": [
+    "2 Kings 18",
+    "Philemon"
+   ],
+   "private": [
+    "Hosea 11",
+    "Psalms 72"
+   ],
+   "refs": "2 Kings 18; Philemon; Hosea 11; Psalms 72"
+  },
+  {
+   "day": 310,
+   "date": "November 6",
+   "family": [
+    "2 Kings 19",
+    "Hebrews 1"
+   ],
+   "private": [
+    "Hosea 12",
+    "Psalms 73"
+   ],
+   "refs": "2 Kings 19; Hebrews 1; Hosea 12; Psalms 73"
+  },
+  {
+   "day": 311,
+   "date": "November 7",
+   "family": [
+    "2 Kings 20",
+    "Hebrews 2"
+   ],
+   "private": [
+    "Hosea 13",
+    "Psalms 74"
+   ],
+   "refs": "2 Kings 20; Hebrews 2; Hosea 13; Psalms 74"
+  },
+  {
+   "day": 312,
+   "date": "November 8",
+   "family": [
+    "2 Kings 21",
+    "Hebrews 3"
+   ],
+   "private": [
+    "Hosea 14",
+    "Psalms 75-76"
+   ],
+   "refs": "2 Kings 21; Hebrews 3; Hosea 14; Psalms 75-76"
+  },
+  {
+   "day": 313,
+   "date": "November 9",
+   "family": [
+    "2 Kings 22",
+    "Hebrews 4"
+   ],
+   "private": [
+    "Joel 1",
+    "Psalms 77"
+   ],
+   "refs": "2 Kings 22; Hebrews 4; Joel 1; Psalms 77"
+  },
+  {
+   "day": 314,
+   "date": "November 10",
+   "family": [
+    "2 Kings 23",
+    "Hebrews 5"
+   ],
+   "private": [
+    "Joel 2",
+    "Psalms 78"
+   ],
+   "refs": "2 Kings 23; Hebrews 5; Joel 2; Psalms 78"
+  },
+  {
+   "day": 315,
+   "date": "November 11",
+   "family": [
+    "2 Kings 24",
+    "Hebrews 6"
+   ],
+   "private": [
+    "Joel 3",
+    "Psalms 79"
+   ],
+   "refs": "2 Kings 24; Hebrews 6; Joel 3; Psalms 79"
+  },
+  {
+   "day": 316,
+   "date": "November 12",
+   "family": [
+    "2 Kings 25",
+    "Hebrews 7"
+   ],
+   "private": [
+    "Amos 1",
+    "Psalms 80"
+   ],
+   "refs": "2 Kings 25; Hebrews 7; Amos 1; Psalms 80"
+  },
+  {
+   "day": 317,
+   "date": "November 13",
+   "family": [
+    "1 Chronicles 1-2",
+    "Hebrews 8"
+   ],
+   "private": [
+    "Amos 2",
+    "Psalms 81-82"
+   ],
+   "refs": "1 Chronicles 1-2; Hebrews 8; Amos 2; Psalms 81-82"
+  },
+  {
+   "day": 318,
+   "date": "November 14",
+   "family": [
+    "1 Chronicles 3-4",
+    "Hebrews 9"
+   ],
+   "private": [
+    "Amos 3",
+    "Psalms 83-84"
+   ],
+   "refs": "1 Chronicles 3-4; Hebrews 9; Amos 3; Psalms 83-84"
+  },
+  {
+   "day": 319,
+   "date": "November 15",
+   "family": [
+    "1 Chronicles 5-6",
+    "Hebrews 10"
+   ],
+   "private": [
+    "Amos 4",
+    "Psalms 85"
+   ],
+   "refs": "1 Chronicles 5-6; Hebrews 10; Amos 4; Psalms 85"
+  },
+  {
+   "day": 320,
+   "date": "November 16",
+   "family": [
+    "1 Chronicles 7-8",
+    "Hebrews 11"
+   ],
+   "private": [
+    "Amos 5",
+    "Psalms 86"
+   ],
+   "refs": "1 Chronicles 7-8; Hebrews 11; Amos 5; Psalms 86"
+  },
+  {
+   "day": 321,
+   "date": "November 17",
+   "family": [
+    "1 Chronicles 9-10",
+    "Hebrews 12"
+   ],
+   "private": [
+    "Amos 6",
+    "Psalms 87-88"
+   ],
+   "refs": "1 Chronicles 9-10; Hebrews 12; Amos 6; Psalms 87-88"
+  },
+  {
+   "day": 322,
+   "date": "November 18",
+   "family": [
+    "1 Chronicles 11-12",
+    "Hebrews 13"
+   ],
+   "private": [
+    "Amos 7",
+    "Psalms 89"
+   ],
+   "refs": "1 Chronicles 11-12; Hebrews 13; Amos 7; Psalms 89"
+  },
+  {
+   "day": 323,
+   "date": "November 19",
+   "family": [
+    "1 Chronicles 13-14",
+    "James 1"
+   ],
+   "private": [
+    "Amos 8",
+    "Psalms 90"
+   ],
+   "refs": "1 Chronicles 13-14; James 1; Amos 8; Psalms 90"
+  },
+  {
+   "day": 324,
+   "date": "November 20",
+   "family": [
+    "1 Chronicles 15",
+    "James 2"
+   ],
+   "private": [
+    "Amos 9",
+    "Psalms 91"
+   ],
+   "refs": "1 Chronicles 15; James 2; Amos 9; Psalms 91"
+  },
+  {
+   "day": 325,
+   "date": "November 21",
+   "family": [
+    "1 Chronicles 16",
+    "James 3"
+   ],
+   "private": [
+    "Obadiah",
+    "Psalms 92-93"
+   ],
+   "refs": "1 Chronicles 16; James 3; Obadiah; Psalms 92-93"
+  },
+  {
+   "day": 326,
+   "date": "November 22",
+   "family": [
+    "1 Chronicles 17",
+    "James 4"
+   ],
+   "private": [
+    "Jonah 1",
+    "Psalms 94"
+   ],
+   "refs": "1 Chronicles 17; James 4; Jonah 1; Psalms 94"
+  },
+  {
+   "day": 327,
+   "date": "November 23",
+   "family": [
+    "1 Chronicles 18",
+    "James 5"
+   ],
+   "private": [
+    "Jonah 2",
+    "Psalms 95-96"
+   ],
+   "refs": "1 Chronicles 18; James 5; Jonah 2; Psalms 95-96"
+  },
+  {
+   "day": 328,
+   "date": "November 24",
+   "family": [
+    "1 Chronicles 19-20",
+    "1 Peter 1"
+   ],
+   "private": [
+    "Jonah 3",
+    "Psalms 97-98"
+   ],
+   "refs": "1 Chronicles 19-20; 1 Peter 1; Jonah 3; Psalms 97-98"
+  },
+  {
+   "day": 329,
+   "date": "November 25",
+   "family": [
+    "1 Chronicles 21",
+    "1 Peter 2"
+   ],
+   "private": [
+    "Jonah 4",
+    "Psalms 99-101"
+   ],
+   "refs": "1 Chronicles 21; 1 Peter 2; Jonah 4; Psalms 99-101"
+  },
+  {
+   "day": 330,
+   "date": "November 26",
+   "family": [
+    "1 Chronicles 22",
+    "1 Peter 3"
+   ],
+   "private": [
+    "Micah 1",
+    "Psalms 102"
+   ],
+   "refs": "1 Chronicles 22; 1 Peter 3; Micah 1; Psalms 102"
+  },
+  {
+   "day": 331,
+   "date": "November 27",
+   "family": [
+    "1 Chronicles 23",
+    "1 Peter 4"
+   ],
+   "private": [
+    "Micah 2",
+    "Psalms 103"
+   ],
+   "refs": "1 Chronicles 23; 1 Peter 4; Micah 2; Psalms 103"
+  },
+  {
+   "day": 332,
+   "date": "November 28",
+   "family": [
+    "1 Chronicles 24-25",
+    "1 Peter 5"
+   ],
+   "private": [
+    "Micah 3",
+    "Psalms 104"
+   ],
+   "refs": "1 Chronicles 24-25; 1 Peter 5; Micah 3; Psalms 104"
+  },
+  {
+   "day": 333,
+   "date": "November 29",
+   "family": [
+    "1 Chronicles 26-27",
+    "2 Peter 1"
+   ],
+   "private": [
+    "Micah 4",
+    "Psalms 105"
+   ],
+   "refs": "1 Chronicles 26-27; 2 Peter 1; Micah 4; Psalms 105"
+  },
+  {
+   "day": 334,
+   "date": "November 30",
+   "family": [
+    "1 Chronicles 28",
+    "2 Peter 2"
+   ],
+   "private": [
+    "Micah 5",
+    "Psalms 106"
+   ],
+   "refs": "1 Chronicles 28; 2 Peter 2; Micah 5; Psalms 106"
+  },
+  {
+   "day": 335,
+   "date": "December 1",
+   "family": [
+    "1 Chronicles 29",
+    "2 Peter 3"
+   ],
+   "private": [
+    "Micah 6",
+    "Psalms 107"
+   ],
+   "refs": "1 Chronicles 29; 2 Peter 3; Micah 6; Psalms 107"
+  },
+  {
+   "day": 336,
+   "date": "December 2",
+   "family": [
+    "2 Chronicles 1",
+    "1 John 1"
+   ],
+   "private": [
+    "Micah 7",
+    "Psalms 108-109"
+   ],
+   "refs": "2 Chronicles 1; 1 John 1; Micah 7; Psalms 108-109"
+  },
+  {
+   "day": 337,
+   "date": "December 3",
+   "family": [
+    "2 Chronicles 2",
+    "1 John 2"
+   ],
+   "private": [
+    "Nahum 1",
+    "Psalms 110-111"
+   ],
+   "refs": "2 Chronicles 2; 1 John 2; Nahum 1; Psalms 110-111"
+  },
+  {
+   "day": 338,
+   "date": "December 4",
+   "family": [
+    "2 Chronicles 3-4",
+    "1 John 3"
+   ],
+   "private": [
+    "Nahum 2",
+    "Psalms 112-113"
+   ],
+   "refs": "2 Chronicles 3-4; 1 John 3; Nahum 2; Psalms 112-113"
+  },
+  {
+   "day": 339,
+   "date": "December 5",
+   "family": [
+    "2 Chronicles 5",
+    "1 John 4"
+   ],
+   "private": [
+    "Nahum 3",
+    "Psalms 114-115"
+   ],
+   "refs": "2 Chronicles 5; 1 John 4; Nahum 3; Psalms 114-115"
+  },
+  {
+   "day": 340,
+   "date": "December 6",
+   "family": [
+    "2 Chronicles 6",
+    "1 John 5"
+   ],
+   "private": [
+    "Habakkuk 1",
+    "Psalms 116"
+   ],
+   "refs": "2 Chronicles 6; 1 John 5; Habakkuk 1; Psalms 116"
+  },
+  {
+   "day": 341,
+   "date": "December 7",
+   "family": [
+    "2 Chronicles 7",
+    "2 John"
+   ],
+   "private": [
+    "Habakkuk 2",
+    "Psalms 117-118"
+   ],
+   "refs": "2 Chronicles 7; 2 John; Habakkuk 2; Psalms 117-118"
+  },
+  {
+   "day": 342,
+   "date": "December 8",
+   "family": [
+    "2 Chronicles 8",
+    "3 John"
+   ],
+   "private": [
+    "Habakkuk 3",
+    "Psalms 119:1-24"
+   ],
+   "refs": "2 Chronicles 8; 3 John; Habakkuk 3; Psalms 119:1-24"
+  },
+  {
+   "day": 343,
+   "date": "December 9",
+   "family": [
+    "2 Chronicles 9",
+    "Jude"
+   ],
+   "private": [
+    "Zephaniah 1",
+    "Psalms 119:25-48"
+   ],
+   "refs": "2 Chronicles 9; Jude; Zephaniah 1; Psalms 119:25-48"
+  },
+  {
+   "day": 344,
+   "date": "December 10",
+   "family": [
+    "2 Chronicles 10",
+    "Revelation 1"
+   ],
+   "private": [
+    "Zephaniah 2",
+    "Psalms 119:49-72"
+   ],
+   "refs": "2 Chronicles 10; Revelation 1; Zephaniah 2; Psalms 119:49-72"
+  },
+  {
+   "day": 345,
+   "date": "December 11",
+   "family": [
+    "2 Chronicles 11-12",
+    "Revelation 2"
+   ],
+   "private": [
+    "Zephaniah 3",
+    "Psalms 119:73-96"
+   ],
+   "refs": "2 Chronicles 11-12; Revelation 2; Zephaniah 3; Psalms 119:73-96"
+  },
+  {
+   "day": 346,
+   "date": "December 12",
+   "family": [
+    "2 Chronicles 13",
+    "Revelation 3"
+   ],
+   "private": [
+    "Haggai 1",
+    "Psalms 119:97-120"
+   ],
+   "refs": "2 Chronicles 13; Revelation 3; Haggai 1; Psalms 119:97-120"
+  },
+  {
+   "day": 347,
+   "date": "December 13",
+   "family": [
+    "2 Chronicles 14-15",
+    "Revelation 4"
+   ],
+   "private": [
+    "Haggai 2",
+    "Psalms 119:121-144"
+   ],
+   "refs": "2 Chronicles 14-15; Revelation 4; Haggai 2; Psalms 119:121-144"
+  },
+  {
+   "day": 348,
+   "date": "December 14",
+   "family": [
+    "2 Chronicles 16",
+    "Revelation 5"
+   ],
+   "private": [
+    "Zechariah 1",
+    "Psalms 119:145-176"
+   ],
+   "refs": "2 Chronicles 16; Revelation 5; Zechariah 1; Psalms 119:145-176"
+  },
+  {
+   "day": 349,
+   "date": "December 15",
+   "family": [
+    "2 Chronicles 17",
+    "Revelation 6"
+   ],
+   "private": [
+    "Zechariah 2",
+    "Psalms 120-122"
+   ],
+   "refs": "2 Chronicles 17; Revelation 6; Zechariah 2; Psalms 120-122"
+  },
+  {
+   "day": 350,
+   "date": "December 16",
+   "family": [
+    "2 Chronicles 18",
+    "Revelation 7"
+   ],
+   "private": [
+    "Zechariah 3",
+    "Psalms 123-125"
+   ],
+   "refs": "2 Chronicles 18; Revelation 7; Zechariah 3; Psalms 123-125"
+  },
+  {
+   "day": 351,
+   "date": "December 17",
+   "family": [
+    "2 Chronicles 19-20",
+    "Revelation 8"
+   ],
+   "private": [
+    "Zechariah 4",
+    "Psalms 126-128"
+   ],
+   "refs": "2 Chronicles 19-20; Revelation 8; Zechariah 4; Psalms 126-128"
+  },
+  {
+   "day": 352,
+   "date": "December 18",
+   "family": [
+    "2 Chronicles 21",
+    "Revelation 9"
+   ],
+   "private": [
+    "Zechariah 5",
+    "Psalms 129-131"
+   ],
+   "refs": "2 Chronicles 21; Revelation 9; Zechariah 5; Psalms 129-131"
+  },
+  {
+   "day": 353,
+   "date": "December 19",
+   "family": [
+    "2 Chronicles 22-23",
+    "Revelation 10"
+   ],
+   "private": [
+    "Zechariah 6",
+    "Psalms 132-134"
+   ],
+   "refs": "2 Chronicles 22-23; Revelation 10; Zechariah 6; Psalms 132-134"
+  },
+  {
+   "day": 354,
+   "date": "December 20",
+   "family": [
+    "2 Chronicles 24",
+    "Revelation 11"
+   ],
+   "private": [
+    "Zechariah 7",
+    "Psalms 135-136"
+   ],
+   "refs": "2 Chronicles 24; Revelation 11; Zechariah 7; Psalms 135-136"
+  },
+  {
+   "day": 355,
+   "date": "December 21",
+   "family": [
+    "2 Chronicles 25",
+    "Revelation 12"
+   ],
+   "private": [
+    "Zechariah 8",
+    "Psalms 137-138"
+   ],
+   "refs": "2 Chronicles 25; Revelation 12; Zechariah 8; Psalms 137-138"
+  },
+  {
+   "day": 356,
+   "date": "December 22",
+   "family": [
+    "2 Chronicles 26",
+    "Revelation 13"
+   ],
+   "private": [
+    "Zechariah 9",
+    "Psalms 139"
+   ],
+   "refs": "2 Chronicles 26; Revelation 13; Zechariah 9; Psalms 139"
+  },
+  {
+   "day": 357,
+   "date": "December 23",
+   "family": [
+    "2 Chronicles 27-28",
+    "Revelation 14"
+   ],
+   "private": [
+    "Zechariah 10",
+    "Psalms 140-141"
+   ],
+   "refs": "2 Chronicles 27-28; Revelation 14; Zechariah 10; Psalms 140-141"
+  },
+  {
+   "day": 358,
+   "date": "December 24",
+   "family": [
+    "2 Chronicles 29",
+    "Revelation 15"
+   ],
+   "private": [
+    "Zechariah 11",
+    "Psalms 142"
+   ],
+   "refs": "2 Chronicles 29; Revelation 15; Zechariah 11; Psalms 142"
+  },
+  {
+   "day": 359,
+   "date": "December 25",
+   "family": [
+    "2 Chronicles 30",
+    "Revelation 16"
+   ],
+   "private": [
+    "Zechariah 12",
+    "Psalms 143"
+   ],
+   "refs": "2 Chronicles 30; Revelation 16; Zechariah 12; Psalms 143"
+  },
+  {
+   "day": 360,
+   "date": "December 26",
+   "family": [
+    "2 Chronicles 31",
+    "Revelation 17"
+   ],
+   "private": [
+    "Zechariah 13",
+    "Psalms 144"
+   ],
+   "refs": "2 Chronicles 31; Revelation 17; Zechariah 13; Psalms 144"
+  },
+  {
+   "day": 361,
+   "date": "December 27",
+   "family": [
+    "2 Chronicles 32",
+    "Revelation 18"
+   ],
+   "private": [
+    "Zechariah 14",
+    "Psalms 145"
+   ],
+   "refs": "2 Chronicles 32; Revelation 18; Zechariah 14; Psalms 145"
+  },
+  {
+   "day": 362,
+   "date": "December 28",
+   "family": [
+    "2 Chronicles 33",
+    "Revelation 19"
+   ],
+   "private": [
+    "Malachi 1",
+    "Psalms 146-147"
+   ],
+   "refs": "2 Chronicles 33; Revelation 19; Malachi 1; Psalms 146-147"
+  },
+  {
+   "day": 363,
+   "date": "December 29",
+   "family": [
+    "2 Chronicles 34",
+    "Revelation 20"
+   ],
+   "private": [
+    "Malachi 2",
+    "Psalms 148"
+   ],
+   "refs": "2 Chronicles 34; Revelation 20; Malachi 2; Psalms 148"
+  },
+  {
+   "day": 364,
+   "date": "December 30",
+   "family": [
+    "2 Chronicles 35",
+    "Revelation 21"
+   ],
+   "private": [
+    "Malachi 3",
+    "Psalms 149"
+   ],
+   "refs": "2 Chronicles 35; Revelation 21; Malachi 3; Psalms 149"
+  },
+  {
+   "day": 365,
+   "date": "December 31",
+   "family": [
+    "2 Chronicles 36",
+    "Revelation 22"
+   ],
+   "private": [
+    "Malachi 4",
+    "Psalms 150"
+   ],
+   "refs": "2 Chronicles 36; Revelation 22; Malachi 4; Psalms 150"
+  }
+ ]
+}

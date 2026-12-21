@@ -1,0 +1,8 @@
+config.json
+state.json
+__pycache__/
+*.pyc
+INSTALL-NOTES.md
+getting-started-practice-run.md
+data/lect_src/
+data/plan_src/bg.html

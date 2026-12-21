@@ -1,0 +1,26 @@
+{
+ "_comment": "Default Chaplain settings for a new owner. No owner details. Copied over config.json only on a fresh import, before setup. Setup fills in the answers and sets setup_confirmed true.",
+ "display_name": "",
+ "timezone": null,
+ "send_time": "08:00",
+ "quiet_hours": {
+  "start": "18:00",
+  "end": "07:20"
+ },
+ "bible_text": "webu",
+ "link_versions": [],
+ "plan": "chronological",
+ "plan_start": null,
+ "catch_up": "double_up",
+ "before_plan": "utmost_seasonal",
+ "utmost_edition": "updated_1992",
+ "utmost_delivery": "link_short_quote",
+ "extras": {
+  "seasonal": false,
+  "prayer_prompt": false,
+  "sunday_recap": false
+ },
+ "delivery": "chat",
+ "service_start": null,
+ "setup_confirmed": false
+}

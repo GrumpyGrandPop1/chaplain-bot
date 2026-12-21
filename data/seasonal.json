@@ -1,0 +1,3847 @@
+{
+ "meta": {
+  "source": "Revised Common Lectionary (Consultation on Common Texts), as published by the Vanderbilt Divinity Library",
+  "urls": [
+   "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921",
+   "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342",
+   "https://lectionary.library.vanderbilt.edu/",
+   "(Sunday/feast pages: https://lectionary.library.vanderbilt.edu/texts/?y=<id>&z=<season>&d=<n>, URL stored per entry)"
+  ],
+  "fetched": "2026-12-15",
+  "notes": "Weekday entries are the RCL Daily Readings (psalm, OT, NT) as listed by date; Sundays/feasts are the Sunday/festival lections. Citations copied as published; the site's NRSV text is NOT used. Where a Sunday psalm is listed with an alternate, both are stored (role 'psalm' and 'alternate psalm').",
+  "computed": {
+   "easter_2027": "2027-03-28",
+   "ash_wednesday_2027": "2027-02-10",
+   "pentecost_2027": "2027-05-16",
+   "advent1_2026": "2026-11-29",
+   "advent1_2027": "2027-11-28"
+  }
+ },
+ "dates": {
+  "2026-12-16": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#12162026",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 125"
+      },
+      {
+       "role": null,
+       "ref": "Malachi 3:16-4:6"
+      },
+      {
+       "role": null,
+       "ref": "Mark 9:9-13"
+      }
+     ]
+    }
+   ]
+  },
+  "2026-12-17": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#12172026",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 89:1-4, 19-26"
+      },
+      {
+       "role": null,
+       "ref": "2 Samuel 6:1-11"
+      },
+      {
+       "role": null,
+       "ref": "Hebrews 1:1-4"
+      }
+     ]
+    }
+   ]
+  },
+  "2026-12-18": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#12182026",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 89:1-4, 19-26"
+      },
+      {
+       "role": null,
+       "ref": "2 Samuel 6:12-19"
+      },
+      {
+       "role": null,
+       "ref": "Hebrews 1:5-14"
+      }
+     ]
+    }
+   ]
+  },
+  "2026-12-19": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#12192026",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 89:1-4, 19-26"
+      },
+      {
+       "role": null,
+       "ref": "Judges 13:2-24"
+      },
+      {
+       "role": null,
+       "ref": "John 7:40-52"
+      }
+     ]
+    }
+   ]
+  },
+  "2026-12-20": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Fourth Sunday of Advent",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=a&d=4",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "2 Samuel 7:1-11, 16"
+      },
+      {
+       "role": "psalm",
+       "ref": "Luke 1:46b-55"
+      },
+      {
+       "role": "alternate psalm",
+       "ref": "Psalm 89:1-4, 19-26"
+      },
+      {
+       "role": "second reading",
+       "ref": "Romans 16:25-27"
+      },
+      {
+       "role": "gospel",
+       "ref": "Luke 1:26-38"
+      }
+     ]
+    }
+   ]
+  },
+  "2026-12-21": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#12212026",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Luke 1:46b-55"
+      },
+      {
+       "role": null,
+       "ref": "1 Samuel 1:1-18"
+      },
+      {
+       "role": null,
+       "ref": "Hebrews 9:1-14"
+      }
+     ]
+    }
+   ]
+  },
+  "2026-12-22": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#12222026",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Luke 1:46b-55"
+      },
+      {
+       "role": null,
+       "ref": "1 Samuel 1:19-28"
+      },
+      {
+       "role": null,
+       "ref": "Hebrews 8:1-13"
+      }
+     ]
+    }
+   ]
+  },
+  "2026-12-23": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#12232026",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Luke 1:46b-55"
+      },
+      {
+       "role": null,
+       "ref": "1 Samuel 2:1-10"
+      },
+      {
+       "role": null,
+       "ref": "Mark 11:1-11"
+      }
+     ]
+    }
+   ]
+  },
+  "2026-12-24": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Nativity of the Lord - Proper I",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=c&d=5",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Isaiah 9:2-7"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 96"
+      },
+      {
+       "role": "second reading",
+       "ref": "Titus 2:11-14"
+      },
+      {
+       "role": "gospel",
+       "ref": "Luke 2:1-14, (15-20)"
+      }
+     ]
+    }
+   ]
+  },
+  "2026-12-25": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "Nativity of the Lord - Proper II",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=c&d=6",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Isaiah 62:6-12"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 97"
+      },
+      {
+       "role": "second reading",
+       "ref": "Titus 3:4-7"
+      },
+      {
+       "role": "gospel",
+       "ref": "Luke 2:(1-7), 8-20"
+      }
+     ]
+    },
+    {
+     "label": "Nativity of the Lord - Proper III",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=c&d=7",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Isaiah 52:7-10"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 98"
+      },
+      {
+       "role": "second reading",
+       "ref": "Hebrews 1:1-4, (5-12)"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 1:1-14"
+      }
+     ]
+    }
+   ]
+  },
+  "2026-12-26": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#12262026",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 148"
+      },
+      {
+       "role": null,
+       "ref": "Jeremiah 26:1-9, 12-15"
+      },
+      {
+       "role": null,
+       "ref": "Acts 6:8-15; 7:51-60"
+      }
+     ]
+    }
+   ]
+  },
+  "2026-12-27": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "First Sunday after Christmas Day",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=c&d=8",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Isaiah 61:10-62:3"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 148"
+      },
+      {
+       "role": "second reading",
+       "ref": "Galatians 4:4-7"
+      },
+      {
+       "role": "gospel",
+       "ref": "Luke 2:22-40"
+      }
+     ]
+    }
+   ]
+  },
+  "2026-12-28": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#12282026",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 148"
+      },
+      {
+       "role": null,
+       "ref": "Jeremiah 31:15-17"
+      },
+      {
+       "role": null,
+       "ref": "Matthew 2:13-18"
+      }
+     ]
+    }
+   ]
+  },
+  "2026-12-29": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#12292026",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Matthew 12:46-50"
+      },
+      {
+       "role": null,
+       "ref": "Psalm 148"
+      },
+      {
+       "role": null,
+       "ref": "Isaiah 49:5-15"
+      }
+     ]
+    }
+   ]
+  },
+  "2026-12-30": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#12302026",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 148"
+      },
+      {
+       "role": null,
+       "ref": "Proverbs 9:1-12"
+      },
+      {
+       "role": null,
+       "ref": "2 Peter 3:8-13"
+      }
+     ]
+    }
+   ]
+  },
+  "2026-12-31": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#12312026",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 148"
+      },
+      {
+       "role": null,
+       "ref": "1 Kings 3:5-14"
+      },
+      {
+       "role": null,
+       "ref": "John 8:12-19"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-01-01": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "Holy Name of Jesus",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=c&d=9",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Numbers 6:22-27"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 8"
+      },
+      {
+       "role": "second reading",
+       "ref": "Galatians 4:4-7"
+      },
+      {
+       "role": "alternate second reading",
+       "ref": "Philippians 2:5-11"
+      },
+      {
+       "role": "gospel",
+       "ref": "Luke 2:15-21"
+      }
+     ]
+    },
+    {
+     "label": "New Year's Day",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=c&d=10",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Ecclesiastes 3:1-13"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 8"
+      },
+      {
+       "role": "second reading",
+       "ref": "Revelation 21:1-6a"
+      },
+      {
+       "role": "gospel",
+       "ref": "Matthew 25:31-46"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-01-02": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#01022027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 148"
+      },
+      {
+       "role": null,
+       "ref": "Proverbs 1:1-7"
+      },
+      {
+       "role": null,
+       "ref": "James 3:13-18"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-01-03": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "Second Sunday after Christmas Day",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=c&d=11",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Jeremiah 31:7-14"
+      },
+      {
+       "role": "alternate first reading",
+       "ref": "Sirach 24:1-12"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 147:12-20"
+      },
+      {
+       "role": "alternate psalm",
+       "ref": "Wisdom of Solomon 10:15-21"
+      },
+      {
+       "role": "second reading",
+       "ref": "Ephesians 1:3-14"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 1:(1-9), 10-18"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-01-04": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#01042027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 110"
+      },
+      {
+       "role": null,
+       "ref": "Proverbs 3:1-12"
+      },
+      {
+       "role": null,
+       "ref": "James 4:11-17"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-01-05": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#01052027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 110"
+      },
+      {
+       "role": null,
+       "ref": "Proverbs 22:1-9"
+      },
+      {
+       "role": null,
+       "ref": "Luke 6:27-31"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-10": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Ash Wednesday",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=l&d=24",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Joel 2:1-2, 12-17"
+      },
+      {
+       "role": "alternate first reading",
+       "ref": "Isaiah 58:1-12"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 51:1-17"
+      },
+      {
+       "role": "second reading",
+       "ref": "2 Corinthians 5:20b-6:10"
+      },
+      {
+       "role": "gospel",
+       "ref": "Matthew 6:1-6, 16-21"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-11": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#02112027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 25:1-10"
+      },
+      {
+       "role": null,
+       "ref": "Daniel 9:1-14"
+      },
+      {
+       "role": null,
+       "ref": "1 John 1:3-10"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-12": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#02122027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 25:1-10"
+      },
+      {
+       "role": null,
+       "ref": "Daniel 9:15-25a"
+      },
+      {
+       "role": null,
+       "ref": "2 Timothy 4:1-5"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-13": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#02132027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 25:1-10"
+      },
+      {
+       "role": null,
+       "ref": "Psalm 32"
+      },
+      {
+       "role": null,
+       "ref": "Matthew 9:2-13"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-14": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "First Sunday in Lent",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=l&d=25",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Genesis 9:8-17"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 25:1-10"
+      },
+      {
+       "role": "second reading",
+       "ref": "1 Peter 3:18-22"
+      },
+      {
+       "role": "gospel",
+       "ref": "Mark 1:9-15"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-15": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#02152027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 77"
+      },
+      {
+       "role": null,
+       "ref": "Job 4:1-21"
+      },
+      {
+       "role": null,
+       "ref": "Ephesians 2:1-10"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-16": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#02162027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 77"
+      },
+      {
+       "role": null,
+       "ref": "Job 5:8-27"
+      },
+      {
+       "role": null,
+       "ref": "1 Peter 3:8-18a"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-17": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#02172027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 77"
+      },
+      {
+       "role": null,
+       "ref": "Proverbs 30:1-9"
+      },
+      {
+       "role": null,
+       "ref": "Matthew 4:1-11"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-18": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#02182027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 22:23-31"
+      },
+      {
+       "role": null,
+       "ref": "Genesis 15:1-6, 12-18"
+      },
+      {
+       "role": null,
+       "ref": "Romans 3:21-31"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-19": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#02192027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 22:23-31"
+      },
+      {
+       "role": null,
+       "ref": "Genesis 16:1-6"
+      },
+      {
+       "role": null,
+       "ref": "Romans 4:1-12"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-20": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#02202027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 22:23-31"
+      },
+      {
+       "role": null,
+       "ref": "Genesis 16:7-15"
+      },
+      {
+       "role": null,
+       "ref": "Mark 8:27-30"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-21": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Second Sunday in Lent",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=l&d=26",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Genesis 17:1-7, 15-16"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 22:23-31"
+      },
+      {
+       "role": "second reading",
+       "ref": "Romans 4:13-25"
+      },
+      {
+       "role": "gospel",
+       "ref": "Mark 8:31-38"
+      },
+      {
+       "role": "alternate gospel",
+       "ref": "Mark 9:2-9"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-22": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#02222027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 105:1-11, 37-45"
+      },
+      {
+       "role": null,
+       "ref": "Genesis 21:1-7"
+      },
+      {
+       "role": null,
+       "ref": "Hebrews 1:8-12"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-23": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#02232027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 105:1-11, 37-45"
+      },
+      {
+       "role": null,
+       "ref": "Genesis 22:1-19"
+      },
+      {
+       "role": null,
+       "ref": "Hebrews 11:1-3, 13-19"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-24": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#02242027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 105:1-11, 37-45"
+      },
+      {
+       "role": null,
+       "ref": "Jeremiah 30:12-22"
+      },
+      {
+       "role": null,
+       "ref": "John 12:36-43"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-25": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#02252027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 19"
+      },
+      {
+       "role": null,
+       "ref": "Exodus 19:1-9a"
+      },
+      {
+       "role": null,
+       "ref": "1 Peter 2:4-10"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-26": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#02262027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 19"
+      },
+      {
+       "role": null,
+       "ref": "Exodus 19:9b-15"
+      },
+      {
+       "role": null,
+       "ref": "Acts 7:30-40"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-27": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#02272027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 19"
+      },
+      {
+       "role": null,
+       "ref": "Exodus 19:16-25"
+      },
+      {
+       "role": null,
+       "ref": "Mark 9:2-8"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-02-28": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Third Sunday in Lent",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=l&d=27",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Exodus 20:1-17"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 19"
+      },
+      {
+       "role": "second reading",
+       "ref": "1 Corinthians 1:18-25"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 2:13-22"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-01": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03012027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 84"
+      },
+      {
+       "role": null,
+       "ref": "1 Kings 6:1-4, 21-22"
+      },
+      {
+       "role": null,
+       "ref": "1 Corinthians 3:10-23"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-02": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03022027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 84"
+      },
+      {
+       "role": null,
+       "ref": "2 Chronicles 29:1-11, 16-19"
+      },
+      {
+       "role": null,
+       "ref": "Hebrews 9:23-28"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-03": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03032027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 84"
+      },
+      {
+       "role": null,
+       "ref": "Ezra 6:1-16"
+      },
+      {
+       "role": null,
+       "ref": "Mark 11:15-19"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-04": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03042027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 107:1-3, 17-22"
+      },
+      {
+       "role": null,
+       "ref": "Genesis 9:8-17"
+      },
+      {
+       "role": null,
+       "ref": "Ephesians 1:3-6"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-05": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03052027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 107:1-3, 17-22"
+      },
+      {
+       "role": null,
+       "ref": "Daniel 12:5-13"
+      },
+      {
+       "role": null,
+       "ref": "Ephesians 1:7-14"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-06": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03062027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 107:1-3, 17-22"
+      },
+      {
+       "role": null,
+       "ref": "Numbers 20:22-29"
+      },
+      {
+       "role": null,
+       "ref": "John 3:1-13"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-07": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Fourth Sunday in Lent",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=l&d=28",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Numbers 21:4-9"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 107:1-3, 17-22"
+      },
+      {
+       "role": "second reading",
+       "ref": "Ephesians 2:1-10"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 3:14-21"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-08": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03082027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 107:1-16"
+      },
+      {
+       "role": null,
+       "ref": "Exodus 15:22-27"
+      },
+      {
+       "role": null,
+       "ref": "Hebrews 3:1-6"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-09": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03092027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 107:1-16"
+      },
+      {
+       "role": null,
+       "ref": "Numbers 20:1-13"
+      },
+      {
+       "role": null,
+       "ref": "1 Corinthians 10:6-13"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-10": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03102027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 107:1-16"
+      },
+      {
+       "role": null,
+       "ref": "Isaiah 60:15-22"
+      },
+      {
+       "role": null,
+       "ref": "John 8:12-20"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-11": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03112027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 51:1-12"
+      },
+      {
+       "role": null,
+       "ref": "Isaiah 30:15-18"
+      },
+      {
+       "role": null,
+       "ref": "Hebrews 4:1-13"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-12": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03122027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 51:1-12"
+      },
+      {
+       "role": null,
+       "ref": "Exodus 30:1-10"
+      },
+      {
+       "role": null,
+       "ref": "Hebrews 4:14-5:4"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-13": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03132027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 51:1-12"
+      },
+      {
+       "role": null,
+       "ref": "Habakkuk 3:2-13"
+      },
+      {
+       "role": null,
+       "ref": "John 12:1-11"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-14": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Fifth Sunday in Lent",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=l&d=29",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Jeremiah 31:31-34"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 51:1-12"
+      },
+      {
+       "role": "alternate psalm",
+       "ref": "Psalm 119:9-16"
+      },
+      {
+       "role": "second reading",
+       "ref": "Hebrews 5:5-10"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 12:20-33"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-15": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03152027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 119:9-16"
+      },
+      {
+       "role": null,
+       "ref": "Isaiah 43:8-13"
+      },
+      {
+       "role": null,
+       "ref": "2 Corinthians 3:4-11"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-16": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03162027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 119:9-16"
+      },
+      {
+       "role": null,
+       "ref": "Isaiah 44:1-8"
+      },
+      {
+       "role": null,
+       "ref": "Acts 2:14-24"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-17": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03172027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 119:9-16"
+      },
+      {
+       "role": null,
+       "ref": "Haggai 2:1-9, 20-23"
+      },
+      {
+       "role": null,
+       "ref": "John 12:34-50"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-18": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03182027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 118:1-2, 19-29"
+      },
+      {
+       "role": null,
+       "ref": "Deuteronomy 16:1-8"
+      },
+      {
+       "role": null,
+       "ref": "Philippians 2:1-11"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-19": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03192027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 118:1-2, 19-29"
+      },
+      {
+       "role": null,
+       "ref": "Jeremiah 33:1-9"
+      },
+      {
+       "role": null,
+       "ref": "Philippians 2:12-18"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-20": {
+   "season": "lent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03202027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 118:1-2, 19-29"
+      },
+      {
+       "role": null,
+       "ref": "Jeremiah 33:10-16"
+      },
+      {
+       "role": null,
+       "ref": "Mark 10:32-34, 46-52"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-21": {
+   "season": "holy_week",
+   "entries": [
+    {
+     "label": "Liturgy of the Palms",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=l&d=33",
+     "readings": [
+      {
+       "role": "psalm",
+       "ref": "Psalm 118:1-2, 19-29"
+      },
+      {
+       "role": "gospel",
+       "ref": "Mark 11:1-11"
+      },
+      {
+       "role": "alternate gospel",
+       "ref": "John 12:12-16"
+      }
+     ]
+    },
+    {
+     "label": "Liturgy of the Passion",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=l&d=34",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Isaiah 50:4-9a"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 31:9-16"
+      },
+      {
+       "role": "second reading",
+       "ref": "Philippians 2:5-11"
+      },
+      {
+       "role": "gospel",
+       "ref": "Mark 14:1-15:47"
+      },
+      {
+       "role": "alternate gospel",
+       "ref": "Mark 15:1-39, (40-47)"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-22": {
+   "season": "holy_week",
+   "entries": [
+    {
+     "label": "Monday of Holy Week",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=h&d=35",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Isaiah 42:1-9"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 36:5-11"
+      },
+      {
+       "role": "second reading",
+       "ref": "Hebrews 9:11-15"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 12:1-11"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-23": {
+   "season": "holy_week",
+   "entries": [
+    {
+     "label": "Tuesday of Holy Week",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=h&d=36",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Isaiah 49:1-7"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 71:1-14"
+      },
+      {
+       "role": "second reading",
+       "ref": "1 Corinthians 1:18-31"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 12:20-36"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-24": {
+   "season": "holy_week",
+   "entries": [
+    {
+     "label": "Wednesday of Holy Week",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=h&d=37",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Isaiah 50:4-9a"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 70"
+      },
+      {
+       "role": "second reading",
+       "ref": "Hebrews 12:1-3"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 13:21-32"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-25": {
+   "season": "holy_week",
+   "entries": [
+    {
+     "label": "Maundy Thursday",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=h&d=38",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Exodus 12:1-4, (5-10), 11-14"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 116:1-2, 12-19"
+      },
+      {
+       "role": "second reading",
+       "ref": "1 Corinthians 11:23-26"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 13:1-17, 31b-35"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-26": {
+   "season": "holy_week",
+   "entries": [
+    {
+     "label": "Good Friday",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=h&d=39",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Isaiah 52:13-53:12"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 22"
+      },
+      {
+       "role": "second reading",
+       "ref": "Hebrews 10:16-25"
+      },
+      {
+       "role": "alternate second reading",
+       "ref": "Hebrews 4:14-16; 5:7-9"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 18:1-19:42"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-27": {
+   "season": "holy_week",
+   "entries": [
+    {
+     "label": "Holy Saturday",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=h&d=40",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Job 14:1-14"
+      },
+      {
+       "role": "alternate first reading",
+       "ref": "Lamentations 3:1-9, 19-24"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 31:1-4, 15-16"
+      },
+      {
+       "role": "second reading",
+       "ref": "1 Peter 4:1-8"
+      },
+      {
+       "role": "gospel",
+       "ref": "Matthew 27:57-66"
+      },
+      {
+       "role": "alternate gospel",
+       "ref": "John 19:38-42"
+      }
+     ]
+    },
+    {
+     "label": "Easter Vigil",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=s&d=41",
+     "readings": [
+      {
+       "role": "vigil reading",
+       "ref": "Genesis 1:1-2:4a"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Psalm 136:1-9, 23-26"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Genesis 7:1-5, 11-18; 8:6-18; 9:8-13"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Psalm 46"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Genesis 22:1-18"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Psalm 16"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Exodus 14:10-31; 15:20-21"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Exodus 15:1b-13, 17-18"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Isaiah 55:1-11"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Isaiah 12:2-6"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Baruch 3:9-15, 3:32-4:4"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Proverbs 8:1-8, 19-21; 9:4b-6"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Psalm 19"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Ezekiel 36:24-28"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Psalm 42, 43"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Ezekiel 37:1-14"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Psalm 143"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Zephaniah 3:14-20"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Psalm 98"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Romans 6:3-11"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Psalm 114"
+      },
+      {
+       "role": "vigil reading",
+       "ref": "Mark 16:1-8"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-28": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Resurrection of the Lord",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=s&d=42",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Acts 10:34-43"
+      },
+      {
+       "role": "alternate first reading",
+       "ref": "Isaiah 25:6-9"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 118:1-2, 14-24"
+      },
+      {
+       "role": "second reading",
+       "ref": "1 Corinthians 15:1-11"
+      },
+      {
+       "role": "alternate second reading",
+       "ref": "Acts 10:34-43"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 20:1-18"
+      },
+      {
+       "role": "alternate gospel",
+       "ref": "Mark 16:1-8"
+      }
+     ]
+    },
+    {
+     "label": "Easter Evening",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=s&d=43",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Isaiah 25:6-9"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 114"
+      },
+      {
+       "role": "second reading",
+       "ref": "1 Corinthians 5:6b-8"
+      },
+      {
+       "role": "gospel",
+       "ref": "Luke 24:13-49"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-29": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03292027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 118:1-2, 14-24"
+      },
+      {
+       "role": null,
+       "ref": "Genesis 1:1-19"
+      },
+      {
+       "role": null,
+       "ref": "1 Corinthians 15:35-49"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-30": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03302027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 118:1-2, 14-24"
+      },
+      {
+       "role": null,
+       "ref": "Genesis 1:20-2:4a"
+      },
+      {
+       "role": null,
+       "ref": "1 Corinthians 15:50-58"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-31": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#03312027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 118:1-2, 14-24"
+      },
+      {
+       "role": null,
+       "ref": "Song of Solomon 3:1-11"
+      },
+      {
+       "role": null,
+       "ref": "Mark 16:1-8"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-01": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04012027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 133"
+      },
+      {
+       "role": null,
+       "ref": "Daniel 1:1-21"
+      },
+      {
+       "role": null,
+       "ref": "Acts 2:42-47"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-02": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04022027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 133"
+      },
+      {
+       "role": null,
+       "ref": "Daniel 2:1-23"
+      },
+      {
+       "role": null,
+       "ref": "Acts 4:23-31"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-03": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04032027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 133"
+      },
+      {
+       "role": null,
+       "ref": "Daniel 2:24-49"
+      },
+      {
+       "role": null,
+       "ref": "John 12:44-50"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-04": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Second Sunday of Easter",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=s&d=44",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Acts 4:32-35"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 133"
+      },
+      {
+       "role": "second reading",
+       "ref": "1 John 1:1-2:2"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 20:19-31"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-05": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04052027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 135"
+      },
+      {
+       "role": null,
+       "ref": "Daniel 3:1-30"
+      },
+      {
+       "role": null,
+       "ref": "1 John 2:3-11"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-06": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04062027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 135"
+      },
+      {
+       "role": null,
+       "ref": "Daniel 6:1-28"
+      },
+      {
+       "role": null,
+       "ref": "1 John 2:12-17"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-07": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04072027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 135"
+      },
+      {
+       "role": null,
+       "ref": "Isaiah 26:1-15"
+      },
+      {
+       "role": null,
+       "ref": "Mark 12:18-27"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-08": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04082027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 4"
+      },
+      {
+       "role": null,
+       "ref": "Daniel 9:1-19"
+      },
+      {
+       "role": null,
+       "ref": "1 John 2:18-25"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-09": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04092027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 4"
+      },
+      {
+       "role": null,
+       "ref": "Daniel 10:2-19"
+      },
+      {
+       "role": null,
+       "ref": "1 John 2:26-28"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-10": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04102027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 4"
+      },
+      {
+       "role": null,
+       "ref": "Acts 3:1-10"
+      },
+      {
+       "role": null,
+       "ref": "Luke 22:24-30"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-11": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Third Sunday of Easter",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=s&d=45",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Acts 3:12-19"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 4"
+      },
+      {
+       "role": "second reading",
+       "ref": "1 John 3:1-7"
+      },
+      {
+       "role": "gospel",
+       "ref": "Luke 24:36b-48"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-12": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04122027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 150"
+      },
+      {
+       "role": null,
+       "ref": "Jeremiah 30:1-11a"
+      },
+      {
+       "role": null,
+       "ref": "1 John 3:10-16"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-13": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04132027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 150"
+      },
+      {
+       "role": null,
+       "ref": "Hosea 5:15-6:6"
+      },
+      {
+       "role": null,
+       "ref": "2 John 1:1-6"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-14": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04142027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 150"
+      },
+      {
+       "role": null,
+       "ref": "Proverbs 9:1-6"
+      },
+      {
+       "role": null,
+       "ref": "Mark 16:9-18"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-15": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04152027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 23"
+      },
+      {
+       "role": null,
+       "ref": "Genesis 30:25-43"
+      },
+      {
+       "role": null,
+       "ref": "Acts 3:17-26"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-16": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04162027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 23"
+      },
+      {
+       "role": null,
+       "ref": "Genesis 46:28-47:6"
+      },
+      {
+       "role": null,
+       "ref": "Acts 4:1-4"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-17": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04172027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 23"
+      },
+      {
+       "role": null,
+       "ref": "Genesis 48:8-19"
+      },
+      {
+       "role": null,
+       "ref": "Mark 6:30-34"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-18": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Fourth Sunday of Easter",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=s&d=46",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Acts 4:5-12"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 23"
+      },
+      {
+       "role": "second reading",
+       "ref": "1 John 3:16-24"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 10:11-18"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-19": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04192027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 95"
+      },
+      {
+       "role": null,
+       "ref": "1 Samuel 16:1-13"
+      },
+      {
+       "role": null,
+       "ref": "1 Peter 5:1-5"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-20": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04202027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 95"
+      },
+      {
+       "role": null,
+       "ref": "1 Chronicles 11:1-9"
+      },
+      {
+       "role": null,
+       "ref": "Revelation 7:13-17"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-21": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04212027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 95"
+      },
+      {
+       "role": null,
+       "ref": "Micah 7:8-20"
+      },
+      {
+       "role": null,
+       "ref": "Mark 14:26-31"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-22": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04222027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 22:25-31"
+      },
+      {
+       "role": null,
+       "ref": "Amos 8:1-7"
+      },
+      {
+       "role": null,
+       "ref": "Acts 8:1b-8"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-23": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04232027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 22:25-31"
+      },
+      {
+       "role": null,
+       "ref": "Amos 8:11-13"
+      },
+      {
+       "role": null,
+       "ref": "Acts 8:9-25"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-24": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04242027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 22:25-31"
+      },
+      {
+       "role": null,
+       "ref": "Amos 9:7-15"
+      },
+      {
+       "role": null,
+       "ref": "Mark 4:30-32"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-25": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Fifth Sunday of Easter",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=s&d=47",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Acts 8:26-40"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 22:25-31"
+      },
+      {
+       "role": "second reading",
+       "ref": "1 John 4:7-21"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 15:1-8"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-26": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04262027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 80"
+      },
+      {
+       "role": null,
+       "ref": "Isaiah 5:1-7"
+      },
+      {
+       "role": null,
+       "ref": "Galatians 5:16-26"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-27": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04272027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 80"
+      },
+      {
+       "role": null,
+       "ref": "Isaiah 32:9-20"
+      },
+      {
+       "role": null,
+       "ref": "James 3:17-18"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-28": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04282027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 80"
+      },
+      {
+       "role": null,
+       "ref": "Isaiah 65:17-25"
+      },
+      {
+       "role": null,
+       "ref": "John 14:18-31"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-29": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04292027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 98"
+      },
+      {
+       "role": null,
+       "ref": "Isaiah 49:5-6"
+      },
+      {
+       "role": null,
+       "ref": "Acts 10:1-34"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-30": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#04302027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 98"
+      },
+      {
+       "role": null,
+       "ref": "Isaiah 42:5-9"
+      },
+      {
+       "role": null,
+       "ref": "Acts 10:34-43"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-01": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#05012027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 98"
+      },
+      {
+       "role": null,
+       "ref": "Deuteronomy 32:44-47"
+      },
+      {
+       "role": null,
+       "ref": "Mark 10:42-45"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-02": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Sixth Sunday of Easter",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=s&d=48",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Acts 10:44-48"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 98"
+      },
+      {
+       "role": "second reading",
+       "ref": "1 John 5:1-6"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 15:9-17"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-03": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#05032027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 93"
+      },
+      {
+       "role": null,
+       "ref": "Deuteronomy 7:1-11"
+      },
+      {
+       "role": null,
+       "ref": "1 Timothy 6:11-12"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-04": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#05042027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 93"
+      },
+      {
+       "role": null,
+       "ref": "Deuteronomy 11:1-17"
+      },
+      {
+       "role": null,
+       "ref": "1 Timothy 6:13-16"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-05": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#05052027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 93"
+      },
+      {
+       "role": null,
+       "ref": "Deuteronomy 11:18-21"
+      },
+      {
+       "role": null,
+       "ref": "Mark 16:19-20"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-06": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Ascension of the Lord",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=s&d=49",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Acts 1:1-11"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 47"
+      },
+      {
+       "role": "alternate psalm",
+       "ref": "Psalm 93"
+      },
+      {
+       "role": "second reading",
+       "ref": "Ephesians 1:15-23"
+      },
+      {
+       "role": "gospel",
+       "ref": "Luke 24:44-53"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-07": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#05072027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 47"
+      },
+      {
+       "role": null,
+       "ref": "Exodus 24:15-18"
+      },
+      {
+       "role": null,
+       "ref": "Revelation 1:9-18"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-08": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#05082027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 47"
+      },
+      {
+       "role": null,
+       "ref": "Deuteronomy 34:1-7"
+      },
+      {
+       "role": null,
+       "ref": "John 16:4-11"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-09": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Seventh Sunday of Easter",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=s&d=50",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Acts 1:15-17, 21-26"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 1"
+      },
+      {
+       "role": "second reading",
+       "ref": "1 John 5:9-13"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 17:6-19"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-10": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#05102027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 115"
+      },
+      {
+       "role": null,
+       "ref": "Exodus 28:29-38"
+      },
+      {
+       "role": null,
+       "ref": "Philippians 1:3-11"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-11": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#05112027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 115"
+      },
+      {
+       "role": null,
+       "ref": "Numbers 8:5-22"
+      },
+      {
+       "role": null,
+       "ref": "Titus 1:1-9"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-12": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#05122027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 115"
+      },
+      {
+       "role": null,
+       "ref": "Ezra 9:5-15"
+      },
+      {
+       "role": null,
+       "ref": "John 16:16-24"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-13": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#05132027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 33:12-22"
+      },
+      {
+       "role": null,
+       "ref": "Genesis 2:4b-7"
+      },
+      {
+       "role": null,
+       "ref": "1 Corinthians 15:42b-49"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-14": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#05142027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 33:12-22"
+      },
+      {
+       "role": null,
+       "ref": "Job 37:1-13"
+      },
+      {
+       "role": null,
+       "ref": "1 Corinthians 15:50-57"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-15": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=18921#05152027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 33:12-22"
+      },
+      {
+       "role": null,
+       "ref": "Exodus 15:6-11"
+      },
+      {
+       "role": null,
+       "ref": "John 7:37-39"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-16": {
+   "season": "easter",
+   "entries": [
+    {
+     "label": "Day of Pentecost",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=18921&z=s&d=51",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Acts 2:1-21"
+      },
+      {
+       "role": "alternate first reading",
+       "ref": "Ezekiel 37:1-14"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 104:24-34, 35b"
+      },
+      {
+       "role": "second reading",
+       "ref": "Romans 8:22-27"
+      },
+      {
+       "role": "alternate second reading",
+       "ref": "Acts 2:1-21"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 15:26-27; 16:4b-15"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-11-28": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "First Sunday of Advent",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=19342&z=a&d=1",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Jeremiah 33:14-16"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 25:1-10"
+      },
+      {
+       "role": "second reading",
+       "ref": "1 Thessalonians 3:9-13"
+      },
+      {
+       "role": "gospel",
+       "ref": "Luke 21:25-36"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-11-29": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#11292027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 90"
+      },
+      {
+       "role": null,
+       "ref": "Numbers 17:1-11"
+      },
+      {
+       "role": null,
+       "ref": "2 Peter 3:1-18"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-11-30": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#11302027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 90"
+      },
+      {
+       "role": null,
+       "ref": "2 Samuel 7:18-29"
+      },
+      {
+       "role": null,
+       "ref": "Revelation 22:12-16"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-01": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12012027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 90"
+      },
+      {
+       "role": null,
+       "ref": "Isaiah 1:24-31"
+      },
+      {
+       "role": null,
+       "ref": "Luke 11:29-32"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-02": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12022027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Luke 1:68-79"
+      },
+      {
+       "role": null,
+       "ref": "Malachi 3:5-12"
+      },
+      {
+       "role": null,
+       "ref": "Philippians 1:12-18a"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-03": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12032027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Luke 1:68-79"
+      },
+      {
+       "role": null,
+       "ref": "Malachi 3:13-18"
+      },
+      {
+       "role": null,
+       "ref": "Philippians 1:18b-26"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-04": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12042027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Luke 1:68-79"
+      },
+      {
+       "role": null,
+       "ref": "Malachi 4:1-6"
+      },
+      {
+       "role": null,
+       "ref": "Luke 9:1-6"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-05": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Second Sunday of Advent",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=19342&z=a&d=2",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Baruch 5:1-9"
+      },
+      {
+       "role": "alternate first reading",
+       "ref": "Malachi 3:1-4"
+      },
+      {
+       "role": "psalm",
+       "ref": "Luke 1:68-79"
+      },
+      {
+       "role": "second reading",
+       "ref": "Philippians 1:3-11"
+      },
+      {
+       "role": "gospel",
+       "ref": "Luke 3:1-6"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-06": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12062027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 126"
+      },
+      {
+       "role": null,
+       "ref": "Isaiah 40:1-11"
+      },
+      {
+       "role": null,
+       "ref": "Romans 8:22-25"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-07": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12072027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 126"
+      },
+      {
+       "role": null,
+       "ref": "Isaiah 19:18-25"
+      },
+      {
+       "role": null,
+       "ref": "2 Peter 1:2-15"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-08": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12082027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 126"
+      },
+      {
+       "role": null,
+       "ref": "Isaiah 35:3-7"
+      },
+      {
+       "role": null,
+       "ref": "Luke 7:18-30"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-09": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12092027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Isaiah 12:2-6"
+      },
+      {
+       "role": null,
+       "ref": "Amos 6:1-8"
+      },
+      {
+       "role": null,
+       "ref": "2 Corinthians 8:1-15"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-10": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12102027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Isaiah 12:2-6"
+      },
+      {
+       "role": null,
+       "ref": "Amos 8:4-12"
+      },
+      {
+       "role": null,
+       "ref": "2 Corinthians 9:1-15"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-11": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12112027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Isaiah 12:2-6"
+      },
+      {
+       "role": null,
+       "ref": "Amos 9:8-15"
+      },
+      {
+       "role": null,
+       "ref": "Luke 1:57-66"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-12": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Third Sunday of Advent",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=19342&z=a&d=3",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Zephaniah 3:14-20"
+      },
+      {
+       "role": "psalm",
+       "ref": "Isaiah 12:2-6"
+      },
+      {
+       "role": "second reading",
+       "ref": "Philippians 4:4-7"
+      },
+      {
+       "role": "gospel",
+       "ref": "Luke 3:7-18"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-13": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12132027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Isaiah 11:1-9"
+      },
+      {
+       "role": null,
+       "ref": "Numbers 16:1-19"
+      },
+      {
+       "role": null,
+       "ref": "Hebrews 13:7-17"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-14": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12142027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Isaiah 11:1-9"
+      },
+      {
+       "role": null,
+       "ref": "Numbers 16:20-35"
+      },
+      {
+       "role": null,
+       "ref": "Acts 28:23-31"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-15": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12152027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Isaiah 11:1-9"
+      },
+      {
+       "role": null,
+       "ref": "Micah 4:8-13"
+      },
+      {
+       "role": null,
+       "ref": "Luke 7:31-35"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-16": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12162027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 80:1-7"
+      },
+      {
+       "role": null,
+       "ref": "Jeremiah 31:31-34"
+      },
+      {
+       "role": null,
+       "ref": "Hebrews 10:10-18"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-17": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12172027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 80:1-7"
+      },
+      {
+       "role": null,
+       "ref": "Isaiah 42:10-18"
+      },
+      {
+       "role": null,
+       "ref": "Hebrews 10:32-39"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-18": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12182027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 80:1-7"
+      },
+      {
+       "role": null,
+       "ref": "Isaiah 66:7-11"
+      },
+      {
+       "role": null,
+       "ref": "Luke 13:31-35"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-19": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Fourth Sunday of Advent",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=19342&z=a&d=4",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Micah 5:2-5a"
+      },
+      {
+       "role": "psalm",
+       "ref": "Luke 1:46b-55"
+      },
+      {
+       "role": "alternate psalm",
+       "ref": "Psalm 80:1-7"
+      },
+      {
+       "role": "second reading",
+       "ref": "Hebrews 10:5-10"
+      },
+      {
+       "role": "gospel",
+       "ref": "Luke 1:39-45, (46-55)"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-20": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12202027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 113"
+      },
+      {
+       "role": null,
+       "ref": "Genesis 25:19-28"
+      },
+      {
+       "role": null,
+       "ref": "Colossians 1:15-20"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-21": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12212027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 113, Genesis 30:1-24, Romans:18-30"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-22": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12222027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Luke 1:46b-55, Micah 4:1-5, Ephesians 2:11-22"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-23": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12232027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Luke 1:46b-55, Micah 4:6-8, 2 Peter1:16-21"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-24": {
+   "season": "advent",
+   "entries": [
+    {
+     "label": "Nativity of the Lord - Proper I",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=19342&z=c&d=5",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Isaiah 9:2-7"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 96"
+      },
+      {
+       "role": "second reading",
+       "ref": "Titus 2:11-14"
+      },
+      {
+       "role": "gospel",
+       "ref": "Luke 2:1-14, (15-20)"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-25": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "Nativity of the Lord - Proper II",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=19342&z=c&d=6",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Isaiah 62:6-12"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 97"
+      },
+      {
+       "role": "second reading",
+       "ref": "Titus 3:4-7"
+      },
+      {
+       "role": "gospel",
+       "ref": "Luke 2:(1-7), 8-20"
+      }
+     ]
+    },
+    {
+     "label": "Nativity of the Lord - Proper III",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=19342&z=c&d=7",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "Isaiah 52:7-10"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 98"
+      },
+      {
+       "role": "second reading",
+       "ref": "Hebrews 1:1-4, (5-12)"
+      },
+      {
+       "role": "gospel",
+       "ref": "John 1:1-14"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-26": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "First Sunday after Christmas Day",
+     "url": "https://lectionary.library.vanderbilt.edu/texts/?y=19342&z=c&d=8",
+     "readings": [
+      {
+       "role": "first reading",
+       "ref": "1 Samuel 2:18-20, 26"
+      },
+      {
+       "role": "psalm",
+       "ref": "Psalm 148"
+      },
+      {
+       "role": "second reading",
+       "ref": "Colossians 3:12-17"
+      },
+      {
+       "role": "gospel",
+       "ref": "Luke 2:41-52"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-27": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12272027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 148, Proverbs 8:32-36, John 21:19b-24"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-28": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12282027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 148, Isaiah 54:1-13, Revelation 21:1-7"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-29": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12292027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 147:12-20, 1 Chronicles 28:1-10, 1 Corinthians 3:10-17"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-30": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12302027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 147:12-20, 2 Chronicales 1:7-13, Mark 13:32-37"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-12-31": {
+   "season": "christmas",
+   "entries": [
+    {
+     "label": "Daily readings",
+     "url": "https://lectionary.library.vanderbilt.edu/daily-readings/?y=19342#12312027",
+     "readings": [
+      {
+       "role": null,
+       "ref": "Psalm 147:12-20, 1 Kings 3:5-14, John 8:12-19"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
