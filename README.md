@@ -1,5 +1,10 @@
 # Chaplain: morning-reading builder
 
+> [!IMPORTANT]
+> **[Add Chaplain to Grok Bot](https://x.ai/bot/sYo44RMk0AaRI7EwStcpv)**
+>
+> This link opens Chaplain's public Grok Bot template directly, so you can install Chaplain in Grok Bot with one click.
+
 Builds the owner's one daily chat message: WEB Update plan text, optional BibleGateway links to other versions, seasonal lectionary add-on, a *My Utmost* block, and a machine-readable CONTEXT block for the bot. Built Dec 15, 2026. Design background: `chaplain-bot-design.md`.
 
 ## Run
